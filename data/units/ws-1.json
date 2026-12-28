@@ -1,0 +1,261 @@
+{
+ "id": "ws-1",
+ "skill": "ws",
+ "title": {
+  "si": "Layout සහ work flow",
+  "en": "Layout and work flow"
+ },
+ "intro": {
+  "si": "Workshop layout එක හොඳ නම් එහෙ මෙහෙ ඇවිදින කාලය අඩුයි, dust වැටිලා gelcoat නරක් වෙන්නේ නෑ, වැඩ කරන්නත් ආරක්ෂිතයි.",
+  "en": "A good workshop layout means less walking, no dust spoiling gelcoat, and a safer place."
+ },
+ "why": {
+  "si": "Sanding dust lay-up එකට වැටුණොත් surface එක නරක් වෙනවා. Chemicals එහෙ මෙහෙ තිබ්බොත් අනතුරු වෙනවා. ඇවිදින්න යන හැම විනාඩියක්ම labour වියදමක්.",
+  "en": "Sanding dust landing on lay-up spoils the surface. Scattered chemicals cause accidents. Every minute of walking is labour cost."
+ },
+ "benefit": {
+  "si": "වැඩ ඉක්මන්, quality එක හොඳයි, අනතුරු අඩුයි, customer කෙනෙක් ආවම professional පෙනුමකුත් තියෙනවා.",
+  "en": "Faster work, better quality, fewer accidents, and a professional look when customers visit."
+ },
+ "story": [
+  {
+   "si": "එක workshop එකක mat කපන එක, sanding, gelcoat ගාන එක ඔක්කොම කරන්නේ එකම තැන.",
+   "en": "In one workshop, mat cutting, sanding and gelcoating all happen in the same spot."
+  },
+  {
+   "si": "Gelcoat එකට dust වැටිලා කෑලි ගොඩක් ආයෙ හදන්න වෙනවා.",
+   "en": "Dust settles on gelcoat and many parts have to be redone."
+  },
+  {
+   "si": "Zones වෙන් කරාම sanding එළියට යනවා, lay-up එකට පිරිසිදු කොනක් ලැබෙනවා. Rejects අඩු වෙනවා.",
+   "en": "After splitting into zones, sanding moves outside and lay-up gets a clean corner. Rejects drop."
+  }
+ ],
+ "slides": [
+  {
+   "art": "flow",
+   "h": {
+    "si": "වැඩ එක පැත්තකට විතරක් යන්න ඕනේ",
+    "en": "One-way flow"
+   },
+   "t": {
+    "si": "Material store → mat කපන තැන → mixing තැන → lay-up → cure වෙන තැන → trim සහ sanding → finishing → dispatch. වැඩේ ආපස්සට එන්නේ නැතුව එක පැත්තකට විතරක් යන්න ඕනේ.",
+    "en": "Material store → mat cutting → mixing → lay-up → curing → trimming and sanding → finishing → dispatch. Work should move one way, never back."
+   }
+  },
+  {
+   "art": "zones",
+   "h": {
+    "si": "Clean zone සහ dust zone",
+    "en": "Clean and dusty zones"
+   },
+   "pts": [
+    {
+     "si": "**Clean zone:** gelcoat, lay-up. Dust නෑ, හොඳට හුළඟ යනවා, අව්ව කෙලින්ම වැටෙන්නේ නෑ.",
+     "en": "**Clean zone:** gelcoat and lay-up. No dust, good air flow, out of direct sun."
+    },
+    {
+     "si": "**Dust zone:** trimming, sanding, grinding. වෙනම තැනක, පුළුවන් නම් එළියේ. Dust mask දාගෙනම කරන්න.",
+     "en": "**Dusty zone:** trimming, sanding, grinding. Separate, outside if possible, with dust masks."
+    },
+    {
+     "si": "**Chemical store:** සෙවණ, හුළඟ යන, ගින්දරෙන් ඈත තැනක. MEKP යි cobalt යි වෙන වෙනම තියන්න.",
+     "en": "**Chemical store:** shaded, ventilated, away from flames, MEKP and cobalt apart."
+    }
+   ]
+  },
+  {
+   "art": "station",
+   "h": {
+    "si": "Layout එකේම ආරක්ෂාවත් හිතන්න",
+    "en": "Safety built into the layout"
+   },
+   "pts": [
+    {
+     "si": "එළියට යන දොරවල් හැමදාම clear එකේ තියන්න.",
+     "en": "Keep exits clear every day."
+    },
+    {
+     "si": "දොර ළඟ fire extinguisher එකක් (උදා: dry powder) තියන්න. ඒක තියෙන්නේ කොහේද කියලා හැමෝම දැනගෙන ඉන්න ඕනේ.",
+     "en": "A fire extinguisher (e.g. dry powder) by the door, and everyone knows where it is."
+    },
+    {
+     "si": "Mixing කරන තැන ළඟ ඇස් සෝදන්න වතුර තියන්න.",
+     "en": "Eye-wash water by the mixing spot."
+    }
+   ]
+  }
+ ],
+ "practical": {
+  "min": 20,
+  "title": {
+   "si": "Workshop sketch එකක්",
+   "en": "A workshop sketch"
+  },
+  "warn": {
+   "si": "කඩදාසියක් විතරයි ඕනේ.",
+   "en": "Just paper."
+  },
+  "steps": [
+   {
+    "si": "දැන් තියෙන workshop එකේ sketch එකක් ඇඳලා, වැඩ යන පාර ඉරකින් ලකුණු කරන්න.",
+    "en": "Sketch the workshop and draw the path the work takes."
+   },
+   {
+    "si": "වැඩ ආපස්සට එන තැනුයි, dust lay-up එකට යන තැනුයි රවුම් කරන්න.",
+    "en": "Circle where work goes backwards and where dust reaches lay-up."
+   },
+   {
+    "si": "මේ සතියේම එක පොඩි වෙනසක් කරන්න.",
+    "en": "Make one small change this week."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "පාට tape එකකින් බිමේ zones ලකුණු කරන්න.",
+   "en": "Mark zones on the floor with coloured tape."
+  },
+  {
+   "si": "හැමදාම පාවිච්චි කරන tools, ඒවා පාවිච්චි කරන තැනටම ළඟින් තියන්න.",
+   "en": "Keep everyday tools right where they are used."
+  },
+  {
+   "si": "Cure වෙන්න තියන කෑලි වලට rack එකක් පාවිච්චි කරන්න. බිම තියන්න එපා.",
+   "en": "Use a rack for curing parts instead of the floor."
+  },
+  {
+   "si": "Dispatch තැනට යවන්නේ ඉවර කරපු, label ගහපු කෑලි විතරයි.",
+   "en": "Only finished, labelled parts go to dispatch."
+  },
+  {
+   "si": "අලුත් workshop එකක් ගන්නවා නම් හුළඟ යනවද, වතුර, current තියෙනවද, lorry එකක් එන්න පාරක් තියෙනවද කියලා මුලින්ම බලන්න.",
+   "en": "When choosing a new workshop, check air flow, water, power and lorry access first."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Work flow",
+   "si": "වැඩ යන පිළිවෙළ",
+   "en": "The order work moves in"
+  },
+  {
+   "term": "Zone",
+   "si": "එක වැඩකට විතරක් වෙන් කරපු තැන",
+   "en": "An area set aside for one job"
+  },
+  {
+   "term": "Layout",
+   "si": "Workshop එක සකස් කරලා තියෙන විදිහ",
+   "en": "How the workshop is arranged"
+  },
+  {
+   "term": "“Our lay-up area is kept separate from sanding to protect the finish.”",
+   "si": "Customer කෙනෙක්ට කියන හැටි",
+   "en": "How to say it to a customer"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "Sanding කරන්න හොඳම තැන මොකක්ද?",
+    "en": "Best place for sanding?"
+   },
+   "o": [
+    {
+     "si": "Lay-up කරන තැන ළඟ",
+     "en": "Next to lay-up"
+    },
+    {
+     "si": "වෙනම dust zone එකක",
+     "en": "A separate dusty zone"
+    },
+    {
+     "si": "Store එකේ",
+     "en": "In the store"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "Dust gelcoat එකෙන් ඈත තියන්න.",
+    "en": "Keep dust away from gelcoat."
+   }
+  },
+  {
+   "q": {
+    "si": "හොඳ work flow එකක් කියන්නේ?",
+    "en": "A good work flow?"
+   },
+   "o": [
+    {
+     "si": "එක පැත්තකට විතරක්",
+     "en": "One way"
+    },
+    {
+     "si": "ඕන පැත්තකට",
+     "en": "Any direction"
+    },
+    {
+     "si": "Zigzag",
+     "en": "Zigzag"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "කිසිම දෙයක් ආපස්සට එන්නේ නෑ.",
+    "en": "Nothing goes back."
+   }
+  },
+  {
+   "q": {
+    "si": "Fire extinguisher එක තියන්නේ කොහේද?",
+    "en": "Where does the extinguisher go?"
+   },
+   "o": [
+    {
+     "si": "ලොක් කරපු කාමරේ",
+     "en": "In a locked room"
+    },
+    {
+     "si": "දොර ළඟ, හැමෝටම පේන්න",
+     "en": "By the door, in view"
+    },
+    {
+     "si": "ඕන නෑ",
+     "en": "Not needed"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "ඉක්මනට අතට ගන්න පුළුවන් තැනක.",
+    "en": "Where it can be grabbed fast."
+   }
+  },
+  {
+   "q": {
+    "si": "Store එකේ MEKP යි cobalt යි තියන්නේ?",
+    "en": "MEKP and cobalt in the store?"
+   },
+   "o": [
+    {
+     "si": "එකම රාක්කයේ",
+     "en": "Same shelf"
+    },
+    {
+     "si": "වෙන වෙනම",
+     "en": "Apart"
+    },
+    {
+     "si": "Fridge එකේ",
+     "en": "In a fridge"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "කවදාවත් එකට තියන්න එපා.",
+    "en": "Never together."
+   }
+  }
+ ],
+ "sources": []
+}

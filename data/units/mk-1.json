@@ -1,0 +1,255 @@
+{
+ "id": "mk-1",
+ "skill": "mk",
+ "title": {
+  "si": "අපේ customer කවුද",
+  "en": "Who our customer is"
+ },
+ "intro": {
+  "si": "'ඕනම කෙනෙක්' කියන්නේ customer කෙනෙක් නෙවෙයි. එයා කවුද, එයාගේ ප්‍රශ්නය මොකක්ද, එයා හොයන්නේ කොහේද කියලා දැනගත්තම marketing ලේසියි, වියදමත් අඩුයි.",
+  "en": "'Anyone' is not a customer. Know who they are, what problem they have and where they look, and marketing gets easier and cheaper."
+ },
+ "why": {
+  "si": "හැමෝටම කියන්න ගියොත් කාටවත් ඇහෙන්නේ නෑ. සල්ලි යනවා, ඒත් enquiries එන්නේ නෑ.",
+  "en": "Talk to everyone and nobody hears you. Money is spent and no enquiries come."
+ },
+ "benefit": {
+  "si": "හරි කෙනාට හරි message එක, අඩු වියදමට වැඩි enquiries, quote කරද්දිත් ලේසියි.",
+  "en": "The right message to the right person, more enquiries for less money, and easier quoting."
+ },
+ "story": [
+  {
+   "si": "Facebook post එකක දාලා තියෙනවා: 'අපි fiberglass වැඩ ඕනම එකක් කරනවා.' Likes එනවා, enquiries නෑ.",
+   "en": "A Facebook post says 'We do all fiberglass work.' Likes, but no enquiries."
+  },
+  {
+   "si": "ඊළඟ post එක: 'Concrete grill moulds, ඔබේ size එකට, දවස් 7න්.' Concrete බඩු හදන අය call කරන්න පටන් ගන්නවා.",
+   "en": "Next post: 'Concrete grill moulds, made to your size, in 7 days.' Concrete makers start calling."
+  },
+  {
+   "si": "ඇයි? ඒ post එක එක customer group එකකට කෙලින්ම කතා කරපු නිසා.",
+   "en": "Because it spoke straight to one group of customers."
+  }
+ ],
+ "slides": [
+  {
+   "art": "groups",
+   "h": {
+    "si": "Customer groups",
+    "en": "Customer groups"
+   },
+   "pts": [
+    {
+     "si": "**Concrete බඩු හදන අය:** grills, louvers, slabs වලට moulds.",
+     "en": "**Concrete product makers:** moulds for grills, louvers, slabs."
+    },
+    {
+     "si": "**Factories සහ contractors:** tank lining, waterproofing.",
+     "en": "**Factories and contractors:** tank lining, waterproofing."
+    },
+    {
+     "si": "**ගෙවල්, schools, hotels:** tables, planters, tanks.",
+     "en": "**Homes, schools, hotels:** tables, planters, tanks."
+    },
+    {
+     "si": "**Repairs:** වාහන වල සහ වෙනත් fiberglass කෑලි.",
+     "en": "**Repairs:** vehicle and other fiberglass parts."
+    }
+   ]
+  },
+  {
+   "art": "persona",
+   "h": {
+    "si": "එක customer කෙනෙක්ව හිතින් මවාගන්න",
+    "en": "Picture one customer"
+   },
+   "t": {
+    "si": "උදා: 'නිමල්, කුරුණෑගල concrete workshop එකක අයිතිකරු. ප්‍රශ්නය: moulds ඉක්මනට කැඩෙනවා. හොයන්නේ Facebook එකේ, යාළුවන්ගෙනුත් අහනවා. එයාට වැදගත්: mould එක කල් පවතින එකයි, වෙලාවට delivery එකයි.' Post එකක් ලියද්දි මේ වගේ කෙනෙක්ට කෙලින්ම කියනවා වගේ ලියන්න.",
+    "en": "Example: 'Nimal, concrete workshop owner in Kurunegala. Problem: moulds break fast. Looks on Facebook and asks friends. Cares about durability and delivery.' Write posts as if to him."
+   }
+  },
+  {
+   "art": "funnel",
+   "h": {
+    "si": "එයාලා ඉන්නේ කොහේද",
+    "en": "Where they are"
+   },
+   "t": {
+    "si": "Enquiry එකක් ආපු හැම වෙලාවෙම 'අපි ගැන දැනගත්තේ කොහොමද?' කියලා අහලා ලියාගන්න. මාසෙකින් පේනවා වැඩිපුර එන්නේ Facebook එකෙන්ද, WhatsApp එකෙන්ද, Google එකෙන්ද, යාළුවෝ කියලද කියලා. සල්ලි දාන්න ඕනේ ඒ තැනට.",
+    "en": "Ask every enquiry 'How did you hear about us?' and write it down. In a month you see whether it is Facebook, WhatsApp, Google or word of mouth. Put your money there."
+   }
+  }
+ ],
+ "practical": {
+  "min": 15,
+  "title": {
+   "si": "අපේ customer card එක",
+   "en": "Our customer card"
+  },
+  "warn": {
+   "si": "කඩදාසියක් විතරයි ඕනේ.",
+   "en": "Just paper."
+  },
+  "steps": [
+   {
+    "si": "ඔයාලගේ හොඳම customers 5 දෙනාගේ නම් ලියන්න.",
+    "en": "Write down your 5 best customers."
+   },
+   {
+    "si": "එයාලා හැමෝටම පොදු මොනවද? (වැඩ වර්ගය, ප්‍රදේශය, ප්‍රශ්නය)",
+    "en": "What do they have in common? (type of work, area, problem)"
+   },
+   {
+    "si": "එක customer card එකක් ලියලා, ඊළඟ post එක ඒ කෙනාට කියනවා වගේ ලියන්න.",
+    "en": "Write one customer card and aim the next post at that person."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "එක post එකකට එක customer group එකයි, එක product එකයි විතරයි.",
+   "en": "One post, one customer group, one product."
+  },
+  {
+   "si": "Customer කියන වචනම පාවිච්චි කරන්න, 'mould එක නිතර කැඩෙනවා' වගේ.",
+   "en": "Use the customer's own words, like 'my mould keeps breaking'."
+  },
+  {
+   "si": "සතුටින් ඉන්න customers ලාගෙන් photo එකකුයි වචන දෙක තුනකුයි ඉල්ලන්න (එයාලගේ අවසරය අරන්).",
+   "en": "Ask happy customers for a photo and a few words, with their permission."
+  },
+  {
+   "si": "වැඩියෙන්ම ලාභ එන customer group එක හොයාගෙන, එයාලට වැඩිපුර කාලය දෙන්න.",
+   "en": "Find the most profitable group and give it more of your time."
+  },
+  {
+   "si": "'අපි ගැන දැනගත්තේ කොහොමද?' කියන ප්‍රශ්නය enquiry sheet එකට එකතු කරන්න.",
+   "en": "Add 'How did you hear about us?' to your enquiry sheet."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Target customer",
+   "si": "අපි වැඩිපුරම විකුණන්න බලාපොරොත්තු වෙන group එක",
+   "en": "The group we mainly sell to"
+  },
+  {
+   "term": "Persona",
+   "si": "එක සාමාන්‍ය customer කෙනෙක්ගේ විස්තරය",
+   "en": "A profile of one typical customer"
+  },
+  {
+   "term": "Lead source",
+   "si": "Enquiry එක ආපු තැන",
+   "en": "Where an enquiry came from"
+  },
+  {
+   "term": "“Who is this product really for?”",
+   "si": "ඕනම marketing තීරණයකට කලින් අහගන්න ප්‍රශ්නය",
+   "en": "The question before any marketing decision"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "මේවායින් හොඳ post එක මොකක්ද?",
+    "en": "A better post?"
+   },
+   "o": [
+    {
+     "si": "අපි හැමදේම කරනවා",
+     "en": "We do everything"
+    },
+    {
+     "si": "ඔබේ size එකට grill moulds, දවස් 7න්",
+     "en": "Grill moulds to your size in 7 days"
+    },
+    {
+     "si": "Like එකක් දාන්න",
+     "en": "Please like"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "එක group එකකට, පැහැදිලි offer එකක්.",
+    "en": "One group, clear offer."
+   }
+  },
+  {
+   "q": {
+    "si": "Enquiry එකකින් හැම වෙලාවෙම අහන්න ඕන දේ?",
+    "en": "Always ask an enquiry?"
+   },
+   "o": [
+    {
+     "si": "අපි ගැන දැනගත්තේ කොහොමද",
+     "en": "How did you hear about us"
+    },
+    {
+     "si": "වයස",
+     "en": "Their age"
+    },
+    {
+     "si": "මුකුත් නෑ",
+     "en": "Nothing"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "සල්ලි දාන්න ඕන තැන පේනවා.",
+    "en": "Shows where to spend."
+   }
+  },
+  {
+   "q": {
+    "si": "Persona කියන්නේ මොකක්ද?",
+    "en": "What is a persona?"
+   },
+   "o": [
+    {
+     "si": "එක සාමාන්‍ය customer කෙනෙක්ගේ විස්තරය",
+     "en": "A profile of a typical customer"
+    },
+    {
+     "si": "Logo එක",
+     "en": "The logo"
+    },
+    {
+     "si": "මිල",
+     "en": "The price"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "ඒ කෙනාට ලියනවා වගේ ලියන්න.",
+    "en": "Write as if to that person."
+   }
+  },
+  {
+   "q": {
+    "si": "වැඩිපුර කාලය දෙන්න ඕනේ කාටද?",
+    "en": "Give more time to?"
+   },
+   "o": [
+    {
+     "si": "වැඩියෙන්ම ලාභ එන group එකට",
+     "en": "The most profitable group"
+    },
+    {
+     "si": "වැඩියෙන්ම කෑ ගහන කෙනාට",
+     "en": "Whoever is loudest"
+    },
+    {
+     "si": "කාටවත් නෑ",
+     "en": "Nobody"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "ලාභ තියෙන තැනට අවධානය දෙන්න.",
+    "en": "Focus where the profit is."
+   }
+  }
+ ],
+ "sources": []
+}

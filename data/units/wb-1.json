@@ -1,0 +1,284 @@
+{
+ "id": "wb-1",
+ "skill": "wb",
+ "title": {
+  "si": "Burnout වෙන්නේ නැතුව දිගටම එක වේගෙට යන්න",
+  "en": "A steady pace without burning out"
+ },
+ "intro": {
+  "si": "Business එක කියන්නේ දිග ගමනක්. දවස් දෙකක් හයියෙන් දුවලා සතියක් වැටිලා ඉන්නවට වඩා, හැමදාම එක වේගෙට යන කෙනා තමයි අන්තිමට දිනන්නේ.",
+  "en": "A business is a long road. Steady every day beats sprinting for two days and crashing for a week."
+ },
+ "why": {
+  "si": "නිදාගන්නේ නැතුව, නිවාඩුවක් නැතුව දිගටම වැඩ කළොත් වැරදි වැඩි වෙනවා, පොඩි දේටත් කේන්ති යනවා, අන්තිමට business එක ගැනම එපා වෙනවා.",
+  "en": "Working on and on without sleep or rest brings more mistakes, a short temper, and in the end you stop caring about the business."
+ },
+ "benefit": {
+  "si": "හැමදාම එකම energy එකෙන් වැඩ කරන්න පුළුවන්, තීරණ හොඳට ගන්න පුළුවන්, පවුලටත් වෙලාව ඉතුරු වෙනවා, අවුරුදු ගාණක් එකම dedication එකෙන් යන්නත් පුළුවන්.",
+  "en": "The same energy every day, better decisions, time for family, and dedication that lasts for years."
+ },
+ "story": [
+  {
+   "si": "එක තරුණ අයිතිකරුවෙක් සතියේ දවස් 7ම රෑ 11 වෙනකම් වැඩ කරනවා. ටික කාලෙකින් quotes වල වැරදි එන්න පටන් ගන්නවා, ගෙදරත් රණ්ඩු.",
+   "en": "A young owner works 7 days a week until 11 at night. Soon there are mistakes in quotes and arguments at home."
+  },
+  {
+   "si": "එයා තීරණයක් ගන්නවා: ඉරිදාට off, රෑ 8න් පස්සේ phone එක silent, හැමදාම උදේ විනාඩි 15ක් දවස plan කරනවා.",
+   "en": "He decides: Sundays off, phone on silent after 8 pm, and 15 minutes each morning to plan the day."
+  },
+  {
+   "si": "මාසෙකට පස්සේ බලද්දි වැඩ අඩු වෙලා නෑ. ඒත් වැරදි අඩුයි, නින්ද හොඳයි, ඉරිදට පවුලත් එක්ක ඉන්නත් පුළුවන්.",
+   "en": "A month later he gets just as much done, with fewer mistakes, better sleep and Sundays with his family."
+  }
+ ],
+ "slides": [
+  {
+   "art": "battery",
+   "h": {
+    "si": "කාලය විතරක් නෙවෙයි, energy එකත් manage කරන්න",
+    "en": "Manage energy, not just time"
+   },
+   "pts": [
+    {
+     "si": "දවසේ ඔයාට energy වැඩියෙන්ම තියෙන පැය 2–3 මොකක්ද කියලා හොයාගන්න. අමාරුම වැඩ (costing, planning) කරන්න ඒ වෙලාවට.",
+     "en": "Find your best 2–3 hours of the day. Do the hardest work (costing, planning) then."
+    },
+    {
+     "si": "විනාඩි 50ක් වැඩ කරලා විනාඩි 10ක් break එකක් ගන්න. Break එකේදී phone එක බලන්නේ නැතුව ටිකක් ඇවිදින්න, වතුර ටිකක් බොන්න.",
+     "en": "Work 50 minutes, break 10. On the break, walk and drink water instead of scrolling."
+    },
+    {
+     "si": "පැය 7ක් විතර නිදාගන්න. නින්ද මදි දවසට ලොකු තීරණ ගන්න එපා.",
+     "en": "About 7 hours of sleep. Avoid big decisions on short sleep."
+    }
+   ]
+  },
+  {
+   "art": "warning",
+   "h": {
+    "si": "ඔයා overload වෙලාද කියලා අඳුනගන්න",
+    "en": "Spot the signs of overload"
+   },
+   "pts": [
+    {
+     "si": "නිතරම මහන්සියි. නිවාඩුවක් ගත්තත් ඒක යන්නේ නෑ.",
+     "en": "Always tired, even after a rest."
+    },
+    {
+     "si": "පොඩි දේටත් කේන්ති යනවා.",
+     "en": "Small things make you angry."
+    },
+    {
+     "si": "රෑට වැඩ ගැනම හිත හිත ඉන්නවා, නින්ද යන්නේ නෑ.",
+     "en": "You lie awake thinking about work."
+    },
+    {
+     "si": "කලින් ආසාවෙන් කරපු දේවල් වලටත් දැන් ආසාවක් නෑ.",
+     "en": "You lose interest in things you used to enjoy."
+    }
+   ]
+  },
+  {
+   "art": "week",
+   "h": {
+    "si": "සතියට රටාවක් හදාගන්න",
+    "en": "A weekly rhythm"
+   },
+   "t": {
+    "si": "සතියට එක දවසක් සම්පූර්ණයෙන්ම off. සඳුදා උදේ සතියේ වැඩ plan කරන්න, සිකුරාදා හවස විනාඩි 15ක් review කරන්න. හැමදාම වැඩ ඉවර කරන වෙලාවක් දාගන්න. ඒ වෙලාවෙන් පස්සේ phone එක ගන්නේ ඇත්තටම හදිසියක් නම් විතරයි.",
+    "en": "One full day off each week. Plan the week on Monday morning, review for 15 minutes on Friday afternoon. Set a daily finish time, and after it pick up the phone only for real emergencies."
+   }
+  },
+  {
+   "art": "share",
+   "h": {
+    "si": "හැමදේම තනියම කරන්න එපා",
+    "en": "Don't carry it all alone"
+   },
+   "t": {
+    "si": "Uvindu එක්ක වැඩ බෙදාගන්න. කවුද මොනවා බලන්නේ කියලා ලියලා තියන්න. Team එකට වැඩ කියලා දෙන එක කාලය නාස්ති කරනවා නෙවෙයි. ඒක ඔයාගේ කාලය නිදහස් කරගන්න කරන investment එකක්.",
+    "en": "Split the work with Uvindu and write down who owns what. Training the team is not wasted time; it is an investment that frees your time."
+   }
+  }
+ ],
+ "practical": {
+  "min": 10,
+  "title": {
+   "si": "මගේ සතියේ plan එක",
+   "en": "My weekly plan"
+  },
+  "warn": {
+   "si": "කඩදාසියකුයි පෑනකුයි විතරයි ඕනේ.",
+   "en": "Just paper and a pen."
+  },
+  "steps": [
+   {
+    "si": "මේ සතියේ off දවස තෝරලා calendar එකේ දාන්න.",
+    "en": "Pick this week's day off and put it in your calendar."
+   },
+   {
+    "si": "හැමදාම වැඩ ඉවර කරන වෙලාව ලියලා තියන්න.",
+    "en": "Write down your daily finish time."
+   },
+   {
+    "si": "Uvindu ට භාර දෙන්න පුළුවන් වැඩ 3ක් ලියන්න.",
+    "en": "List 3 jobs you can hand over to Uvindu."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "උදේ මුලින්ම අද කරන්නම ඕන ප්‍රධාන වැඩ 3ක් ලියාගන්න. ඒ 3 ඉවර වුණා නම් අද දවස සාර්ථකයි.",
+   "en": "First thing each morning, write today's 3 main jobs. If those 3 get done, the day is a win."
+  },
+  {
+   "si": "WhatsApp එක දවස පුරාම බලන්නේ නැතුව, දවසට වෙලාවල් 3–4කට විතරක් බලන්න.",
+   "en": "Check WhatsApp at 3–4 set times a day, not all day."
+  },
+  {
+   "si": "ලොකු වැඩක් පොඩි කෑලි වලට කඩාගන්න. එතකොට පටන් ගන්න ලේසියි.",
+   "en": "Break big jobs into small pieces so starting is easy."
+  },
+  {
+   "si": "දවසට විනාඩි 20–30ක් ඇවිදින්න, නැත්නම් exercise කරන්න. ඒක හිතටත් හොඳයි.",
+   "en": "Walk or exercise 20–30 minutes a day. It helps your mind too."
+  },
+  {
+   "si": "ඉවර කරපු වැඩ ලිස්ට් එකක් ('done' list) තියාගන්න. අමාරු දවසක ඒක බැලුවම ඔයා කොච්චර දුර ඇවිත්ද කියලා පේනවා.",
+   "en": "Keep a 'done' list. On hard days it shows how far you have come."
+  },
+  {
+   "si": "පුරුද්දක් හදාගන්න නම් පොඩියෙන් පටන් ගන්න, හැමදාම එකම වෙලාවට කරන්න, දැනටමත් කරන දෙයකට පස්සේම ඒක කරන්න (උදා: උදේ තේ එක බිව්ව ගමන් plan එක).",
+   "en": "To build a habit: start small, same time daily, right after something you already do (e.g. plan after morning tea)."
+  },
+  {
+   "si": "Stress එක සති ගාණක් තිස්සේ තියෙනවා නම්, නැත්නම් නින්දට, සෞඛ්‍යයට බලපානවා නම්, දොස්තර කෙනෙක් එක්ක කතා කරන්න. ඒක දුර්වලකමක් නෙවෙයි, ශක්තියක්.",
+   "en": "If stress lasts for weeks or hurts your sleep or health, talk to a doctor. That is strength, not weakness."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Burnout",
+   "si": "ගොඩ කාලයක් overload වෙලා energy සම්පූර්ණයෙන්ම ඉවර වෙන එක",
+   "en": "Exhaustion after long overload"
+  },
+  {
+   "term": "Time blocking",
+   "si": "දවස කෑලි වලට බෙදලා එක එක වැඩට වෙලාව වෙන් කරන එක",
+   "en": "Splitting the day into blocks for set jobs"
+  },
+  {
+   "term": "Delegation",
+   "si": "වැඩ අනිත් අයට භාර දෙන එක",
+   "en": "Handing work to others"
+  },
+  {
+   "term": "“I'll get back to you tomorrow morning.”",
+   "si": "රෑ එන හදිසි නැති message එකකට දෙන උත්තරේ",
+   "en": "A reply to a non-urgent late message"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "දවසේ අමාරුම වැඩ කරන්න හොඳම වෙලාව මොකක්ද?",
+    "en": "Best time for the hardest work?"
+   },
+   "o": [
+    {
+     "si": "Energy වැඩියෙන්ම තියෙන පැය 2–3",
+     "en": "Your best 2–3 energy hours"
+    },
+    {
+     "si": "රෑ 11ට",
+     "en": "11 pm"
+    },
+    {
+     "si": "ඕනම වෙලාවක",
+     "en": "Any time"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "හොඳම energy එක තියෙන වෙලාව අමාරුම වැඩේට දෙන්න.",
+    "en": "Best energy for the hardest job."
+   }
+  },
+  {
+   "q": {
+    "si": "මේවායින් overload වෙලා කියන ලකුණක් මොකක්ද?",
+    "en": "Which is a sign of overload?"
+   },
+   "o": [
+    {
+     "si": "නිතරම මහන්සියි, කේන්ති යනවා",
+     "en": "Always tired and irritable"
+    },
+    {
+     "si": "හොඳට නින්ද යනවා",
+     "en": "Sleeping well"
+    },
+    {
+     "si": "වැඩ ඉක්මනට ඉවර වෙනවා",
+     "en": "Work finishes fast"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "මේ ලකුණු පේනකොට වේගය ටිකක් අඩු කරන්න.",
+    "en": "Notice the signs and ease off."
+   }
+  },
+  {
+   "q": {
+    "si": "පුරුද්දක් හදාගන්න හොඳම විදිහ?",
+    "en": "Best way to build a habit?"
+   },
+   "o": [
+    {
+     "si": "එකපාරටම ලොකුවට",
+     "en": "Big, all at once"
+    },
+    {
+     "si": "පොඩියෙන්, හැමදාම එකම වෙලාවට",
+     "en": "Small, same time every day"
+    },
+    {
+     "si": "හිතුණු වෙලාවට විතරක්",
+     "en": "Only when you feel like it"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "පොඩියෙන්, නිතර, එකම වෙලාවට.",
+    "en": "Small, regular, same time."
+   }
+  },
+  {
+   "q": {
+    "si": "Stress එක සති ගාණක් තිස්සේ තිබ්බොත්?",
+    "en": "If stress lasts for weeks?"
+   },
+   "o": [
+    {
+     "si": "ගණන් නොගෙන ඉන්නවා",
+     "en": "Ignore it"
+    },
+    {
+     "si": "දොස්තර කෙනෙක් එක්ක කතා කරනවා",
+     "en": "Talk to a doctor"
+    },
+    {
+     "si": "තව වැඩ කරනවා",
+     "en": "Work more"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "උදව් ගන්න එක ශක්තියක්.",
+    "en": "Getting help is strength."
+   }
+  }
+ ],
+ "sources": []
+}

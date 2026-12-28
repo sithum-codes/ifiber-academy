@@ -1,0 +1,259 @@
+{
+ "id": "sa-1",
+ "skill": "sa",
+ "title": {
+  "si": "Enquiry එකක් handle කරන හැටි",
+  "en": "Handling an enquiry"
+ },
+ "intro": {
+  "si": "Customer කෙනෙක් කතා කළාම, job එක අපිට ලැබෙනවද නැද්ද කියලා ගොඩක් වෙලාවට තීරණය වෙන්නේ මුල් විනාඩි ටිකේදී.",
+  "en": "When a customer reaches out, the first few minutes often decide whether you win the job."
+ },
+ "why": {
+  "si": "උත්තර දෙන්න පරක්කු වුණොත් customer වෙන කෙනෙක්ට call කරනවා. විස්තර නැතුව quote කළොත් මිල වැරදෙනවා.",
+  "en": "Reply late and the customer calls someone else. Quote without details and the price is wrong."
+ },
+ "benefit": {
+  "si": "Jobs වැඩියෙන් ලැබෙනවා, quotes හරියට යනවා, customer ටත් professional විදිහට deal කරනවා කියලා දැනෙනවා.",
+  "en": "More jobs won, accurate quotes, and a professional experience for the customer."
+ },
+ "story": [
+  {
+   "si": "WhatsApp එකේ enquiry එකක් එනවා: 'tank එකකට කීයද?' පැය 6කට පස්සේ තමයි උත්තරේ යවන්නේ.",
+   "en": "A WhatsApp enquiry: 'How much for a tank?' The reply goes six hours later."
+  },
+  {
+   "si": "ඒ වෙනකොට customer වෙන කෙනෙක්ට order එක දීලා ඉවරයි.",
+   "en": "The customer has already ordered elsewhere."
+  },
+  {
+   "si": "දැන් පැයක් ඇතුළත උත්තර දෙනවා, ප්‍රශ්න 5ක් අහනවා, quote එක එවන වෙලාවත් කියනවා. Jobs වැඩි වෙලා.",
+   "en": "Now: a reply within an hour, five questions, and a time for the quote. More jobs come in."
+  }
+ ],
+ "slides": [
+  {
+   "art": "clock",
+   "h": {
+    "si": "ඉක්මනට උත්තර දෙන්න",
+    "en": "Reply fast"
+   },
+   "t": {
+    "si": "Quote එක ලෑස්ති නැති වුණත් පැයක් ඇතුළත උත්තරයක් දෙන්න: 'ස්තූතියි! විස්තර ටිකක් අහගෙන අද හවස 5ට කලින් quote එක එවන්නම්.'",
+    "en": "Reply within an hour even if the quote is not ready: 'Thanks! Let me ask a few details and I'll send the quote before 5 pm today.'"
+   }
+  },
+  {
+   "art": "questions",
+   "h": {
+    "si": "අහන්න ඕන ප්‍රශ්න 5",
+    "en": "Five questions to ask"
+   },
+   "pts": [
+    {
+     "si": "**මොකක්ද:** product එක / වැඩේ, මොකටද පාවිච්චි කරන්නේ (වතුර? chemicals?).",
+     "en": "**What:** the product or job, and its use (water, chemicals?)."
+    },
+    {
+     "si": "**Size:** මිනුම් සහ කීයක් ඕනද.",
+     "en": "**Size:** measurements and quantity."
+    },
+    {
+     "si": "**කොහේද:** site එක, delivery.",
+     "en": "**Where:** site and delivery."
+    },
+    {
+     "si": "**කවදාද:** ඕන කරන දවස.",
+     "en": "**When:** the date they need it."
+    },
+    {
+     "si": "**Photos / drawings:** තියෙනවා නම් එවන්න කියන්න.",
+     "en": "**Photos or drawings:** ask them to send any they have."
+    }
+   ]
+  },
+  {
+   "art": "boq",
+   "h": {
+    "si": "Enquiry log එක",
+    "en": "The enquiry log"
+   },
+   "t": {
+    "si": "හැම enquiry එකක්ම sheet එකක ලියාගන්න: දවස, නම, phone, වැඩේ, අපි ගැන දැනගත්තේ කොහොමද, quote එක, අන්තිමට මොකද වුණේ. මාසෙකින් close rate එක පේනවා.",
+    "en": "Log every enquiry: date, name, phone, job, how they heard of you, quote, outcome. After a month you can see your close rate."
+   }
+  }
+ ],
+ "practical": {
+  "min": 15,
+  "title": {
+   "si": "Enquiry sheet එකක්",
+   "en": "An enquiry sheet"
+  },
+  "warn": {
+   "si": "Phone එකේ හරි කඩදාසියක හරි.",
+   "en": "On your phone or paper."
+  },
+  "steps": [
+   {
+    "si": "Sheet එකක columns 7ක් හදන්න (දවස, නම, phone, වැඩේ, source, quote, result).",
+    "en": "Make a sheet with 7 columns (date, name, phone, job, source, quote, outcome)."
+   },
+   {
+    "si": "මේ සතියේ enquiries ඔක්කොම ඒකේ ලියන්න.",
+    "en": "Log all of this week's enquiries."
+   },
+   {
+    "si": "WhatsApp Business එකේ quick replies 2ක් save කරගන්න.",
+    "en": "Save 2 quick replies in WhatsApp Business."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "WhatsApp Business එකේ quick replies සහ catalogue පාවිච්චි කරන්න.",
+   "en": "Use WhatsApp Business quick replies and the catalogue."
+  },
+  {
+   "si": "Customer ට නමින් කතා කරන්න. එයාට ඕන දේ ආයෙ කියලා, හරියටම තේරුණාද කියලා confirm කරගන්න.",
+   "en": "Use the customer's name and repeat their need back to confirm it."
+  },
+  {
+   "si": "මිල විතරක් නෙවෙයි, අපි හොඳ ඇයි කියලත් කියන්න (warranty, අත්දැකීම, photos).",
+   "en": "Say why you are good too, not just the price (warranty, experience, photos)."
+  },
+  {
+   "si": "කියපු වෙලාවටම quote එක යවන්න. කියපු වෙලාවට කරන එකෙන් තමයි විශ්වාසය හැදෙන්නේ.",
+   "en": "Send the quote when you said you would. Keeping time builds trust."
+  },
+  {
+   "si": "දවස් 2–3කින් උත්තරයක් නැත්නම් කාරුණිකව follow-up කරන්න.",
+   "en": "No answer in 2–3 days? Follow up politely."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Enquiry / lead",
+   "si": "වැඩක් ගැන අහන කෙනා",
+   "en": "Someone asking about work"
+  },
+  {
+   "term": "Response time",
+   "si": "උත්තර දෙන්න ගත්ත කාලය",
+   "en": "How long you took to reply"
+  },
+  {
+   "term": "Close rate",
+   "si": "Enquiries වලින් jobs වුණ ප්‍රතිශතය",
+   "en": "Share of enquiries that became jobs"
+  },
+  {
+   "term": "“Thanks for reaching out. Could you share the size and a photo?”",
+   "si": "Customer කෙනෙක්ට දෙන පළවෙනි උත්තරේ",
+   "en": "A first reply to a customer"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "Enquiry එකකට කොච්චර වෙලාවක් ඇතුළත උත්තර දෙන්න ඕනද?",
+    "en": "Reply to an enquiry within?"
+   },
+   "o": [
+    {
+     "si": "පැයක් ඇතුළත",
+     "en": "An hour"
+    },
+    {
+     "si": "සතියකින්",
+     "en": "A week"
+    },
+    {
+     "si": "Quote ලෑස්ති වුණාම විතරක්",
+     "en": "Only when the quote is ready"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "Quote එක පස්සේ ගියත්, උත්තරේ ඉක්මනට දෙන්න.",
+    "en": "Reply fast, quote later."
+   }
+  },
+  {
+   "q": {
+    "si": "Tank එකකට quote කරන්න අනිවාර්යයෙන් අහන්න ඕන ප්‍රශ්නය?",
+    "en": "Key question for a tank quote?"
+   },
+   "o": [
+    {
+     "si": "ඒකේ දාන්නේ මොනවද (වතුර/chemicals)",
+     "en": "What it will hold (water/chemicals)"
+    },
+    {
+     "si": "කැමතිම පාට",
+     "en": "Favourite colour"
+    },
+    {
+     "si": "වයස",
+     "en": "Age"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "Resin එක තීරණය වෙන්නේ ඒකෙන්.",
+    "en": "That decides the resin."
+   }
+  },
+  {
+   "q": {
+    "si": "Enquiry log එකෙන් ඔයාට ලැබෙන්නේ මොකක්ද?",
+    "en": "What does an enquiry log give you?"
+   },
+   "o": [
+    {
+     "si": "Close rate එකයි sources ටිකයි",
+     "en": "Close rate and sources"
+    },
+    {
+     "si": "මුකුත් නෑ",
+     "en": "Nothing"
+    },
+    {
+     "si": "Tax",
+     "en": "Tax"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "ගණන් බලලා තීරණ ගන්න පුළුවන්.",
+    "en": "Decisions from numbers."
+   }
+  },
+  {
+   "q": {
+    "si": "Quote එක යැව්වට පස්සේ උත්තරයක් නැත්නම්?",
+    "en": "No reply after the quote?"
+   },
+   "o": [
+    {
+     "si": "අමතක කරලා දානවා",
+     "en": "Forget it"
+    },
+    {
+     "si": "දවස් 2–3කින් follow-up කරනවා",
+     "en": "Follow up in 2–3 days"
+    },
+    {
+     "si": "මිල අඩු කරනවා",
+     "en": "Cut the price"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "කාරුණිකව follow-up එකක් කරන්න.",
+    "en": "A polite follow-up."
+   }
+  }
+ ],
+ "sources": []
+}

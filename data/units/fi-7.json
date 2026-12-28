@@ -1,0 +1,260 @@
+{
+ "id": "fi-7",
+ "skill": "fi",
+ "title": {
+  "si": "Business එක ලොකු කරන ගමන් අයිතිකරුවෝ දෙන්නටම පඩි",
+  "en": "Paying both owners while you grow"
+ },
+ "intro": {
+  "si": "ඔයාටයි Uvindu ටයි හොඳ පඩියක් ගන්නත් පුළුවන්, ඒ ගමන්ම business එක ලොකු කරන්නත් පුළුවන්. රහස තියෙන්නේ ඔයාලගේ පඩිත් වියදමක් විදිහට මිලට දාන එකේ.",
+  "en": "You and Uvindu can both take a good salary and still grow the business. The secret is to treat your salaries as a cost in your prices."
+ },
+ "why": {
+  "si": "ඔයාලගේ පඩි මිලට දාලා නැත්නම්, 'ලාභය' කියලා පේන්නේ ඇත්තටම ඔයාලගේ පඩි ටික. ඒක ගත්තම business එකට කිසිම දෙයක් ඉතුරු වෙන්නේ නෑ.",
+  "en": "If owner salaries are not in your prices, the 'profit' you see is really your pay. Take it and nothing is left for the business."
+ },
+ "benefit": {
+  "si": "හැම මාසෙම ස්ථිර පඩියක්, business එකට වෙනම ලාභයක්, හදිසියකට cash ටිකක්, ලොකු වෙන්න ඕන සල්ලිත්.",
+  "en": "A steady salary every month, separate profit for the business, a cash cushion, and money to grow."
+ },
+ "story": [
+  {
+   "si": "අයියා මල්ලි දෙන්නෙක් සල්ලි ඕන වුණු වෙලාවට business account එකෙන් ගන්නවා. සමහර මාසෙට ගොඩක්, සමහර මාසෙට මුකුත් නෑ.",
+   "en": "Two brothers take money from the business account whenever they need it. Some months a lot, some months nothing."
+  },
+  {
+   "si": "එක දවසක් supplier ට ගෙවන්න cash නෑ. ඇත්ත ලාභය කීයද කියලා කාටවත් කියන්නත් බෑ.",
+   "en": "One day there is no cash to pay the supplier, and nobody can say what the profit really is."
+  },
+  {
+   "si": "දැන් දෙන්නටම මාසෙට ස්ථිර පඩියක් තියෙනවා, ඒක overhead එකට දාලා. ලාභය මාස තුනකට සැරයක් බෙදාගන්නවා, කොටසක් ආයෙ business එකටම දානවා.",
+   "en": "Now each gets a fixed monthly salary, counted in overhead. Profit is shared each quarter, with part put back into the business."
+  }
+ ],
+ "slides": [
+  {
+   "art": "pay3",
+   "h": {
+    "si": "Business එකෙන් සල්ලි ගන්න ක්‍රම 3",
+    "en": "Three ways to take money out"
+   },
+   "pts": [
+    {
+     "si": "**පඩිය:** හැම මාසෙම එකම ගාණ. ඒක තියෙන්නේ overhead එකේ, ඒ නිසා මිලට ඇතුළත්.",
+     "en": "**Salary:** the same amount every month. In overhead, inside your prices."
+    },
+    {
+     "si": "**ලාභයෙන් කොටසක් (profit share):** tax, ණය, reserve වලට වෙන් කරලා ඉතුරු වෙන ලාභයෙන්, මාස තුනකට සැරයක්.",
+     "en": "**Profit share:** from profit left after tax, loans and reserves, once a quarter."
+    },
+    {
+     "si": "**Drawings:** අයිතිකරු තමන්ගේ පෞද්ගලික දේවල් වලට ගන්න සල්ලි. Tax වලදී මේක ගණන් ගන්න විදිහ business එකේ වර්ගය අනුව වෙනස් වෙනවා, ඒ නිසා accountant ගෙන් අහන්න.",
+     "en": "**Drawings:** money the owner takes personally. How tax treats it depends on the business type; ask your accountant."
+    }
+   ]
+  },
+  {
+   "art": "buckets",
+   "h": {
+    "si": "හැම රුපියලකටම තැනක්",
+    "en": "Every rupee has a place"
+   },
+   "t": {
+    "si": "එන සල්ලි කොටස් වලට බෙදන්න: materials සහ labour, overhead (පඩිත් එක්ක), tax වලට වෙන් කරන ගාණ, reserve එක (හදිසියකට මාස 2–3ක fixed වියදම්), business එක ලොකු කරන්න. Business bank account එකයි පෞද්ගලික account එකයි වෙන වෙනම තියාගන්න.",
+    "en": "Split money that comes in: materials and labour, overhead (including salaries), money set aside for tax, a reserve (2–3 months of fixed costs), and growth. Keep business and personal bank accounts separate."
+   }
+  },
+  {
+   "art": "funnel",
+   "h": {
+    "si": "පඩිය sales target එකට ගැට ගහන්න",
+    "en": "Link salaries to the target"
+   },
+   "t": {
+    "si": "පඩි දෙකයි workshop වියදම් ටිකයි එකතු කරලා, මාසෙකට අඩුම ගාණේ ඕන ලාභය කීයද කියලා හොයන්න. ඒක එක job එකකින් සාමාන්‍යයෙන් එන ලාභයෙන් බෙදුවම, මාසෙට jobs කීයක් ඕනද කියලා එනවා. ඔයාගේ sales target එක කවදාවත් ඊට වඩා අඩු වෙන්න බෑ.",
+    "en": "Add both salaries and workshop costs to find the minimum profit you need each month. Divide by the average profit per job to get the jobs you need. That is the floor of your sales target."
+   }
+  }
+ ],
+ "practical": {
+  "min": 15,
+  "title": {
+   "si": "අපේ පඩි plan එක",
+   "en": "Our salary plan"
+  },
+  "warn": {
+   "si": "ගණන් හදන එක විතරයි. ඔයාලගේම පොත් (Zoho) පාවිච්චි කරන්න.",
+   "en": "Numbers only; use your own books."
+  },
+  "steps": [
+   {
+    "si": "ඔයාලා දෙන්නටම මාසෙට ඕන පඩිය ලියන්න.",
+    "en": "Write the monthly salary each of you needs."
+   },
+   {
+    "si": "ඒක overhead එකට එකතු කරලා, මාසෙට jobs කීයක් ඕනද කියලා හොයන්න.",
+    "en": "Add it to overhead and work out the jobs needed each month."
+   },
+   {
+    "si": "Reserve එකට මාසෙට කීයක් වෙන් කරනවද කියලා තීරණය කරන්න.",
+    "en": "Decide a monthly amount for the reserve."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "පඩිය හැම මාසෙම එකම දවසට ගන්න. මැද මැද business එකෙන් සල්ලි ගන්න එපා.",
+   "en": "Pay yourselves on the same day every month; no dipping in between."
+  },
+  {
+   "si": "මුලින් පොඩි පඩියකින් පටන් අරන්, sales වැඩි වෙන විදිහට මාස තුනකට සැරයක් පඩිය වැඩි කරන්න.",
+   "en": "Start with a modest salary and raise it each quarter as sales grow."
+  },
+  {
+   "si": "ලාභය බෙදාගන්න කලින් tax එකටයි reserve එකටයි සල්ලි වෙන් කරන්න.",
+   "en": "Set aside tax and reserve before sharing profit."
+  },
+  {
+   "si": "දෙන්නා කරන්නේ මොන වැඩද, දෙන්නාගේ පඩි කීයද කියලා ලියලා එකඟ වෙන්න. පවුලේ business වල රණ්ඩු නොවෙන්න මේක ගොඩක් උදව් වෙනවා.",
+   "en": "Agree in writing on each owner's role and pay. In family businesses this prevents fights."
+  },
+  {
+   "si": "Loan එකක් ගත්තොත්, පඩි ගන්න කලින් වාරිකේට සල්ලි වෙන් කරන්න.",
+   "en": "If you take a loan, set aside the installment before salaries."
+  },
+  {
+   "si": "මාසෙට සැරයක් P&L එක බලලා ඇත්තම ලාභය කීයද කියලා දැනගන්න.",
+   "en": "Check the P&L monthly so you know the real profit."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Owner's salary",
+   "si": "අයිතිකරුට හැම මාසෙම ලැබෙන පඩිය",
+   "en": "The owner's monthly pay"
+  },
+  {
+   "term": "Drawings",
+   "si": "අයිතිකරු පෞද්ගලික වියදම් වලට ගන්න සල්ලි",
+   "en": "Money the owner takes for personal use"
+  },
+  {
+   "term": "Retained earnings",
+   "si": "Business එකේම තියාගන්න ලාභය",
+   "en": "Profit kept in the business"
+  },
+  {
+   "term": "Cash reserve",
+   "si": "හදිසියකට පැත්තකින් තියාගන්න සල්ලි",
+   "en": "Money kept for emergencies"
+  },
+  {
+   "term": "“Our salaries are built into overhead, so our prices cover them.”",
+   "si": "Partner කෙනෙක්ට හරි bank එකට හරි කියන හැටි",
+   "en": "How to say it to a partner or bank"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "අයිතිකරුවන්ගේ පඩි දාන්න ඕනේ කොතනටද?",
+    "en": "Where should owner salaries sit?"
+   },
+   "o": [
+    {
+     "si": "Overhead එකට, ඒ නිසා මිලට ඇතුළත්",
+     "en": "In overhead, inside prices"
+    },
+    {
+     "si": "කොහේවත් දාන්නේ නෑ",
+     "en": "Nowhere"
+    },
+    {
+     "si": "ලාභය ආවට පස්සේ විතරයි",
+     "en": "Only after profit"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "එතකොට මිලෙන් පඩිය cover වෙනවා.",
+    "en": "Then prices cover the pay."
+   }
+  },
+  {
+   "q": {
+    "si": "Reserve එක දළ වශයෙන් කීයක් විතර ඕනද?",
+    "en": "A rough reserve size?"
+   },
+   "o": [
+    {
+     "si": "මාස 2–3ක fixed වියදම්",
+     "en": "2–3 months of fixed costs"
+    },
+    {
+     "si": "එක දවසක වියදම",
+     "en": "One day's costs"
+    },
+    {
+     "si": "Reserve ඕන නෑ",
+     "en": "No reserve"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "අමාරු මාසෙකදී බේරෙන්න ඒක උදව් වෙනවා.",
+    "en": "Protection for hard months."
+   }
+  },
+  {
+   "q": {
+    "si": "ලාභය බෙදාගන්න කලින් මොකද කරන්නේ?",
+    "en": "Before sharing profit?"
+   },
+   "o": [
+    {
+     "si": "Tax එකටයි reserve එකටයි වෙන් කරනවා",
+     "en": "Set aside tax and reserve"
+    },
+    {
+     "si": "ඔක්කොම ගන්නවා",
+     "en": "Take it all"
+    },
+    {
+     "si": "Car එකක් ගන්නවා",
+     "en": "Buy a car"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "මුලින් වෙන් කරලා, ඊට පස්සේ බෙදන්න.",
+    "en": "Set aside first, then share."
+   }
+  },
+  {
+   "q": {
+    "si": "Business account එකයි පෞද්ගලික account එකයි?",
+    "en": "Business and personal accounts?"
+   },
+   "o": [
+    {
+     "si": "දෙකටම එක account එකක්",
+     "en": "One shared account"
+    },
+    {
+     "si": "වෙන වෙනම",
+     "en": "Separate"
+    },
+    {
+     "si": "Account ඕන නෑ",
+     "en": "No account"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "එතකොට තමයි ඇත්ත ලාභය පේන්නේ.",
+    "en": "That is how you see the real profit."
+   }
+  }
+ ],
+ "sources": []
+}
