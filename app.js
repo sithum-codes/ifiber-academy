@@ -3,8 +3,8 @@
 // Progress: localStorage, with optional sync to a private GitHub gist.
 {
 const T = {
- si: {tabToday:'අද', tabSkills:'Skills', tabSettings:'Settings', today:'අද පාඩම', start:'පාඩම පටන් ගන්න · පැය 1', lesson:'පාඩම', practical:'Practical', quiz:'Quiz', notes:'සටහන්', min:'min', optional:'විකල්ප', proTip:'Pro tip', why:'ඇයි මට මේක ඕනේ?', benefit:'මට ලැබෙන වාසි', story:'කතාවක්', tipsH:'Tips සහ tricks', terms:'Pro කෙනෙක් වගේ කතා කරන්න', optNote:'Practical එක අනිවාර්ය නෑ. Unit එක ඉවර වෙන්නේ quiz එකෙන්. Workshop එකට යන්න පුළුවන් දවසක කරන්න.', skip:'දැන් skip කරලා quiz එකට →',
-  thisWeek:'ඊළඟ පාඩම්', mySkills:'මගේ skills', whole:'මුළු පාඨමාලාව', units:'units', done:'ඉවරයි', next:'ඊළඟට', soon:'ළඟදීම', back:'← ආපසු', prev:'← පෙර', nxt:'ඊළඟ →',
+ si: {tabToday:'අද', tabSkills:'Skills', tabSettings:'Settings', today:'අද පාඩම', start:'පාඩම පටන් ගන්න · විනාඩි 15', lesson:'පාඩම', practical:'Practical', quiz:'Quiz', notes:'සටහන්', min:'min', optional:'විකල්ප', todaySkill:'අද skill එක', another:'වෙන පාඩමක් දෙන්න', area:'Area (m²)', layers:'Layers', withWaste:'Wastage 10% එක්ක', thick:'ඝනකම', proTip:'Pro tip', why:'ඇයි මට මේක ඕනේ?', benefit:'මට ලැබෙන වාසි', story:'කතාවක්', tipsH:'Tips සහ tricks', terms:'Pro කෙනෙක් වගේ කතා කරන්න', optNote:'Practical එක අනිවාර්ය නෑ. Unit එක ඉවර වෙන්නේ quiz එකෙන්. Workshop එකට යන්න පුළුවන් දවසක කරන්න.', skip:'දැන් skip කරලා quiz එකට →',
+  thisWeek:'අනිත් skills වල ඊළඟ පාඩම්', mySkills:'මගේ skills', whole:'මුළු පාඨමාලාව', units:'units', done:'ඉවරයි', next:'ඊළඟට', soon:'ළඟදීම', back:'← ආපසු', prev:'← පෙර', nxt:'ඊළඟ →',
   swipe:'පැත්තට swipe කරන්න', toPrac:'Practical එකට →', toQuiz:'Quiz එකට →', pass:'4 න් 3 ක් හරි නම් unit එක ඉවරයි.', right:'හරි! ', wrong:'නැහැ. ',
   passed:'Unit එක ඉවරයි. හොඳයි!', failed:'තව පොඩ්ඩයි. ආයෙ උත්සාහ කරන්න.', again:'නැවත කරන්න', toSkills:'Skills බලන්න', sources:'මූලාශ්‍ර',
   temp:'උෂ්ණත්වය °C', gel:'Gel time (min)', mekp:'MEKP', resinKg:'Resin (kg)', inRange:'TDS පරාසය ඇතුළේ', over:'2% ට වැඩියි: cracks සහ රස්නය අවදානම', under:'1% ට අඩුයි: හරියට cure නොවෙන්න පුළුවන්',
@@ -14,8 +14,8 @@ const T = {
   token:'GitHub token', saveSync:'Save කරලා sync කරන්න', syncNow:'දැන් sync කරන්න', forget:'Token එක අයින් කරන්න', synced:'Sync වුණා', syncFail:'Sync වුණේ නෑ', noTok:'Token එකක් නෑ',
   backup:'Backup', copy:'Copy', download:'Download', copied:'Copy වුණා', imp:'Backup එකක් paste කරලා Import කරන්න', import:'Import', imported:'Import වුණා', badJson:'මේක backup එකක් නෙවෙයි',
   notCert:'මෙය iFiber ඇතුළත ඉගෙනුම් app එකක්. පිළිගත් (accredited) certificate එකක් නොවේ.'},
- en: {tabToday:'Today', tabSkills:'Skills', tabSettings:'Settings', today:"Today's lesson", start:'Start lesson · 1 hour', lesson:'Lesson', practical:'Practical', quiz:'Quiz', notes:'Notes', min:'min', optional:'optional', proTip:'Pro tip', why:'Why do I need this?', benefit:'What I gain', story:'A story', tipsH:'Tips and tricks', terms:'Talk like a pro', optNote:'The practical is optional. The quiz finishes the unit. Do it on a day you are at the workshop.', skip:'Skip for now, to the quiz →',
-  thisWeek:'Coming up', mySkills:'My skills', whole:'Whole course', units:'units', done:'Done', next:'Next', soon:'Soon', back:'← Back', prev:'← Back', nxt:'Next →',
+ en: {tabToday:'Today', tabSkills:'Skills', tabSettings:'Settings', today:"Today's lesson", start:'Start lesson · 15 min', lesson:'Lesson', practical:'Practical', quiz:'Quiz', notes:'Notes', min:'min', optional:'optional', todaySkill:"today's skill", another:'Give me another lesson', area:'Area (m²)', layers:'Layers', withWaste:'Including 10% wastage', thick:'thickness', proTip:'Pro tip', why:'Why do I need this?', benefit:'What I gain', story:'A story', tipsH:'Tips and tricks', terms:'Talk like a pro', optNote:'The practical is optional. The quiz finishes the unit. Do it on a day you are at the workshop.', skip:'Skip for now, to the quiz →',
+  thisWeek:'Next in other skills', mySkills:'My skills', whole:'Whole course', units:'units', done:'Done', next:'Next', soon:'Soon', back:'← Back', prev:'← Back', nxt:'Next →',
   swipe:'Swipe sideways', toPrac:'To the practical →', toQuiz:'To the quiz →', pass:'3 of 4 right finishes the unit.', right:'Right! ', wrong:'Not quite. ',
   passed:'Unit done. Well done!', failed:'Nearly. Try again.', again:'Try again', toSkills:'See skills', sources:'Sources',
   temp:'Temperature °C', gel:'Gel time (min)', mekp:'MEKP', resinKg:'Resin (kg)', inRange:'Inside the TDS range', over:'Over 2%: risk of cracks and heat', under:'Under 1%: may not cure properly',
@@ -60,25 +60,32 @@ function chrome(tab){
  document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
  const s = streak(); $('#streak').textContent = s ? s + ' ' + tx('streak') : '';
 }
-function nextUnit(){for(const s of SK.skills) for(const u of s.units) if(u.ready && !isDone(u.id)) return {s, u}; return null}
-function uState(u, s){if(isDone(u.id)) return 'done'; if(!u.ready) return 'lock'; const nx = nextUnit(); return nx && nx.u.id === u.id ? 'next' : ''}
+const nextIn = s => s.units.find(u => u.ready && !isDone(u.id));
+function picks(){return SK.skills.map(s => ({s, u: nextIn(s)})).filter(x => x.u)}
+function todayPick(){
+ const c = picks(); if(!c.length) return null;
+ const day = Math.floor(new Date(today() + 'T00:00:00').getTime() / 864e5), sh = ls.get('ifa-shuffle', {d:'', n:0});
+ return c[(day + (sh.d === today() ? sh.n : 0)) % c.length];
+}
+function uState(u, s){if(isDone(u.id)) return 'done'; if(!u.ready) return 'lock'; const nx = nextIn(s); return nx && nx.id === u.id ? 'next' : ''}
+const unitNo = id => {for(const s of SK.skills){const i = s.units.findIndex(u => u.id === id); if(i >= 0) return i + 1} return ''};
 function uRow(u, s, i){
  const st = uState(u, s), lab = st === 'done' ? tx('done') : st === 'next' ? tx('next') : st === 'lock' ? tx('soon') : '';
  return '<button type="button" class="u ' + st + '"' + (u.ready ? ' data-go="unit-' + u.id + '"' : '') + '><span class="n">' + (i + 1) + '</span><span><b>' + esc(L(u.title)) + '</b><small>' + esc(L(s.title)) + (lab ? ' · ' + esc(lab) : '') + '</small></span></button>';
 }
 
 function vToday(){
- const nx = nextUnit();
+ const nx = todayPick();
  let h = '';
  if(nx){
-  h += '<div class="hero"><div><h2>' + esc(tx('today')) + '</h2><p>' + esc(L(nx.s.title)) + ' · Unit ' + (nx.s.units.indexOf(nx.u) + 1) + '<br><b style="color:#fff">' + esc(L(nx.u.title)) + '</b></p></div><div class="bob">' + ART.drop + '</div></div>';
-  h += '<div class="plan"><div><b>15</b>' + esc(tx('min') + ' ' + tx('lesson')) + '</div><div><b>25</b>' + esc(tx('min') + ' ' + tx('practical') + ' (' + tx('optional') + ')') + '</div><div><b>10</b>' + esc(tx('min') + ' ' + tx('quiz')) + '</div><div><b>10</b>' + esc(tx('min') + ' ' + tx('notes')) + '</div></div>';
-  h += '<button class="btn" type="button" data-go="unit-' + nx.u.id + '">' + esc(tx('start')) + '</button>';
+  h += '<div class="hero"><div><h2>' + esc(tx('today')) + '</h2><p>' + esc(L(nx.s.title)) + ' · Unit ' + unitNo(nx.u.id) + '<br><b style="color:#fff">' + esc(L(nx.u.title)) + '</b></p></div><div class="bob">' + ART.drop + '</div></div>';
+  h += '<div class="plan"><div><b>10</b>' + esc(tx('min') + ' ' + tx('lesson')) + '</div><div><b>5</b>' + esc(tx('min') + ' ' + tx('quiz')) + '</div><div><b>+</b>' + esc(tx('practical') + ' (' + tx('optional') + ')') + '</div><div><b>' + esc(L(nx.s.title).split(' ')[0]) + '</b>' + esc(tx('todaySkill')) + '</div></div>';
+  h += '<button class="btn" type="button" data-go="unit-' + nx.u.id + '">' + esc(tx('start')) + '</button>' + (picks().length > 1 ? '<button class="btn ghost" type="button" id="another" style="margin-top:8px">' + esc(tx('another')) + '</button>' : '');
  } else h += '<div class="hero"><div><h2>' + esc(tx('today')) + '</h2><p>' + esc(tx('allDone')) + '</p></div><div>' + ART.drop + '</div></div>';
- const all = []; SK.skills.forEach(s => s.units.forEach((u, i) => all.push([u, s, i])));
- const start = Math.max(0, all.findIndex(([u]) => !isDone(u.id)));
- h += '<h3 style="margin-top:20px">' + esc(tx('thisWeek')) + '</h3><div class="list">' + all.slice(start, start + 5).map(([u, s, i]) => uRow(u, s, i)).join('') + '</div>';
+ const others = picks().filter(x => !nx || x.u.id !== nx.u.id);
+ if(others.length) h += '<h3 style="margin-top:20px">' + esc(tx('thisWeek')) + '</h3><div class="list">' + others.map(x => uRow(x.u, x.s, unitNo(x.u.id) - 1)).join('') + '</div>';
  main.innerHTML = h;
+ if($('#another')) $('#another').onclick = () => {const sh = ls.get('ifa-shuffle', {d:'', n:0}); ls.set('ifa-shuffle', {d:today(), n:(sh.d === today() ? sh.n : 0) + 1}); vToday()};
 }
 function vSkills(){
  const tot = SK.skills.reduce((a, s) => a + s.units.length, 0), dn = SK.skills.reduce((a, s) => a + s.units.filter(u => isDone(u.id)).length, 0), p = Math.round(dn / tot * 100);
@@ -99,7 +106,7 @@ async function vUnit(id){
  stage = 0; drawUnit();
 }
 function head(){
- return '<button class="btn ghost small" type="button" data-go="skill-' + esc(U.skill) + '">' + esc(tx('back')) + '</button><h2 style="margin-top:12px">Unit ' + U.n + ': ' + esc(L(U.title)) + '</h2><div class="steps">' + [0, 1, 2].map(i => '<span class="' + (i <= stage ? 'on' : '') + '"></span>').join('') + '</div>';
+ return '<button class="btn ghost small" type="button" data-go="skill-' + esc(U.skill) + '">' + esc(tx('back')) + '</button><h2 style="margin-top:12px">Unit ' + unitNo(U.id) + ': ' + esc(L(U.title)) + '</h2><div class="steps">' + [0, 1, 2].map(i => '<span class="' + (i <= stage ? 'on' : '') + '"></span>').join('') + '</div>';
 }
 function drawUnit(){
  window.scrollTo(0, 0);
@@ -109,7 +116,7 @@ function lessonView(){
  const H = k => ({si:T.si[k], en:T.en[k]});
  const all = [].concat(U.why ? [{art:'why', h:H('why'), t:U.why}] : [], U.benefit ? [{art:'gain', h:H('benefit'), t:U.benefit}] : [], U.story ? [{h:H('story'), story:U.story}] : [], U.slides,
   U.tips ? [{art:'tip', h:H('tipsH'), pts:U.tips, tipS:true}] : [], U.terms ? [{h:H('terms'), terms:U.terms}] : []);
- const sl = all.map(s => '<div class="slide' + (s.tipS ? ' tip' : '') + '"><h2>' + esc(L(s.h)) + '</h2><div class="art">' + (ART[s.art] || '') + '</div>' + (s.t ? '<p>' + fmt(L(s.t)) + '</p>' : '') + (s.pts ? '<ul>' + s.pts.map(p => '<li>' + fmt(L(p)) + '</li>').join('') + '</ul>' : '') + (s.story ? s.story.map((b, i) => '<div class="frame"><span class="fn">' + (i + 1) + '</span><p>' + fmt(L(b)) + '</p></div>').join('') : '') + (s.terms ? '<dl class="terms">' + s.terms.map(t => '<dt>' + esc(t.term) + '</dt><dd>' + esc(L(t)) + '</dd>').join('') + '</dl>' : '') + (s.widget === 'mekp' ? mekpHTML() : '') + '</div>').join('');
+ const sl = all.map(s => '<div class="slide' + (s.tipS ? ' tip' : '') + '"><h2>' + esc(L(s.h)) + '</h2><div class="art">' + (ART[s.art] || '') + '</div>' + (s.t ? '<p>' + fmt(L(s.t)) + '</p>' : '') + (s.pts ? '<ul>' + s.pts.map(p => '<li>' + fmt(L(p)) + '</li>').join('') + '</ul>' : '') + (s.story ? s.story.map((b, i) => '<div class="frame"><span class="fn">' + (i + 1) + '</span><p>' + fmt(L(b)) + '</p></div>').join('') : '') + (s.terms ? '<dl class="terms">' + s.terms.map(t => '<dt>' + esc(t.term) + '</dt><dd>' + esc(L(t)) + '</dd>').join('') + '</dl>' : '') + (s.widget === 'mekp' ? mekpHTML() : '') + (s.widget === 'lam' ? lamHTML() : '') + '</div>').join('');
  main.innerHTML = head() + '<p style="color:var(--mut);margin:0 0 8px">' + fmt(L(U.intro)) + '<br><small>' + esc(tx('swipe')) + '</small></p><div class="deck" id="deck">' + sl + '</div><div class="dots" id="dots">' + all.map(() => '<i></i>').join('') + '</div><div class="row2"><button class="btn ghost" type="button" id="pv">' + esc(tx('prev')) + '</button><button class="btn" type="button" id="nx">' + esc(tx('nxt')) + '</button></div>';
  const deck = $('#deck'), sls = [...deck.children], dots = [...$('#dots').children]; let cur = 0;
  const mark = () => dots.forEach((d, i) => d.classList.toggle('on', i === cur));
@@ -118,9 +125,15 @@ function lessonView(){
  const mv = d => {const n = cur + d; if(n >= sls.length){io.disconnect(); stage = 1; drawUnit(); return} if(n < 0) return; sls[n].scrollIntoView({behavior:'smooth', block:'nearest', inline:'center'})};
  $('#pv').onclick = () => mv(-1); $('#nx').onclick = () => mv(1);
  document.onkeydown = e => {if(stage !== 0 || !$('#deck')) return; if(e.key === 'ArrowRight') mv(1); if(e.key === 'ArrowLeft') mv(-1)};
- if($('#mk-kg')) mekpWire();
+ if($('#mk-kg')) mekpWire(); if($('#lm-a')) lamWire();
 }
 function mekpHTML(){return '<div><label for="mk-kg">' + esc(tx('resinKg')) + '</label><input id="mk-kg" type="number" min="0" step="0.1" value="2" inputmode="decimal"><label for="mk-p">' + esc(tx('mekp')) + ': <b id="mk-pv">1.5</b>%</label><input id="mk-p" type="range" min="0.5" max="3" step="0.25" value="1.5"><div class="out"><b id="mk-g"></b><div id="mk-w" style="font-size:14px"></div></div></div>'}
+function lamHTML(){return '<div><div class="row2"><div><label for="lm-a">' + esc(tx('area')) + '</label><input id="lm-a" type="number" min="0" step="0.5" value="21" inputmode="decimal"></div><div><label for="lm-l">' + esc(tx('layers')) + '</label><input id="lm-l" type="number" min="1" step="1" value="2" inputmode="numeric"></div></div><label for="lm-g">Mat g/m²</label><input id="lm-g" type="number" min="100" step="150" value="450" inputmode="numeric"><div class="out" id="lm-o"></div></div>'}
+function lamWire(){
+ const f = () => {const a = parseFloat($('#lm-a').value) || 0, l = parseFloat($('#lm-l').value) || 0, g = parseFloat($('#lm-g').value) || 0, mat = a * l * g / 1000, res = mat * 2.5, r1 = v => Math.round(v * 10) / 10;
+  $('#lm-o').innerHTML = '<b>' + r1(mat * 1.1) + ' kg</b> mat<br><b>' + r1(res * 1.1) + ' kg</b> resin<br>' + esc(tx('withWaste')) + ' · MEKP 1.5% ≈ ' + r1(res * 1.1 * 15) + ' g · ' + esc(tx('thick')) + ' ≈ ' + r1(l * g / 450) + ' mm'};
+ ['#lm-a', '#lm-l', '#lm-g'].forEach(i => $(i).oninput = f); f();
+}
 function mekpWire(){
  const f = () => {const kg = parseFloat($('#mk-kg').value) || 0, p = parseFloat($('#mk-p').value) || 0, g = kg * 1000 * p / 100;
   $('#mk-pv').textContent = p; $('#mk-g').textContent = (Math.round(g * 10) / 10) + ' g MEKP'; $('#mk-w').textContent = p > 2 ? tx('over') : p < 1 ? tx('under') : tx('inRange')};
@@ -140,7 +153,7 @@ function pracView(){
 function quizView(){
  const Q = U.quiz, got = {};
  main.innerHTML = head() + '<h2>' + esc(tx('quiz')) + '</h2><p class="note">' + esc(tx('pass')) + '</p><div id="qz">' + Q.map((q, i) => '<div class="q" data-i="' + i + '"><b>' + (i + 1) + '. ' + esc(L(q.q)) + '</b><div class="opts">' + q.o.map((o, j) => '<button type="button" data-j="' + j + '">' + esc(L(o)) + '</button>').join('') + '</div><div class="ex"></div></div>').join('') + '</div><div class="res" id="res" hidden></div>' +
-  '<h3 style="margin-top:20px">' + esc(tx('sources')) + '</h3><ul class="src">' + U.sources.map(s => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a></li>').join('') + '</ul>';
+  (U.sources && U.sources.length ? '<h3 style="margin-top:20px">' + esc(tx('sources')) + '</h3>' : '') + '<ul class="src">' + (U.sources || []).map(s => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a></li>').join('') + '</ul>';
  $('#qz').onclick = e => {
   const b = e.target.closest('button[data-j]'); if(!b) return;
   const qd = b.closest('.q'), i = +qd.dataset.i; if(i in got) return;

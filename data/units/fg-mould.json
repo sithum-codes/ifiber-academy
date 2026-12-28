@@ -1,0 +1,324 @@
+{
+ "id": "fg-mould",
+ "skill": "fg",
+ "n": 8,
+ "title": {
+  "si": "Mould හදන හැටි: MDF සහ ලී plugs",
+  "en": "Making moulds: MDF and wood plugs"
+ },
+ "intro": {
+  "si": "හොඳ mould එකක් හදන්නේ හොඳ plug (master) එකකින්. MDF සහ ලී sponge වගේ resin උරනවා. හරියට seal කරලා release කළොත් mould එක ලස්සනට ගැලවෙනවා.",
+  "en": "A good mould comes from a good plug (master). MDF and wood soak up resin like a sponge. Seal and release them properly and the mould comes off clean."
+ },
+ "why": {
+  "si": "Seal නොකරපු MDF එකකට resin උරලා plug එකයි mould එකයි ඇලෙනවා, දෙකම නැති වෙනවා. අකුරු වගේ සියුම් වැඩ වල මේක වැඩිපුර වෙනවා.",
+  "en": "Unsealed MDF soaks up resin, the plug and mould bond together, and you lose both. It happens most on fine work like letters."
+ },
+ "benefit": {
+  "si": "එක plug එකකින් හොඳ moulds කිහිපයක්, නැවත නැවත හදන්න ඕන නෑ, අකුරු සහ logos වලට customers ලාට වැඩි මිලක්.",
+  "en": "Several good moulds from one plug, no rework, and letters and logos you can sell at a better price."
+ },
+ "story": [
+  {
+   "si": "අකුරු නම් පුවරුවක් MDF එකෙන් CNC කරලා කෙලින්ම gelcoat සහ mat දානවා.",
+   "en": "Name letters are CNC cut in MDF and gelcoat and mat go straight on."
+  },
+  {
+   "si": "ගලවද්දී mould එක ඇලිලා. MDF එක ඉරිලා, අකුරු කැඩිලා. දවස් 2 ක වැඩ නැති වෙනවා.",
+   "en": "On release the mould is stuck. The MDF tears and the letters break. Two days of work lost."
+  },
+  {
+   "si": "ඊළඟ වතාවේ: sealer coats 3 ක්, sand කරලා දිලිසෙනකම්, wax 5 ක්, PVA එකක්, අකුරු වලට 3° draft. Mould එක 'ටක්' ගාලා ගැලවෙනවා.",
+   "en": "Next time: 3 sealer coats sanded to a gloss, 5 coats of wax, a PVA film, and 3° draft on the letters. The mould pops off cleanly."
+  }
+ ],
+ "slides": [
+  {
+   "art": "mdf",
+   "h": {
+    "si": "MDF = sponge එකක්",
+    "en": "MDF is a sponge"
+   },
+   "t": {
+    "si": "MDF සහ ලී වල සිදුරු තියෙනවා. Resin ඒ සිදුරු වලට ගිහින් cure වුණාම plug එකට 'මුල් ඇදලා' අල්ලනවා. Wax විතරක් මදි: මුලින්ම සිදුරු වහන්න ඕනේ.",
+    "en": "MDF and wood are full of pores. Resin flows in, cures and grips the plug like roots. Wax alone is not enough: first close the pores."
+   }
+  },
+  {
+   "art": "sealer",
+   "h": {
+    "si": "1. Seal කරන්න",
+    "en": "1. Seal it"
+   },
+   "pts": [
+    {
+     "si": "Sealer coats 2–3 ක්. MDF අද්දර (cut edges) වැඩිපුරම උරනවා, එතනට අමතර coats.",
+     "en": "2–3 coats of sealer. Cut MDF edges soak the most, so give them extra coats."
+    },
+    {
+     "si": "Coat අතර sand කරන්න (උදා: 320 → 600 grit). අන්තිමට දිලිසෙන, සිදුරු නැති මතුපිටක් ඕනේ.",
+     "en": "Sand between coats (e.g. 320 → 600 grit). You want a glossy surface with no pores."
+    },
+    {
+     "si": "Styrene සමහර lacquers සහ paints මෘදු කරනවා. 2-pack sealer (polyurethane හෝ epoxy) හොඳයි. මුලින් scrap කෑල්ලක test කරන්න.",
+     "en": "Styrene softens some lacquers and paints. A 2-pack sealer (polyurethane or epoxy) is safer. Test on a scrap piece first."
+    },
+    {
+     "si": "Sealer එක සම්පූර්ණයෙන් cure වෙන්න දෙන්න (TDS බලන්න).",
+     "en": "Let the sealer cure fully (check its TDS)."
+    }
+   ]
+  },
+  {
+   "art": "draft",
+   "h": {
+    "si": "2. Draft සහ undercuts",
+    "en": "2. Draft and undercuts"
+   },
+   "pts": [
+    {
+     "si": "හැම පැත්තකටම **draft angle** එකක් (අවම 1–3°). අකුරු සහ තුනී කෑලි වලට 3° පමණ.",
+     "en": "Give every side a **draft angle** (at least 1–3°). About 3° on letters and thin details."
+    },
+    {
+     "si": "**Undercut** එකක් (ඇතුළට කැපුණ තැනක්) තියෙනවා නම් mould එක ගැලවෙන්නේ නෑ. Plug එකෙන්ම ඒවා අයින් කරන්න, නැත්නම් කෑලි mould එකක්.",
+     "en": "An **undercut** (a hook-in shape) locks the mould. Remove it on the plug, or make a split mould."
+    },
+    {
+     "si": "ඇතුළු කොන් වලට පොඩි radius (fillet) එකක්. තියුණු කොන් වල mat හරියට නැමෙන්නේ නෑ.",
+     "en": "Put a small radius (fillet) in inside corners. Mat does not bend into sharp corners."
+    }
+   ]
+  },
+  {
+   "art": "waxpva",
+   "h": {
+    "si": "3. Release කරන්න",
+    "en": "3. Release it"
+   },
+   "pts": [
+    {
+     "si": "අලුත් plug එකකට mould release wax coats 4–6 ක්. හැම coat එකක්ම ටික වෙලාවක් තියලා polish කරන්න.",
+     "en": "4–6 coats of mould release wax on a new plug. Let each coat haze, then buff it."
+    },
+    {
+     "si": "ඊට උඩින් **PVA** release film එකක් (තුනී, එකම විදිහට). අලුත් හෝ සිදුරු සහිත plugs වලට ආරක්ෂාව දෙගුණයි.",
+     "en": "Then a thin, even **PVA** release film. Double protection for new or porous plugs."
+    },
+    {
+     "si": "PVA වියළුණාම විතරක් tooling gelcoat දාන්න.",
+     "en": "Apply tooling gelcoat only once the PVA is dry."
+    }
+   ]
+  },
+  {
+   "art": "mouldstack",
+   "h": {
+    "si": "4. Mould එක ගොඩනගන්න",
+    "en": "4. Build the mould"
+   },
+   "t": {
+    "si": "Tooling gelcoat → තුනී mat layer එක (air නැතුව) → ඉතුරු layers කිහිපයකට, රස්නෙ අඩු වෙන්න දෙමින් → ලොකු පැතලි තැන් වලට stiffeners. Mould එක කෑලි වලට වඩා ඝන සහ ශක්තිමත් වෙන්න ඕනේ. ගලවන්න කලින් හොඳටම cure වෙන්න දෙන්න.",
+    "en": "Tooling gelcoat → a thin first mat layer with no air → the rest in stages, letting heat drop → stiffeners on large flat areas. A mould must be thicker and stiffer than the parts. Let it cure fully before release."
+   }
+  }
+ ],
+ "practical": {
+  "min": 40,
+  "title": {
+   "si": "MDF test plug එකක්",
+   "en": "An MDF test plug"
+  },
+  "warn": {
+   "si": "Goggles + gloves + respirator. Sanding වලට dust mask. MEKP නීති මතක තියාගන්න.",
+   "en": "Goggles, gloves and respirator. Dust mask for sanding. Remember the MEKP rules."
+  },
+  "steps": [
+   {
+    "si": "15 × 15 cm MDF කෑලි දෙකක් කපන්න. එකක් seal කරන්න, අනිත් එක එහෙමම.",
+    "en": "Cut two 15 × 15 cm MDF pieces. Seal one, leave the other bare."
+   },
+   {
+    "si": "Seal කරපු එක sand කරලා wax 4 ක් සහ PVA. අනිත් එකට wax විතරක්.",
+    "en": "Sand the sealed one, then 4 coats of wax and PVA. Give the bare one wax only."
+   },
+   {
+    "si": "දෙකටම gelcoat + mat layer 2 ක්. පැය 24 කින් ගලවන්න.",
+    "en": "Gelcoat and 2 mat layers on both. Release after 24 hours."
+   },
+   {
+    "si": "වෙනස බලලා team එකට පෙන්නන්න. ඒක තමයි හොඳම training එක.",
+    "en": "Compare them and show the team. That is the best training."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "අලුත් plug එකකට කලින් scrap කෑල්ලක මුළු system එකම (sealer, wax, PVA, gelcoat) test කරන්න.",
+   "en": "Before a new plug, test the whole system (sealer, wax, PVA, gelcoat) on a scrap piece."
+  },
+  {
+   "si": "MDF අද්දරට sealer එක thin කරලා මුලින් 'උරාගන්න' coat එකක් දාන්න.",
+   "en": "On MDF edges, brush a thinned first sealer coat that soaks in."
+  },
+  {
+   "si": "Wax එක 'වැඩියෙන් ගාලා, හොඳට polish' කරන්න. Polish නොකරපු wax එකෙන් මතුපිට අඳුරුයි.",
+   "en": "Apply wax generously and buff it well. Unbuffed wax leaves a dull surface."
+  },
+  {
+   "si": "ගලවද්දී plastic wedges (ලී හෝ යකඩ නෙවෙයි) සහ compressed air.",
+   "en": "Release with plastic wedges (not wood or metal) and compressed air."
+  },
+  {
+   "si": "අලුත් mould එකකින් කෑලි 3–5 ක් ගන්නකම් හැම වතාවෙම wax කරන්න.",
+   "en": "Wax a new mould before every pull for the first 3–5 parts."
+  },
+  {
+   "si": "Mould එකට අංකයක් සහ 'pulls' log එකක්: කීයක් ගත්තද, කවදා wax කළාද.",
+   "en": "Number each mould and keep a pulls log: how many parts and when it was waxed."
+  },
+  {
+   "si": "CNC drawing එකේදීම draft එක දාන්න, පස්සේ හදන්න අමාරුයි.",
+   "en": "Put draft in the CNC drawing; it is hard to add later."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Plug / master",
+   "si": "Mould එක ගන්න මුල් හැඩය",
+   "en": "The original shape the mould is taken from"
+  },
+  {
+   "term": "Draft angle",
+   "si": "ගැලවෙන්න දෙන පොඩි ඇලය",
+   "en": "The slight slope that lets it release"
+  },
+  {
+   "term": "Undercut",
+   "si": "ගැලවෙන්න නොදෙන ඇතුළට කැපුණ හැඩය",
+   "en": "A hooked shape that stops release"
+  },
+  {
+   "term": "Release agent",
+   "si": "ඇලෙන එක නවත්තන wax / PVA",
+   "en": "Wax or PVA that stops sticking"
+  },
+  {
+   "term": "“The plug is sealed, waxed and PVA'd, with three degrees of draft.”",
+   "si": "Pro කෙනෙක් වගේ කියන හැටි",
+   "en": "How a pro says it"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "MDF plug එකක් ඇලෙන්න ප්‍රධාන හේතුව?",
+    "en": "Main reason an MDF plug sticks?"
+   },
+   "o": [
+    {
+     "si": "Resin සිදුරු වලට උරා ගැනීම",
+     "en": "Resin soaks into the pores"
+    },
+    {
+     "si": "Mat වැඩියි",
+     "en": "Too much mat"
+    },
+    {
+     "si": "Pigment",
+     "en": "Pigment"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "මුලින් seal කරන්න.",
+    "en": "Seal it first."
+   }
+  },
+  {
+   "q": {
+    "si": "අකුරු වලට draft එක?",
+    "en": "Draft on letters?"
+   },
+   "o": [
+    {
+     "si": "0°",
+     "en": "0°"
+    },
+    {
+     "si": "3° පමණ",
+     "en": "About 3°"
+    },
+    {
+     "si": "45°",
+     "en": "45°"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "ගැලවෙන්න පොඩි ඇලයක්.",
+    "en": "A small slope to release."
+   }
+  },
+  {
+   "q": {
+    "si": "හරි අනුපිළිවෙළ?",
+    "en": "Right order?"
+   },
+   "o": [
+    {
+     "si": "Wax → sealer → PVA",
+     "en": "Wax → sealer → PVA"
+    },
+    {
+     "si": "Sealer → sand → wax → PVA",
+     "en": "Sealer → sand → wax → PVA"
+    },
+    {
+     "si": "PVA → wax",
+     "en": "PVA → wax"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "සිදුරු වහලා, ඊට පස්සේ release.",
+    "en": "Close the pores, then release."
+   }
+  },
+  {
+   "q": {
+    "si": "Undercut එකක් තිබ්බොත්?",
+    "en": "If there is an undercut?"
+   },
+   "o": [
+    {
+     "si": "ප්‍රශ්නයක් නෑ",
+     "en": "No problem"
+    },
+    {
+     "si": "Mould එක ගැලවෙන්නේ නෑ",
+     "en": "The mould locks"
+    },
+    {
+     "si": "වේගයෙන් cure වෙනවා",
+     "en": "Faster cure"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "Plug එකෙන් අයින් කරන්න, නැත්නම් split mould.",
+    "en": "Remove it or use a split mould."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Scott Bader: polyester resins guide",
+   "url": "https://www.scottbader.com/knowledge-hub/composites/polyester-resins-guide/"
+  },
+  {
+   "name": "Fibre Glast: gelcoat troubleshooting (release)",
+   "url": "https://fibreglast.com/product/1384"
+  }
+ ]
+}

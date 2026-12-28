@@ -1,16 +1,16 @@
 {
- "version": 2,
+ "version": 3,
  "skills": [
   {
    "id": "fg",
    "color": "#ff7a1a",
    "title": {
-    "si": "Fiberglass",
-    "en": "Fiberglass"
+    "si": "Composites technician",
+    "en": "Composites technician"
    },
    "about": {
-    "si": "ආරක්ෂාව, resin, MEKP, materials, moulds, lay-up, lining, standards",
-    "en": "Safety, resin, MEKP, materials, moulds, lay-up, lining, standards"
+    "si": "Fiberglass ගැඹුරින්ම: chemicals, moulds, lay-up, lining, QC",
+    "en": "Fiberglass in depth: chemicals, moulds, lay-up, lining, QC"
    },
    "units": [
     {
@@ -50,20 +50,37 @@
      "title": {
       "si": "Mat, roving, core",
       "en": "Mat, roving and core"
-     }
+     },
+     "ready": true
     },
     {
      "id": "fg-5",
      "title": {
       "si": "Gelcoat, talc, pigment",
       "en": "Gelcoat, talc, pigment"
+     },
+     "ready": true
+    },
+    {
+     "id": "fg-chem",
+     "title": {
+      "si": "Workshop chemicals ඔක්කොම",
+      "en": "Every workshop chemical"
      }
     },
     {
-     "id": "fg-6",
+     "id": "fg-mould",
      "title": {
-      "si": "Release සහ moulds",
-      "en": "Release agents and moulds"
+      "si": "Mould හදන හැටි: MDF සහ ලී plugs",
+      "en": "Making moulds: MDF and wood plugs"
+     },
+     "ready": true
+    },
+    {
+     "id": "fg-release",
+     "title": {
+      "si": "Release system: wax, PVA",
+      "en": "Release systems: wax and PVA"
      }
     },
     {
@@ -74,10 +91,24 @@
      }
     },
     {
+     "id": "fg-design",
+     "title": {
+      "si": "ඝනකම, stiffeners, design",
+      "en": "Thickness, stiffeners, design"
+     }
+    },
+    {
      "id": "fg-8",
      "title": {
       "si": "GRP lining සහ waterproofing",
       "en": "GRP lining and waterproofing"
+     }
+    },
+    {
+     "id": "fg-tank",
+     "title": {
+      "si": "Tanks හදන හැටි",
+      "en": "Building tanks"
      }
     },
     {
@@ -107,20 +138,21 @@
    "id": "co",
    "color": "#3d6fb6",
    "title": {
-    "si": "Costing සහ materials",
-    "en": "Costing and materials"
+    "si": "QS සහ cost estimator",
+    "en": "QS and cost estimator"
    },
    "about": {
-    "si": "Material ගණනය, wastage, job costing, මිල, store",
-    "en": "Estimates, wastage, job costing, pricing, stores"
+    "si": "මැනීම, take-off, BOQ, wastage, job costing, quotation මිල",
+    "en": "Measuring, take-off, BOQ, wastage, job costing, quote prices"
    },
    "units": [
     {
      "id": "co-1",
      "title": {
-      "si": "Material ගණනය",
-      "en": "Estimating materials"
-     }
+      "si": "QS කවුද? Take-off සහ material ගණනය",
+      "en": "What a QS does: take-off and estimates"
+     },
+     "ready": true
     },
     {
      "id": "co-2",
@@ -132,22 +164,29 @@
     {
      "id": "co-3",
      "title": {
-      "si": "Job costing",
-      "en": "Job costing"
-     }
-    },
-    {
-     "id": "co-4",
-     "title": {
       "si": "Labour සහ overhead",
       "en": "Labour and overhead"
      }
     },
     {
+     "id": "co-4",
+     "title": {
+      "si": "Job costing",
+      "en": "Job costing"
+     }
+    },
+    {
      "id": "co-5",
      "title": {
-      "si": "Store සහ reorder",
-      "en": "Stores and reordering"
+      "si": "BOQ සහ quotation මිල",
+      "en": "BOQ and quotation pricing"
+     }
+    },
+    {
+     "id": "co-6",
+     "title": {
+      "si": "Variations සහ final account",
+      "en": "Variations and final account"
      }
     }
    ]
@@ -156,12 +195,12 @@
    "id": "ws",
    "color": "#0f8b8d",
    "title": {
-    "si": "Workshop setup",
-    "en": "Workshop setup"
+    "si": "Workshop සහ production manager",
+    "en": "Workshop and production manager"
    },
    "about": {
-    "si": "Layout, 5S, හුළඟ, ගිනි ආරක්ෂාව, chemical store, tools",
-    "en": "Layout, 5S, ventilation, fire safety, chemical store, tools"
+    "si": "Layout, 5S, ආරක්ෂාව, store, planning",
+    "en": "Layout, 5S, safety, stores, planning"
    },
    "units": [
     {
@@ -188,12 +227,19 @@
     {
      "id": "ws-4",
      "title": {
-      "si": "Chemical store",
-      "en": "Chemical store"
+      "si": "Chemical store සහ reorder",
+      "en": "Chemical store and reordering"
      }
     },
     {
      "id": "ws-5",
+     "title": {
+      "si": "Production planning",
+      "en": "Production planning"
+     }
+    },
+    {
+     "id": "ws-6",
      "title": {
       "si": "Tools සහ maintenance",
       "en": "Tools and maintenance"
@@ -205,8 +251,8 @@
    "id": "mk",
    "color": "#11804a",
    "title": {
-    "si": "Marketing",
-    "en": "Marketing"
+    "si": "Marketing executive",
+    "en": "Marketing executive"
    },
    "about": {
     "si": "Customer, brand, Facebook, WhatsApp, website, content",
@@ -254,8 +300,8 @@
    "id": "sa",
    "color": "#b5359b",
    "title": {
-    "si": "Sales",
-    "en": "Sales"
+    "si": "Sales executive",
+    "en": "Sales executive"
    },
    "about": {
     "si": "Enquiry, site visit, quotation, close, follow-up",
@@ -303,8 +349,8 @@
    "id": "pp",
    "color": "#c2540a",
    "title": {
-    "si": "මිනිස්සු සහ hiring",
-    "en": "People and hiring"
+    "si": "HR manager",
+    "en": "HR manager"
    },
    "about": {
     "si": "Hiring, training, වැටුප්, performance, නීති",
@@ -352,13 +398,6 @@
       "si": "විනය සහ labour නීති මූලික",
       "en": "Discipline and labour law basics"
      }
-    },
-    {
-     "id": "pp-6",
-     "title": {
-      "si": "තරුණ අයිතිකරුවෙක් විදිහට නායකත්වය",
-      "en": "Leading as a young owner"
-     }
     }
    ]
   },
@@ -366,12 +405,12 @@
    "id": "fi",
    "color": "#5b4bd6",
    "title": {
-    "si": "Finance",
-    "en": "Finance"
+    "si": "Accountant",
+    "en": "Accountant"
    },
    "about": {
-    "si": "Cash flow, පොත් තැබීම, P&L, margin, බැංකු, budget",
-    "en": "Cash flow, books, P&L, margin, banks, budget"
+    "si": "Cash flow, පොත්, P&L, margin, budget, මගේ වැටුප, ලාභය",
+    "en": "Cash flow, books, P&L, margin, budget, my salary, profit"
    },
    "units": [
     {
@@ -403,17 +442,10 @@
      }
     },
     {
-     "id": "fi-5",
-     "title": {
-      "si": "බැංකු සහ ණය",
-      "en": "Banks and loans"
-     }
-    },
-    {
      "id": "fi-6",
      "title": {
-      "si": "Budget සහ ඉලක්ක",
-      "en": "Budget and targets"
+      "si": "Budget",
+      "en": "Budgeting"
      }
     },
     {
@@ -436,11 +468,11 @@
    "id": "tx",
    "color": "#7a5c00",
    "title": {
-    "si": "Tax සහ නීතිය",
-    "en": "Tax and legal"
+    "si": "Tax සහ compliance",
+    "en": "Tax and compliance"
    },
    "about": {
-    "si": "ලියාපදිංචිය, income tax, VAT, EPF/ETF, IRD, contracts (පොදු දැනුම, තීරණ වලට tax adviser)",
+    "si": "ලියාපදිංචිය, income tax, VAT, EPF/ETF, IRD, contracts (පොදු දැනුම; තීරණ වලට tax adviser)",
     "en": "Registration, income tax, VAT, EPF/ETF, IRD, contracts (general knowledge; ask a tax adviser for decisions)"
    },
    "units": [
@@ -492,44 +524,66 @@
    "id": "ow",
    "color": "#334155",
    "title": {
-    "si": "Owner skills",
-    "en": "Owner skills"
+    "si": "Owner සහ CEO",
+    "en": "Owner and CEO"
    },
    "about": {
-    "si": "Planning, කාලය, දත්ත වලින් තීරණ, වර්ධනය",
-    "en": "Planning, time, decisions with data, growth"
+    "si": "ඉලක්ක, business analysis, business plan, බැංකු ණය, productivity",
+    "en": "Targets, business analysis, business plan, bank loans, productivity"
    },
    "units": [
     {
      "id": "ow-1",
      "title": {
-      "si": "ඉලක්ක සහ planning",
-      "en": "Goals and planning"
-     }
+      "si": "ඉලක්කයක් සහ action plan එකක්",
+      "en": "A target and an action plan"
+     },
+     "ready": true
     },
     {
      "id": "ow-2",
      "title": {
-      "si": "මගේ productivity වැඩි කරගැනීම",
-      "en": "Boosting my productivity"
+      "si": "Business එක analyse කරන හැටි",
+      "en": "Analysing the business"
      }
     },
     {
-     "id": "ow-2b",
+     "id": "ow-3",
+     "title": {
+      "si": "Business plan එකක් ලියන හැටි",
+      "en": "Writing a business plan"
+     }
+    },
+    {
+     "id": "ow-4",
+     "title": {
+      "si": "බැංකු සහ ණය: ඇයි, කොහොමද",
+      "en": "Banks and loans: why and how"
+     }
+    },
+    {
+     "id": "ow-5",
+     "title": {
+      "si": "බැංකුවට යද්දී සූදානම",
+      "en": "Getting ready for the bank"
+     }
+    },
+    {
+     "id": "ow-6",
+     "title": {
+      "si": "මගේ productivity",
+      "en": "My productivity"
+     }
+    },
+    {
+     "id": "ow-7",
      "title": {
       "si": "කාලය සහ ප්‍රමුඛතා",
       "en": "Time and priorities"
      }
     },
     {
-     "id": "ow-3",
-     "title": {
-      "si": "දත්ත වලින් තීරණ",
-      "en": "Decisions with data"
-     }
-    },
-    {
-     "id": "ow-4",
+     "id": "ow-8",
      "title": {
       "si": "අලුත් products සහ වර්ධනය",
       "en": "New products and growth"
