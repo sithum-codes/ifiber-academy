@@ -7,28 +7,28 @@
   "en": "Mat, roving and core"
  },
  "intro": {
-  "si": "Glass එකේ වර්ගය සහ බර තමයි කෑල්ලේ ශක්තිය, ඝනකම සහ resin කොච්චර යනවද කියලා තීරණය කරන්නේ.",
+  "si": "කෑල්ලේ ශක්තිය, ඝනකම, resin කොච්චර යනවද කියන එක තීරණය වෙන්නේ glass එකේ වර්ගයයි බරයි අනුව.",
   "en": "The type and weight of glass decide a part's strength, thickness and how much resin it drinks."
  },
  "why": {
-  "si": "Mat layers අඩු වුණොත් කෑල්ල කැඩෙනවා, වැඩි වුණොත් මිල වැඩියි. Resin වැඩිපුර දැම්මොත් බර වැඩියි, ශක්තිය වැඩි වෙන්නේ නෑ.",
+  "si": "Mat layers අඩු වුණොත් කෑල්ල කැඩෙනවා. වැඩි වුණොත් වියදම වැඩියි. Resin වැඩිපුර දැම්මොත් වැඩි වෙන්නේ බර විතරයි, ශක්තිය නෙවෙයි.",
   "en": "Too few layers and the part breaks; too many and it costs too much. Extra resin adds weight, not strength."
  },
  "benefit": {
-  "si": "හරි mat එක සහ layers ගණන තෝරලා ශක්තිමත්, ලාභ කෑලි. Resin ප්‍රමාණය කලින්ම ගණන් හදන්න පුළුවන්.",
+  "si": "හරි mat එකයි layers ගණනයි තෝරලා ශක්තිමත්, අඩු වියදමේ කෑලි හදන්න පුළුවන්. වැඩේ පටන් ගන්න කලින්ම resin කොච්චර ඕනෙද කියලා ගණන් හදන්නත් පුළුවන්.",
   "en": "You choose the right mat and number of layers for strong, economical parts, and you can work out resin before you start."
  },
  "story": [
   {
-   "si": "අලුත් සේවකයෙක් 'ශක්තිමත් වෙන්න' කියලා හැම layer එකකටම resin බාල්දියක් ගානවා.",
+   "si": "අලුත් වැඩකාරයෙක් 'ශක්තිමත් වෙන්න' කියලා හැම layer එකකටම ඕනෑවට වඩා resin ගානවා.",
    "en": "A new worker floods every layer with resin 'to make it strong'."
   },
   {
-   "si": "කෑල්ල බරයි, අද්දර කැඩෙනවා, resin ඉවර වෙලා job එක නවතිනවා.",
+   "si": "කෑල්ල බරයි, අද්දර crack වෙනවා, job එක මැදදී resin ඉවර වෙලා වැඩේ නවතිනවා.",
    "en": "The part is heavy, the edges crack, and the resin runs out mid-job."
   },
   {
-   "si": "ඊළඟ වතාවේ mat බර කිරලා resin 2.5 ගුණයක් විතරක් මනිනවා, roller එකෙන් තද කරනවා. කෑල්ල සැහැල්ලුයි, ශක්තිමත්.",
+   "si": "ඊළඟ සැරේ mat එක කිරලා, ඒ බර වගේ 2.5 ගුණයක් විතර resin මැනලා ගන්නවා. Roller එකෙන් හොඳට roll කරනවා. කෑල්ල සැහැල්ලුයි, ශක්තියත් වැඩියි.",
    "en": "Next time the mat is weighed, resin measured at about 2.5 times, and rolled out. The part is lighter and stronger."
   }
  ],
@@ -41,19 +41,19 @@
    },
    "pts": [
     {
-     "si": "**CSM (chopped strand mat):** කෙටි නූල් ඕනම පැත්තකට. හැඩ වලට ලේසියෙන් නැමෙනවා. 300 / 450 / 600 g/m².",
+     "si": "**CSM (chopped strand mat):** කෙටි නූල් හැම පැත්තටම විසිරිලා තියෙන්නේ. ඕනම හැඩයකට ලේසියෙන් නැමෙනවා. 300 / 450 / 600 g/m².",
      "en": "**CSM (chopped strand mat):** short strands in all directions. Bends easily into shapes. 300 / 450 / 600 g/m²."
     },
     {
-     "si": "**Woven roving:** රෙද්දක් වගේ වියපු. එක layer එකකට ශක්තිය වැඩියි, ඒත් CSM එකක් එක්ක මාරුවෙන් දාන්න.",
+     "si": "**Woven roving:** රෙද්දක් වගේ වියලා තියෙන්නේ. එක layer එකකින් ලැබෙන ශක්තිය වැඩියි. ඒත් දාන්න ඕනේ CSM එක්ක මාරුවෙන් මාරුවට.",
      "en": "**Woven roving:** woven like cloth. More strength per layer; lay it alternating with CSM."
     },
     {
-     "si": "**Surface tissue (veil):** ඉතා තුනී. මතුපිට සිනිඳුයි, chemical lining වල ඇතුළු layer එකට.",
+     "si": "**Surface tissue (veil):** හරිම තුනී. මතුපිට සිනිඳු කරනවා. Chemical lining වල ඇතුළුම layer එකට දාන්නේ මේක.",
      "en": "**Surface tissue (veil):** very thin. Smooth surface, and the inner layer of chemical linings."
     },
     {
-     "si": "**Core (උදා: coremat):** ඝනකම සහ තද බව ලාභෙට. Resin ගොඩක් උරනවා.",
+     "si": "**Core (උදා: coremat):** අඩු වියදමකින් ඝනකමයි තද ගතියයි දෙනවා. ඒත් resin ගොඩක් උරාගන්නවා.",
      "en": "**Core (e.g. coremat):** cheap thickness and stiffness. Soaks up a lot of resin."
     }
    ]
@@ -65,7 +65,7 @@
     "en": "The resin : glass ratio"
    },
    "t": {
-    "si": "Hand lay-up CSM එකකට බරින් resin **2.5 : 1** පමණ (glass 30% පමණ). Woven roving එකට **1.25 : 1** පමණ. උදා: mat 1 kg ට resin 2.5 kg පමණ.",
+    "si": "Hand lay-up කරද්දී CSM වලට බරින් resin : glass **2.5 : 1** විතර (glass 30% විතර). Woven roving වලට **1.25 : 1** විතර. උදා: mat 1 kg ට resin 2.5 kg විතර යනවා.",
     "en": "For hand lay-up CSM, about **2.5 : 1** resin to glass by weight (about 30% glass). Woven roving about **1.25 : 1**. Example: 1 kg mat takes about 2.5 kg resin."
    }
   },
@@ -77,7 +77,7 @@
     "en": "Let's work it out"
    },
    "t": {
-    "si": "450 g CSM layer එකක් 2.5 : 1 දී මිලිමීටර් 1 ක් පමණ ඝනයි (300 → ~0.75 mm, 600 → ~1.5 mm). මේ දළ අගයන්, roller කරන විදිහ අනුව වෙනස් වෙනවා.",
+    "si": "2.5 : 1 දී 450 g CSM layer එකක් 1 mm විතර ඝනයි (300 → ~0.75 mm, 600 → ~1.5 mm). මේවා දළ අගයන්. Roll කරන විදිහ අනුව වෙනස් වෙනවා.",
     "en": "One 450 g CSM layer at 2.5 : 1 is about 1 mm thick (300 → ~0.75 mm, 600 → ~1.5 mm). These are estimates; rolling changes them."
    }
   },
@@ -88,7 +88,7 @@
     "en": "Roll out the air"
    },
    "t": {
-    "si": "හැම layer එකක්ම resin වලින් හොඳට තෙත් කරලා ribbed roller එකෙන් air bubbles අයින් කරන්න. සුදුවට පේන තැන් = වියළි glass (dry spot), එතන ශක්තිය නෑ.",
+    "si": "හැම layer එකක්ම resin වලින් හොඳට තෙත් කරලා ribbed roller එකෙන් air bubbles අයින් කරන්න. සුදුවට පේන තැන් කියන්නේ වියළි glass (dry spots). ඒ තැන් වල ශක්තියක් නෑ.",
     "en": "Wet every layer fully and use a ribbed roller to push out air bubbles. White patches mean dry glass (dry spots), with no strength there."
    }
   }
@@ -100,7 +100,7 @@
    "en": "Measure a mat's resin ratio"
   },
   "warn": {
-   "si": "Goggles + gloves + respirator. MEKP 1%. Resin 300 g ට වැඩිය එක වතාවකට කලවම් කරන්න එපා.",
+   "si": "Goggles + gloves + respirator. MEKP 1%. එක සැරේකට resin 300 g ට වඩා කලවම් කරන්න එපා.",
    "en": "Goggles + gloves + respirator. MEKP 1%. Do not mix more than 300 g resin at a time."
   },
   "steps": [
@@ -109,11 +109,11 @@
     "en": "Cut a 30 × 30 cm piece of 450 g mat and weigh it (≈ 40 g)."
    },
    {
-    "si": "Resin cup එක කිරලා, plastic sheet එකක් උඩ mat එක හොඳට තෙත් කරලා roll කරන්න.",
+    "si": "Resin තියෙන cup එක කිරලා බර ලියාගන්න. ඊට පස්සේ plastic sheet එකක් උඩ mat එක හොඳට තෙත් කරලා roll කරන්න.",
     "en": "Weigh the resin cup, then wet out and roll the mat on a plastic sheet."
    },
    {
-    "si": "ඉතිරි resin එක්ක cup එක ආයෙ කිරලා, පාවිච්චි කරපු resin ගණනය කරන්න.",
+    "si": "ඉතුරු resin එක්කම cup එක ආයෙත් කිරලා, පාවිච්චි වුණ resin ප්‍රමාණය ගණන් හදන්න.",
     "en": "Weigh the cup again with what is left and work out the resin used."
    },
    {
@@ -128,53 +128,53 @@
  },
  "tips": [
   {
-   "si": "Mat කැපීමට ලොකු mesa එකක් සහ template එකක්. හැම වතාවෙම එකම size එක, අඩු wastage.",
+   "si": "Mat කපන්න ලොකු මේසයකුයි template එකකුයි පාවිච්චි කරන්න. හැම සැරේම එකම size එක, wastage අඩුයි.",
    "en": "Cut mat on a big table with a template. Same size every time, less waste."
   },
   {
-   "si": "කපපු mat කෑලි layer අනුපිළිවෙළට අංක දාලා තියන්න.",
+   "si": "වැඩේ පටන් ගන්න කලින් කපපු mat කෑලි වලට layer පිළිවෙළට නම්බර් දාලා තියන්න.",
    "en": "Number the cut pieces in layer order before you start."
   },
   {
-   "si": "Mat එක අතින් කඩන්න (කතුරෙන් නෙවෙයි) අද්දර, එතකොට joint එක සිනිඳුයි.",
+   "si": "Mat එකේ අද්දර කතුරෙන් කපනවට වඩා අතින් ඉරන්න. එතකොට joint එක සිනිඳුයි.",
    "en": "Tear mat edges by hand rather than cutting, for smoother joints."
   },
   {
-   "si": "Joint වල 50 mm වගේ overlap එකක්, එකම තැන joints එකට එන්න දෙන්න එපා.",
+   "si": "Joints 50 mm විතර overlap කරන්න. එක joint එකක් උඩට තව joint එකක් එන්න දෙන්න එපා.",
    "en": "Overlap joints by about 50 mm and never stack joints on top of each other."
   },
   {
-   "si": "Layer දෙකක් තෙතින්ම දාන්න පුළුවන්. ඝන laminate වල layers 3–4 ට පස්සේ රස්නෙ අඩු වෙන්න දෙන්න.",
+   "si": "Layers දෙකක් තෙතින්ම (wet on wet) දාන්න පුළුවන්. ඝන laminate එකක නම් layers 3–4කට පස්සේ රස්නෙ බහින්න ඉඩ දෙන්න.",
    "en": "You can lay two layers wet on wet. On thick laminates, let heat drop after 3–4 layers."
   },
   {
-   "si": "Mat roll එක වියළි තැනක, plastic එකෙන් ඔතලා. තෙත් mat එක හරියට wet වෙන්නේ නෑ.",
+   "si": "Mat roll එක plastic එකෙන් ඔතලා වියළි තැනක තියන්න. තෙත් ගතියක් තියෙන mat එකක් හරියට wet-out වෙන්නේ නෑ.",
    "en": "Store mat rolls dry and wrapped. Damp mat does not wet out properly."
   },
   {
-   "si": "Roller එක පාවිච්චියෙන් පස්සේ acetone එකේ සෝදලා වියළන්න.",
+   "si": "වැඩේ ඉවර වුණාම roller එක acetone වලින් සෝදලා වේළෙන්න තියන්න.",
    "en": "Clean the roller in acetone after use and let it dry."
   }
  ],
  "terms": [
   {
    "term": "CSM",
-   "si": "Chopped strand mat",
+   "si": "කෙටියට කපපු glass නූල් වලින් හදපු mat එක",
    "en": "Chopped strand mat"
   },
   {
    "term": "g/m² (gsm)",
-   "si": "වර්ග මීටරයක glass බර",
+   "si": "වර්ග මීටරයක තියෙන glass බර",
    "en": "Glass weight per square metre"
   },
   {
    "term": "Wet-out",
-   "si": "Glass එක resin වලින් සම්පූර්ණයෙන් තෙත් වීම",
+   "si": "Glass එක resin වලින් සම්පූර්ණයෙන්ම තෙත් වෙන එක",
    "en": "Glass fully soaked with resin"
   },
   {
    "term": "Glass content",
-   "si": "Laminate එකේ glass ප්‍රතිශතය (බරින්)",
+   "si": "Laminate එකේ බරින් glass ප්‍රතිශතය",
    "en": "Percentage of glass in the laminate by weight"
   },
   {
@@ -186,7 +186,7 @@
  "quiz": [
   {
    "q": {
-    "si": "CSM එකකට resin : glass අනුපාතය දළ වශයෙන්?",
+    "si": "CSM වලට resin : glass අනුපාතය දළ වශයෙන් කීයද?",
     "en": "Rough resin : glass ratio for CSM?"
    },
    "o": [
@@ -205,7 +205,7 @@
    ],
    "a": 1,
    "x": {
-    "si": "Glass 30% පමණ.",
+    "si": "Glass 30% විතර.",
     "en": "About 30% glass."
    }
   },
@@ -236,16 +236,16 @@
   },
   {
    "q": {
-    "si": "Laminate එකේ සුදු පැල්ලම් කියන්නේ?",
+    "si": "Laminate එකේ සුදු පැල්ලම් තියෙනවා නම්?",
     "en": "White patches in a laminate mean?"
    },
    "o": [
     {
-     "si": "හොඳ ශක්තිය",
+     "si": "ශක්තිය හොඳයි",
      "en": "Good strength"
     },
     {
-     "si": "වියළි glass, air",
+     "si": "වියළි glass, හිර වුණ air",
      "en": "Dry glass, trapped air"
     },
     {
@@ -255,13 +255,13 @@
    ],
    "a": 1,
    "x": {
-    "si": "Roll කරලා wet-out කරන්න.",
+    "si": "හොඳට roll කරලා සම්පූර්ණයෙන් wet-out කරන්න.",
     "en": "Roll it out and wet it fully."
    }
   },
   {
    "q": {
-    "si": "Chemical lining එකක ඇතුළු layer එකට?",
+    "si": "Chemical lining එකක ඇතුළුම layer එකට දාන්නේ?",
     "en": "Inner layer of a chemical lining?"
    },
    "o": [
@@ -280,7 +280,7 @@
    ],
    "a": 0,
    "x": {
-    "si": "Veil එකෙන් resin වැඩි, සිනිඳු ඇතුළු පැත්තක්.",
+    "si": "Veil එකෙන් resin වැඩි, සිනිඳු ඇතුළු පැත්තක් හැදෙනවා.",
     "en": "A veil gives a smooth, resin-rich inner surface."
    }
   }

@@ -7,28 +7,28 @@
   "en": "Gelcoat, talc, pigment"
  },
  "intro": {
-  "si": "Customer මුලින්ම දකින්නේ gelcoat එක. ඒක හරියට දැම්මොත් කෑල්ල ලස්සනයි, කල් පවතිනවා.",
+  "si": "Customer මුලින්ම දකින්නේ gelcoat එක. ඒක හරියට ගෑවොත් කෑල්ල ලස්සනයි, කල් පවතිනවා.",
   "en": "The gelcoat is the first thing the customer sees. Get it right and the part looks good and lasts."
  },
  "why": {
-  "si": "Gelcoat ඝනකම හෝ වෙලාව වැරදුණොත් රැලි, පින්හෝල්, cracks, mat pattern එක පේන එක වෙනවා. Customer reject කරන්නේ මේ නිසා.",
+  "si": "Gelcoat එකේ ඝනකම හරි වෙලාව හරි වැරදුණොත් රැලි, pinholes, cracks එනවා, mat pattern එක පේනවා. Customer කෙනෙක් කෑල්ලක් reject කරන්නේ මේවා නිසා.",
   "en": "Wrong gelcoat thickness or timing gives wrinkles, pinholes, cracks or mat pattern showing. That is why customers reject parts."
  },
  "benefit": {
-  "si": "ලස්සන, එකම පාටේ මතුපිටක්, අඩු repairs, වැඩි මිලක් ඉල්ලන්න පුළුවන් ගුණයක්.",
+  "si": "සිනිඳු, එක වගේ පාටක් තියෙන මතුපිටක්. Repairs අඩුයි. ගුණය හොඳ නිසා වැඩි මිලක් ඉල්ලන්නත් පුළුවන්.",
   "en": "A smooth, even finish, fewer repairs, and quality you can charge more for."
  },
  "story": [
   {
-   "si": "Gelcoat ගාලා විනාඩි 10 කින්ම 'ඉක්මනට' mat දාන්න පටන් ගන්නවා.",
+   "si": "'වෙලාව ඉතුරු කරන්න' කියලා gelcoat ගාලා විනාඩි 10න්ම mat දාන්න පටන් ගන්නවා.",
    "en": "Ten minutes after gelcoating, they start laying mat 'to save time'."
   },
   {
-   "si": "Demould කළාම මතුපිට රැලි (wrinkles). Customer ඉල්ලන්නේ අලුත් එකක්.",
+   "si": "Demould කළාම මතුපිට රැලි (wrinkles) වැටිලා. Customer අලුත් එකක් ඉල්ලනවා.",
    "en": "On demoulding the surface is wrinkled. The customer wants a new one."
   },
   {
-   "si": "දැන් ඇඟිල්ලෙන් tack test කරලා, gelcoat ඇඟිල්ලට නොඇලෙන තරම් වුණාම විතරක් laminate කරනවා.",
+   "si": "දැන් ඇඟිල්ලෙන් tack test එක කරලා, ඇල්ලුවම ඇඟිල්ලට gelcoat එන්නේ නැති වුණාම විතරයි laminate කරන්නේ.",
    "en": "Now they do a finger tack test and laminate only when the gelcoat no longer transfers to a finger."
   }
  ],
@@ -36,11 +36,11 @@
   {
    "art": "gelthick",
    "h": {
-    "si": "ඝනකම: 0.5 mm පමණ",
+    "si": "ඝනකම: 0.5 mm විතර",
     "en": "Thickness: about 0.5 mm"
    },
    "t": {
-    "si": "Wet ඝනකම 18 ± 2 mils (0.4–0.5 mm පමණ), වතාවන් කිහිපයකින්. 12 mils (0.3 mm) ට අඩු නම් cure අඩුයි, mat පේනවා. 24 mils (0.6 mm) ට වැඩි නම් නැමෙද්දී crack වෙනවා.",
+    "si": "Wet ඝනකම 18 ± 2 mils (0.4–0.5 mm විතර). කීප සැරයකට ගාන්න. 12 mils (0.3 mm) ට අඩු නම් හරියට cure වෙන්නේ නෑ, mat එක පේනවා. 24 mils (0.6 mm) ට වැඩි නම් නැමෙද්දී crack වෙනවා.",
     "en": "Wet thickness 18 ± 2 mils (about 0.4–0.5 mm), in several passes. Under 12 mils (0.3 mm): poor cure, mat shows through. Over 24 mils (0.6 mm): cracks when it flexes."
    }
   },
@@ -51,7 +51,7 @@
     "en": "When to laminate"
    },
    "t": {
-    "si": "Gelcoat MEKP 1.2–3% (25°C දී 1.8% හොඳයි). සාමාන්‍යයෙන් විනාඩි 45–60 කින් mould එකේ පහළම තැන ඇඟිල්ලෙන් ස්පර්ශ කරන්න. ඇඟිල්ලට කිසිවක් ආවේ නැත්නම් laminate කරන්න.",
+    "si": "Gelcoat වලට MEKP 1.2–3% (25°C දී 1.8% හොඳම). සාමාන්‍යයෙන් විනාඩි 45–60කට පස්සේ mould එකේ පහළම තැන ඇඟිල්ලෙන් අල්ලලා බලන්න. ඇඟිල්ලට මුකුත් ආවේ නැත්නම් laminate කරන්න.",
     "en": "Gelcoat MEKP 1.2–3% (1.8% is ideal at 25°C). Usually after 45–60 minutes, touch the lowest point in the mould. If nothing transfers to your finger, laminate."
    }
   },
@@ -62,7 +62,7 @@
     "en": "Talc: a filler"
    },
    "t": {
-    "si": "Talc resin ඝන කරනවා, මිල අඩු කරනවා, මතුපිට සිනිඳු කරන්න උදව් වෙනවා. ඒත් වැඩියෙන් දැම්මොත් ශක්තිය සහ වතුරට ඔරොත්තුව අඩු වෙනවා. වතුර සහ chemical jobs වලට filler අඩුවෙන්.",
+    "si": "Talc දැම්මාම resin ඝන වෙනවා, වියදම අඩු වෙනවා, මතුපිට සිනිඳු වෙන්නත් උදව් වෙනවා. ඒත් වැඩියෙන් දැම්මොත් ශක්තියයි වතුරට ඔරොත්තු දෙන ගතියයි අඩු වෙනවා. වතුර, chemical jobs වලට filler දාන්නේ ගොඩක් අඩුවෙන්, නැත්නම් දාන්නම එපා.",
     "en": "Talc thickens resin, cuts cost and helps a smooth surface. Too much lowers strength and water resistance. Use little or no filler on water and chemical jobs."
    }
   },
@@ -73,31 +73,31 @@
     "en": "Pigment"
    },
    "t": {
-    "si": "Supplier කියන ප්‍රමාණයම දාන්න, කිරලා. වැඩියෙන් දැම්මොත් cure එක slow වෙලා gelcoat දුර්වල වෙනවා. එකම පාට හැමදාම ඕනේ නම් ලොකු batch එකක් කලවම් කරලා sample එකක් තියාගන්න.",
+    "si": "Supplier කියන ප්‍රමාණයම කිරලා දාන්න. වැඩියෙන් දැම්මොත් cure එක slow වෙනවා, gelcoat එක දුර්වල වෙනවා. හැමදාම එකම පාට ඕනේ නම් එකපාර ලොකු batch එකක් කලවම් කරලා sample එකක් තියාගන්න.",
     "en": "Add the amount the supplier gives, by weight. Too much slows the cure and weakens the gelcoat. For the same colour every time, mix one big batch and keep a sample."
    }
   },
   {
    "art": "gelfaults",
    "h": {
-    "si": "Gelcoat වැරදි",
+    "si": "Gelcoat වල එන වැරදි",
     "en": "Gelcoat faults"
    },
    "pts": [
     {
-     "si": "**රැලි (wrinkling):** gelcoat තුනී හෝ ඉක්මනට laminate කළා.",
+     "si": "**රැලි (wrinkling):** gelcoat එක තුනී වැඩියි, නැත්නම් laminate කළේ ඉක්මන් වැඩියි.",
      "en": "**Wrinkling:** gelcoat too thin, or laminated too early."
     },
     {
-     "si": "**Pinholes / porosity:** air හිර වුණා. තුනී වතාවන් ගණනකින් දාන්න.",
+     "si": "**Pinholes / porosity:** air හිර වෙලා. තුනියට කීප සැරයක් ගාන්න.",
      "en": "**Pinholes / porosity:** trapped air. Apply in several thin passes."
     },
     {
-     "si": "**Fibre print:** gelcoat තුනී හෝ cure නොවී laminate කළා.",
+     "si": "**Fibre print:** gelcoat එක තුනී වැඩියි, නැත්නම් cure වෙන්න කලින් laminate කළා.",
      "en": "**Fibre print:** gelcoat too thin or not cured before laminating."
     },
     {
-     "si": "**Cracks:** ඝනකම වැඩියි හෝ MEKP වැඩියි.",
+     "si": "**Cracks:** gelcoat ඝන වැඩියි, නැත්නම් MEKP වැඩියි.",
      "en": "**Cracks:** too thick or too much MEKP."
     }
    ]
@@ -110,24 +110,24 @@
    "en": "Gelcoat test panel"
   },
   "warn": {
-   "si": "Goggles + gloves + respirator. MEKP 1.5–2%. පොඩි ප්‍රමාණයක් විතරයි.",
+   "si": "Goggles + gloves + respirator. MEKP 1.5–2%. පොඩි ප්‍රමාණයක් විතරක් කලවම් කරන්න.",
    "en": "Goggles + gloves + respirator. MEKP 1.5–2%. Small amounts only."
   },
   "steps": [
    {
-    "si": "Wax කරපු පැතලි තහඩුවක් (glass හෝ laminate) ගන්න.",
+    "si": "Wax කරපු පැතලි තහඩුවක් (glass එකක් හරි laminate එකක් හරි) ගන්න.",
     "en": "Take a waxed flat board (glass or laminate)."
    },
    {
-    "si": "එක පැත්තකට gelcoat එක වතාවයි, අනිත් පැත්තට තුනී වතාවන් 3 යි ගාන්න.",
+    "si": "තහඩුවෙන් භාගයකට gelcoat එක සැරයක් ගාන්න. අනිත් භාගයට තුනියට තුන් සැරයක් ගාන්න.",
     "en": "Gelcoat one half in one pass and the other half in three thin passes."
    },
    {
-    "si": "හැම විනාඩි 10 කට වරක් tack test කරලා ලියන්න. Tack වුණාම mat layer එකක් දාන්න.",
+    "si": "විනාඩි 10කට සැරයක් tack test කරලා ලියාගන්න. ලෑස්ති වුණාම mat layer එකක් දාන්න.",
     "en": "Tack test every 10 minutes and note it. When ready, add one mat layer."
    },
    {
-    "si": "පැය 24 කින් ගලවලා පැති දෙක සසඳන්න: pinholes, රැලි, mat pattern.",
+    "si": "පැය 24කට පස්සේ ගලවලා භාග දෙක සසඳලා බලන්න: pinholes, රැලි, mat pattern.",
     "en": "Release after 24 hours and compare the halves: pinholes, wrinkles, mat pattern."
    }
   ],
@@ -138,53 +138,53 @@
  },
  "tips": [
   {
-   "si": "Mils gauge එකක් (wet film comb) ගන්න. ලාභයි, ඇහෙන් බලනවට වඩා ගොඩක් හොඳයි.",
+   "si": "Wet film gauge එකක් (mils comb) ගන්න. ලාභයි, ඇසින් අනුමාන කරනවට වඩා ගොඩක් හොඳයි.",
    "en": "Buy a wet film gauge (mils comb). It is cheap and far better than guessing."
   },
   {
-   "si": "Brush එකෙන් නම් එක දිශාවකට ගාලා, ඊළඟ වතාව හරහට.",
+   "si": "Brush එකෙන් ගානවා නම්, එක සැරයක් එක දිශාවකට ගාලා, ඊළඟ සැරේ හරහට ගාන්න.",
    "en": "With a brush, lay one pass in one direction and the next across it."
   },
   {
-   "si": "Gelcoat එක පාවිච්චියට කලින් හොඳට කලවම් කරන්න, ඒත් air බුබුළු නොඑන්න හෙමින්.",
+   "si": "පාවිච්චි කරන්න කලින් gelcoat එක හොඳට කලවම් කරන්න. ඒත් air බුබුළු යන්නේ නැති වෙන්න හෙමින් කලවම් කරන්න.",
    "en": "Stir gelcoat well before use, slowly, so you do not whip in air."
   },
   {
-   "si": "මුලින් කොන් සහ කෙළවර, ඊට පස්සේ පැතලි තැන්. කොන් වල gelcoat එකතු වෙලා ඝන වෙන්න දෙන්න එපා.",
+   "si": "මුලින්ම කොන් සහ අද්දර ගාන්න, ඊට පස්සේ පැතලි තැන්. කොන් වල gelcoat එකතු වෙලා ඝන වෙන්න දෙන්න එපා.",
    "en": "Do corners and edges first, then flat areas. Do not let gelcoat pool thick in corners."
   },
   {
-   "si": "පාට batch එකකට අංකයක් දාලා job card එකේ ලියන්න. Repair කරද්දී පාට ගැළපෙනවා.",
+   "si": "හැම පාට batch එකකටම නම්බර් එකක් දාලා job card එකේ ලියන්න. එතකොට repair කරද්දී පාට ගළපගන්න ලේසියි.",
    "en": "Give each colour batch a number and write it on the job card, so repairs match."
   },
   {
-   "si": "රස්නෙ දවසක gelcoat කළාට පස්සේ mould එක අව්වෙන් ඈත් කරන්න.",
+   "si": "රස්නෙ දවසක gelcoat ගාපු mould එක අව්වට තියන්න එපා.",
    "en": "On hot days keep the gelcoated mould out of the sun."
   },
   {
-   "si": "Tack test එක mould එකේ පහළම තැන කරන්න, එතන gelcoat ඝනම නිසා.",
+   "si": "Tack test එක කරන්න mould එකේ පහළම තැන. Gelcoat වැඩියෙන්ම ඝන වෙන්නේ එතන.",
    "en": "Do the tack test at the lowest point of the mould, where gelcoat is thickest."
   }
  ],
  "terms": [
   {
    "term": "Gelcoat",
-   "si": "පිටතින්ම තියෙන පාට ආරක්ෂක layer එක",
+   "si": "කෑල්ලේ පිටින්ම තියෙන, පාට දෙන ආරක්ෂක layer එක",
    "en": "The outer coloured protective layer"
   },
   {
    "term": "Mils",
-   "si": "ඝනකම ඒකකය: 1 mil = 0.0254 mm",
+   "si": "ඝනකම මනින ඒකකයක්: 1 mil = 0.0254 mm",
    "en": "Thickness unit: 1 mil = 0.0254 mm"
   },
   {
    "term": "Tack test",
-   "si": "Laminate කරන්න සූදානම්ද බලන ඇඟිලි පරීක්ෂාව",
+   "si": "Laminate කරන්න ලෑස්තිද කියලා ඇඟිල්ලෙන් බලන test එක",
    "en": "Finger test to see if it is ready to laminate"
   },
   {
    "term": "Filler",
-   "si": "Talc වගේ මිල අඩු කරන කුඩු",
+   "si": "වියදම අඩු කරන්න දාන talc වගේ කුඩු",
    "en": "Powder such as talc that lowers cost"
   },
   {
@@ -196,7 +196,7 @@
  "quiz": [
   {
    "q": {
-    "si": "Gelcoat wet ඝනකම දළ වශයෙන්?",
+    "si": "Gelcoat wet ඝනකම දළ වශයෙන් කීයද?",
     "en": "Rough gelcoat wet thickness?"
    },
    "o": [
@@ -221,7 +221,7 @@
   },
   {
    "q": {
-    "si": "Laminate කරන්න සූදානම් කියලා දැනගන්නේ?",
+    "si": "Laminate කරන්න ලෑස්ති කියලා දැනගන්නේ කොහොමද?",
     "en": "How do you know it is ready to laminate?"
    },
    "o": [
@@ -230,7 +230,7 @@
      "en": "Right after applying"
     },
     {
-     "si": "ඇඟිල්ලට නොඇලෙන tack එක",
+     "si": "Tacky, ඒත් ඇඟිල්ලට එන්නේ නෑ",
      "en": "Tacky but no transfer to a finger"
     },
     {
@@ -246,12 +246,12 @@
   },
   {
    "q": {
-    "si": "Gelcoat රැලි වෙන්න හේතුව?",
+    "si": "Gelcoat රැලි වැටෙන්න හේතුව?",
     "en": "Cause of wrinkled gelcoat?"
    },
    "o": [
     {
-     "si": "තුනී හෝ ඉක්මනට laminate කිරීම",
+     "si": "තුනී වැඩි, නැත්නම් ඉක්මනට laminate කළා",
      "en": "Too thin or laminated too early"
     },
     {
@@ -265,7 +265,7 @@
    ],
    "a": 0,
    "x": {
-    "si": "ඝනකම සහ වෙලාව.",
+    "si": "ඝනකමයි වෙලාවයි.",
     "en": "Thickness and timing."
    }
   },
@@ -280,7 +280,7 @@
      "en": "More strength"
     },
     {
-     "si": "ශක්තිය සහ වතුර ඔරොත්තුව අඩුයි",
+     "si": "ශක්තියයි වතුරට ඔරොත්තුවයි අඩුයි",
      "en": "Less strength and water resistance"
     },
     {
@@ -290,7 +290,7 @@
    ],
    "a": 1,
    "x": {
-    "si": "Water jobs වලට filler අඩුවෙන්.",
+    "si": "Water jobs වලට filler අඩුවෙන් දාන්න.",
     "en": "Little filler on water jobs."
    }
   }

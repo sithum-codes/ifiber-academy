@@ -9,7 +9,7 @@
     "en": "Composites technician"
    },
    "about": {
-    "si": "Fiberglass ගැඹුරින්ම: chemicals, moulds, lay-up, lining, QC",
+    "si": "Fiberglass මුල ඉඳන් ගැඹුරටම: chemicals, moulds, lay-up, lining, QC",
     "en": "Fiberglass in depth: chemicals, moulds, lay-up, lining, QC"
    },
    "units": [
@@ -40,7 +40,7 @@
     {
      "id": "fg-qc",
      "title": {
-      "si": "ආපු material පරීක්ෂා කිරීම",
+      "si": "එන material check කරන හැටි",
       "en": "Checking materials that arrive"
      },
      "ready": true
@@ -64,7 +64,7 @@
     {
      "id": "fg-chem",
      "title": {
-      "si": "Workshop chemicals ඔක්කොම",
+      "si": "Workshop එකේ chemicals ඔක්කොම",
       "en": "Every workshop chemical"
      }
     },
@@ -86,7 +86,7 @@
     {
      "id": "fg-7",
      "title": {
-      "si": "Hand lay-up පියවරෙන්",
+      "si": "Hand lay-up පියවරෙන් පියවර",
       "en": "Hand lay-up step by step"
      }
     },
@@ -114,7 +114,7 @@
     {
      "id": "fg-9",
      "title": {
-      "si": "වැරදි සහ විසඳුම්",
+      "si": "Defects සහ විසඳුම්",
       "en": "Defects and fixes"
      }
     },
@@ -142,14 +142,14 @@
     "en": "QS and cost estimator"
    },
    "about": {
-    "si": "මැනීම, take-off, BOQ, wastage, job costing, quotation මිල",
+    "si": "මැනුම්, take-off, BOQ, wastage, job costing, quotation මිල",
     "en": "Measuring, take-off, BOQ, wastage, job costing, quote prices"
    },
    "units": [
     {
      "id": "co-1",
      "title": {
-      "si": "QS කවුද? Take-off සහ material ගණනය",
+      "si": "QS කරන්නේ මොකක්ද? Take-off සහ material ගණන්",
       "en": "What a QS does: take-off and estimates"
      },
      "ready": true
@@ -157,7 +157,7 @@
     {
      "id": "co-2",
      "title": {
-      "si": "Wastage පාලනය",
+      "si": "Wastage අඩු කරගන්න හැටි",
       "en": "Controlling wastage"
      }
     },
@@ -206,21 +206,21 @@
     {
      "id": "ws-1",
      "title": {
-      "si": "Layout සහ වැඩ ගලායාම",
+      "si": "Layout සහ work flow",
       "en": "Layout and work flow"
      }
     },
     {
      "id": "ws-2",
      "title": {
-      "si": "5S පිළිවෙළ",
+      "si": "5S: workshop එක පිළිවෙළට",
       "en": "5S housekeeping"
      }
     },
     {
      "id": "ws-3",
      "title": {
-      "si": "හුළඟ සහ ගිනි ආරක්ෂාව",
+      "si": "Ventilation සහ ගිනි ආරක්ෂාව",
       "en": "Ventilation and fire safety"
      }
     },
@@ -262,7 +262,7 @@
     {
      "id": "mk-1",
      "title": {
-      "si": "අපේ customer කවුද",
+      "si": "අපේ customer කවුද?",
       "en": "Who our customer is"
      }
     },
@@ -290,7 +290,7 @@
     {
      "id": "mk-5",
      "title": {
-      "si": "Content plan සහ මැනීම",
+      "si": "Content plan සහ results බලන හැටි",
       "en": "Content plan and measuring"
      }
     }
@@ -311,14 +311,14 @@
     {
      "id": "sa-1",
      "title": {
-      "si": "Enquiry එකක් හසුරුවන හැටි",
+      "si": "Enquiry එකක් handle කරන හැටි",
       "en": "Handling an enquiry"
      }
     },
     {
      "id": "sa-2",
      "title": {
-      "si": "Site visit සහ මැනීම",
+      "si": "Site visit සහ මැනුම් ගන්න හැටි",
       "en": "Site visits and measuring"
      }
     },
@@ -332,14 +332,14 @@
     {
      "id": "sa-4",
      "title": {
-      "si": "Close කිරීම සහ advance",
+      "si": "Deal එක close කරලා advance ගන්න හැටි",
       "en": "Closing and advances"
      }
     },
     {
      "id": "sa-5",
      "title": {
-      "si": "Follow-up සහ ගෙවීම්",
+      "si": "Follow-up සහ payments",
       "en": "Follow-up and payments"
      }
     }
@@ -353,14 +353,14 @@
     "en": "HR manager"
    },
    "about": {
-    "si": "Hiring, training, වැටුප්, performance, නීති",
+    "si": "Hiring, training, පඩි, performance, labour නීති",
     "en": "Hiring, training, pay, performance, labour rules"
    },
    "units": [
     {
      "id": "pp-1",
      "title": {
-      "si": "හරි කෙනා hire කිරීම",
+      "si": "හරි කෙනාව hire කරගන්න හැටි",
       "en": "Hiring the right person"
      }
     },
@@ -374,7 +374,7 @@
     {
      "id": "pp-3",
      "title": {
-      "si": "වැටුප් තීරණය කරන හැටි",
+      "si": "පඩි තීරණය කරන හැටි",
       "en": "Setting salaries"
      }
     },
@@ -395,7 +395,7 @@
     {
      "id": "pp-5",
      "title": {
-      "si": "විනය සහ labour නීති මූලික",
+      "si": "විනය සහ labour නීති මූලිකව",
       "en": "Discipline and labour law basics"
      }
     }
@@ -409,7 +409,7 @@
     "en": "Accountant"
    },
    "about": {
-    "si": "Cash flow, පොත්, P&L, margin, budget, මගේ වැටුප, ලාභය",
+    "si": "Cash flow, ගිණුම් පොත්, P&L, margin, budget, මගේ පඩිය, ලාභය",
     "en": "Cash flow, books, P&L, margin, budget, my salary, profit"
    },
    "units": [
@@ -423,14 +423,14 @@
     {
      "id": "fi-2",
      "title": {
-      "si": "පොත් තැබීම",
+      "si": "ගිණුම් පොත් තියන හැටි",
       "en": "Bookkeeping"
      }
     },
     {
      "id": "fi-3",
      "title": {
-      "si": "Profit and loss කියවන හැටි",
+      "si": "P&L එකක් කියවන හැටි",
       "en": "Reading profit and loss"
      }
     },
@@ -451,14 +451,14 @@
     {
      "id": "fi-7",
      "title": {
-      "si": "මට වැටුපක් ගන්න හැටි",
+      "si": "මටම පඩියක් ගන්න හැටි",
       "en": "Paying yourself a salary"
      }
     },
     {
      "id": "fi-8",
      "title": {
-      "si": "ලාභය ගන්න හැටි: වැටුප, drawings, නැවත ආයෝජනය",
+      "si": "ලාභය ගන්න හැටි: පඩිය, drawings, reinvest කරන එක",
       "en": "Taking profit: salary, drawings, reinvesting"
      }
     }
@@ -472,21 +472,21 @@
     "en": "Tax and compliance"
    },
    "about": {
-    "si": "ලියාපදිංචිය, income tax, VAT, EPF/ETF, IRD, contracts (පොදු දැනුම; තීරණ වලට tax adviser)",
+    "si": "ලියාපදිංචිය, income tax, VAT, EPF/ETF, IRD, contracts (මේ පොදු දැනුම විතරයි; තීරණ ගන්න කලින් tax adviser කෙනෙක්ගෙන් අහන්න)",
     "en": "Registration, income tax, VAT, EPF/ETF, IRD, contracts (general knowledge; ask a tax adviser for decisions)"
    },
    "units": [
     {
      "id": "tx-1",
      "title": {
-      "si": "Business වර්ග සහ ලියාපදිංචිය",
+      "si": "Business වර්ග සහ register කරන හැටි",
       "en": "Business types and registration"
      }
     },
     {
      "id": "tx-2",
      "title": {
-      "si": "Income tax මූලික",
+      "si": "Income tax මූලිකව",
       "en": "Income tax basics"
      }
     },
@@ -528,14 +528,14 @@
     "en": "Owner and CEO"
    },
    "about": {
-    "si": "ඉලක්ක, business analysis, business plan, බැංකු ණය, productivity",
+    "si": "Targets, business analysis, business plan, bank loans, productivity",
     "en": "Targets, business analysis, business plan, bank loans, productivity"
    },
    "units": [
     {
      "id": "ow-1",
      "title": {
-      "si": "ඉලක්කයක් සහ action plan එකක්",
+      "si": "Target එකක් සහ action plan එකක්",
       "en": "A target and an action plan"
      },
      "ready": true
@@ -557,14 +557,14 @@
     {
      "id": "ow-4",
      "title": {
-      "si": "බැංකු සහ ණය: ඇයි, කොහොමද",
+      "si": "Bank loans: ඇයි ගන්නේ, කොහොමද ගන්නේ",
       "en": "Banks and loans: why and how"
      }
     },
     {
      "id": "ow-5",
      "title": {
-      "si": "බැංකුවට යද්දී සූදානම",
+      "si": "බැංකුවට යන්න කලින් ලෑස්ති වෙන හැටි",
       "en": "Getting ready for the bank"
      }
     },
@@ -578,14 +578,14 @@
     {
      "id": "ow-7",
      "title": {
-      "si": "කාලය සහ ප්‍රමුඛතා",
+      "si": "කාලය සහ priorities",
       "en": "Time and priorities"
      }
     },
     {
      "id": "ow-8",
      "title": {
-      "si": "අලුත් products සහ වර්ධනය",
+      "si": "අලුත් products සහ growth",
       "en": "New products and growth"
      }
     }

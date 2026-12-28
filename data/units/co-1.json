@@ -3,32 +3,32 @@
  "skill": "co",
  "n": 1,
  "title": {
-  "si": "QS කවුද? Take-off සහ material ගණනය",
+  "si": "QS කරන්නේ මොකක්ද? Take-off සහ material ගණන්",
   "en": "What a QS does: take-off and estimates"
  },
  "intro": {
-  "si": "Construction එකේ costing කරන කෙනාට කියන්නේ QS (quantity surveyor). එයාගේ පළමු වැඩේ take-off: drawing එකෙන් හෝ site එකෙන් ප්‍රමාණ මැනීම.",
+  "si": "Construction වල costing බලන කෙනාට කියන්නේ QS (quantity surveyor) කියලා. එයාගේ පළවෙනි වැඩේ take-off එක: drawing එකෙන් හරි site එකේදී හරි ප්‍රමාණ මැනගන්න එක.",
   "en": "In construction, the person who does costing is the QS (quantity surveyor). Their first job is the take-off: measuring quantities from a drawing or the site."
  },
  "why": {
-  "si": "ප්‍රමාණය වැරදුණොත් මිල වැරදෙනවා. අඩු වුණොත් ලාභය නැති වෙනවා, වැඩි වුණොත් job එක ලැබෙන්නේ නෑ.",
+  "si": "ප්‍රමාණය වැරදුණොත් මිලත් වැරදෙනවා. මිල අඩු වුණොත් ලාභය නැති වෙනවා, වැඩි වුණොත් job එක අතින් යනවා.",
   "en": "Get the quantity wrong and the price is wrong. Too low and the profit is gone; too high and you lose the job."
  },
  "benefit": {
-  "si": "හැම quotation එකක්ම එකම ක්‍රමයකට, ඉක්මනට, නිවැරදිව. Engineers සහ QS ලා එක්ක ඒ භාෂාවෙන්ම කතා කරන්න පුළුවන්.",
+  "si": "හැම quotation එකක්ම එකම ක්‍රමයට, ඉක්මනට, නිවැරදිව හදන්න පුළුවන්. Engineers ලා, QS ලා එක්ක එයාලගේම භාෂාවෙන් කතා කරන්නත් පුළුවන්.",
   "en": "Every quote done the same way, fast and accurate, and you can talk to engineers and QSs in their language."
  },
  "story": [
   {
-   "si": "Lining job එකකට 'දළ වශයෙන්' කියලා mat roll 2 ක් ගණන් දානවා.",
+   "si": "Lining job එකකට දළ ගාණක් විදිහට mat rolls 2ක් දාලා මිල හදනවා.",
    "en": "For a lining job, two rolls of mat are priced 'roughly'."
   },
   {
-   "si": "Site එකේදී tank එකේ බිම සහ බිත්ති දෙකම මැන්නම mat අඩුයි. ආයෙ ගිහින් ගන්න, දවසක් නැති වෙනවා.",
+   "si": "Site එකේදී tank එකේ බිමයි බිත්තියි දෙකම මැනලා බලද්දී mat මදි. ආයෙ ගිහින් ගේන්න වෙනවා, දවසක්ම නැති වෙනවා.",
    "en": "On site, floor plus walls need more mat. Another trip, a lost day."
   },
   {
-   "si": "දැන් හැම job එකකටම take-off sheet එකක්: area × layers × mat බර, +10% wastage. ගණන් නිවැරදියි.",
+   "si": "දැන් හැම job එකකටම take-off sheet එකක් හදනවා: area × layers × mat බර, +10% wastage. ගණන් හරියටම එනවා.",
    "en": "Now every job has a take-off sheet: area × layers × mat weight, +10% wastage. The numbers are right."
   }
  ],
@@ -36,24 +36,24 @@
   {
    "art": "qs",
    "h": {
-    "si": "QS කරන දේවල් 4",
+    "si": "QS කෙනෙක් කරන ප්‍රධාන වැඩ 4",
     "en": "Four things a QS does"
    },
    "pts": [
     {
-     "si": "**Take-off:** ප්‍රමාණ මැනීම (m², sq ft, kg).",
+     "si": "**Take-off:** ප්‍රමාණ මැනගන්න එක (m², sq ft, kg).",
      "en": "**Take-off:** measure quantities (m², sq ft, kg)."
     },
     {
-     "si": "**Estimate:** materials + labour + overhead ගණනය.",
+     "si": "**Estimate:** materials, labour, overhead වලට යන වියදම ගණන් හදන එක.",
      "en": "**Estimate:** work out materials, labour and overhead."
     },
     {
-     "si": "**BOQ (bill of quantities):** අයිතම, ප්‍රමාණ, මිල ලැයිස්තුව.",
+     "si": "**BOQ (bill of quantities):** items, ප්‍රමාණ, rates තියෙන ලැයිස්තුව.",
      "en": "**BOQ (bill of quantities):** items, quantities and rates."
     },
     {
-     "si": "**Cost control:** වැඩේ අතරතුර වියදම බලාගැනීම.",
+     "si": "**Cost control:** වැඩේ කරගෙන යද්දී වියදම පාලනය කරන එක.",
      "en": "**Cost control:** watch costs while the job runs."
     }
    ]
@@ -65,7 +65,7 @@
     "en": "The area of a tank"
    },
    "t": {
-    "si": "Lining එකකට බිම + බිත්ති 4. උදා: 3 m × 2 m × 1.5 m උස tank එකක්: බිම 3×2 = 6 m², බිත්ති 2×(3+2)×1.5 = 15 m². එකතුව 21 m². 1 m² = 10.76 sq ft.",
+    "si": "Lining එකකට බිමයි බිත්ති 4යි දෙකම ගණන් ගන්න ඕනේ. උදා: 3 m × 2 m, උස 1.5 m tank එකක්: බිම 3×2 = 6 m², බිත්ති 2×(3+2)×1.5 = 15 m². එකතුව 21 m². 1 m² = 10.76 sq ft.",
     "en": "A lining needs floor + 4 walls. Example tank 3 m × 2 m × 1.5 m high: floor 3×2 = 6 m², walls 2×(3+2)×1.5 = 15 m². Total 21 m². 1 m² = 10.76 sq ft."
    }
   },
@@ -73,11 +73,11 @@
    "art": "layers",
    "widget": "lam",
    "h": {
-    "si": "Material ගණනය",
+    "si": "Material ගණන් හදන හැටි",
     "en": "Working out materials"
    },
    "t": {
-    "si": "Mat kg = area (m²) × layers × mat බර (kg/m²). Resin ≈ mat × 2.5. ඊට wastage 10% පමණ. උදා: 21 m², 450 g layers 2 → mat 18.9 kg, resin ~47 kg, wastage එක්ක mat ~20.8, resin ~52 kg.",
+    "si": "Mat kg = area (m²) × layers × mat බර (kg/m²). Resin ≈ mat × 2.5. ඊට wastage 10% විතර එකතු කරන්න. උදා: 21 m², 450 g layers 2ක් → mat 18.9 kg, resin ~47 kg. Wastage එක්ක mat ~20.8, resin ~52 kg.",
     "en": "Mat kg = area (m²) × layers × mat weight (kg/m²). Resin ≈ mat × 2.5. Add about 10% wastage. Example: 21 m², two 450 g layers → mat 18.9 kg, resin ~47 kg; with wastage mat ~20.8, resin ~52 kg."
    }
   },
@@ -88,7 +88,7 @@
     "en": "The take-off sheet"
    },
    "t": {
-    "si": "හැම job එකටම එකම sheet එක: item, මැනුම්, ප්‍රමාණය, ඒකකය, wastage, අවසාන ප්‍රමාණය. මැනුම් ලියන්න, එතකොට පස්සේ කාට හරි check කරන්න පුළුවන්.",
+    "si": "හැම job එකටම එකම sheet එක පාවිච්චි කරන්න: item, මැනුම්, ප්‍රමාණය, unit, wastage, අවසාන ප්‍රමාණය. මැනුම් ලියලාම තියන්න. එතකොට පස්සේ ඕනම කෙනෙක්ට check කරන්න පුළුවන්.",
     "en": "The same sheet for every job: item, dimensions, quantity, unit, wastage, final quantity. Write the dimensions down so anyone can check later."
    }
   }
@@ -96,11 +96,11 @@
  "practical": {
   "min": 20,
   "title": {
-   "si": "කලින් job එකක් ආයෙ take-off කරන්න",
+   "si": "කලින් කරපු job එකක take-off එක ආයෙ කරන්න",
    "en": "Re-do the take-off of a past job"
   },
   "warn": {
-   "si": "Chemicals නෑ, ගණන් විතරයි.",
+   "si": "Chemicals නෑ, ගණන් හදන එක විතරයි.",
    "en": "No chemicals, just numbers."
   },
   "steps": [
@@ -109,72 +109,72 @@
     "en": "Find the measurements of a past tank or lining job."
    },
    {
-    "si": "Area, mat, resin, MEKP take-off sheet එකකට ගණන් හදන්න.",
+    "si": "Take-off sheet එකක area, mat, resin, MEKP ගණන් හදන්න.",
     "en": "Work out area, mat, resin and MEKP on a take-off sheet."
    },
    {
-    "si": "ඇත්තටම පාවිච්චි කරපු ප්‍රමාණය එක්ක සසඳන්න. වෙනස කීයද?",
+    "si": "ඇත්තටම පාවිච්චි කරපු ප්‍රමාණය එක්ක සසඳලා බලන්න. වෙනස කොච්චරද?",
     "en": "Compare with what was really used. How big is the gap?"
    }
   ]
  },
  "tips": [
   {
-   "si": "Area එක m² වලින් ගණන් කරලා අන්තිමට sq ft වලට හරවන්න. ඒකක මිශ්‍ර කරන්න එපා.",
+   "si": "Area එක m² වලින්ම ගණන් හදලා අන්තිමට විතරක් sq ft වලට හරවන්න. Units කවදාවත් පටලවගන්න එපා.",
    "en": "Work in m² and convert to sq ft only at the end. Never mix units."
   },
   {
-   "si": "Site එකේ මැනුම් photo එකක් සහ sketch එකක් මිනුම් එක්කම ගන්න.",
+   "si": "Site එකේදී photo එකක් අරගෙන, මිනුම් ලියපු sketch එකකුත් හදාගන්න.",
    "en": "On site, take a photo and a sketch with the measurements on it."
   },
   {
-   "si": "කොන්, පඩිපෙළ, pipes, නළ කට වගේ දේවල් වෙනම item විදිහට.",
+   "si": "කොන්, පඩි, pipes, outlets වගේ දේවල් වෙනම items විදිහට ලියන්න.",
    "en": "List corners, steps, pipes and outlets as separate items."
   },
   {
-   "si": "ඔයාගේම 'rates book' එකක්: m² එකකට mat, resin, labour පැය. Job ඉවර වුණාම ඇත්ත අගයෙන් update කරන්න.",
+   "si": "ඔයාගේම 'rates book' එකක් තියාගන්න: m² එකකට යන mat, resin, labour පැය. Job එකක් ඉවර වුණාම ඇත්ත ගණන් වලින් update කරන්න.",
    "en": "Keep your own rates book: mat, resin and labour hours per m². Update it with real figures after each job."
   },
   {
-   "si": "Wastage 10% ස්ථාවර නෙවෙයි. සංකීර්ණ හැඩ වලට වැඩි, පැතලි තැන් වලට අඩු.",
+   "si": "Wastage 10% හැම වෙලේම එකම නෙවෙයි. සංකීර්ණ හැඩ වලට වැඩියි, පැතලි තැන් වලට අඩුයි.",
    "en": "10% wastage is not fixed. More for complex shapes, less for flat areas."
   },
   {
-   "si": "Excel එකක take-off template එකක් හදලා තියාගන්න. Quote එක විනාඩි 10 යි.",
+   "si": "Excel එකේ take-off template එකක් හදලා තියාගන්න. එතකොට quote එකක් හදන්න විනාඩි 10යි.",
    "en": "Keep a take-off template in a spreadsheet. A quote takes 10 minutes."
   }
  ],
  "terms": [
   {
    "term": "QS (quantity surveyor)",
-   "si": "ප්‍රමාණ සහ වියදම් බලන වෘත්තිකයා",
+   "si": "වැඩක ප්‍රමාණ මැනලා මිල ගණන් හදන professional කෙනා",
    "en": "The professional who measures and prices work"
   },
   {
    "term": "Take-off",
-   "si": "Drawing / site එකෙන් ප්‍රමාණ මැනීම",
+   "si": "Drawing එකෙන් හරි site එකෙන් හරි ප්‍රමාණ මැනගන්න එක",
    "en": "Measuring quantities from a drawing or site"
   },
   {
    "term": "BOQ",
-   "si": "Bill of quantities: අයිතම සහ මිල ලැයිස්තුව",
+   "si": "Bill of quantities: items සහ rates ලැයිස්තුව",
    "en": "Bill of quantities: list of items and rates"
   },
   {
    "term": "Rate",
-   "si": "ඒකකයකට මිල (Rs / m²)",
+   "si": "Unit එකකට මිල (Rs / m²)",
    "en": "Price per unit (Rs per m²)"
   },
   {
    "term": "“Can you share the drawings so we can do a proper take-off?”",
-   "si": "Customer / engineer ගෙන් ඉල්ලන හැටි",
+   "si": "Customer ගෙන් හරි engineer ගෙන් හරි ඉල්ලන හැටි",
    "en": "How to ask a customer or engineer"
   }
  ],
  "quiz": [
   {
    "q": {
-    "si": "3 × 2 m බිම, 1.5 m උස tank එකක lining area?",
+    "si": "බිම 3 × 2 m, උස 1.5 m tank එකක lining area එක කීයද?",
     "en": "Lining area of a 3 × 2 m tank, 1.5 m high?"
    },
    "o": [
@@ -199,7 +199,7 @@
   },
   {
    "q": {
-    "si": "Take-off කියන්නේ?",
+    "si": "Take-off කියන්නේ මොකක්ද?",
     "en": "What is a take-off?"
    },
    "o": [
@@ -208,7 +208,7 @@
      "en": "The invoice"
     },
     {
-     "si": "ප්‍රමාණ මැනීම",
+     "si": "ප්‍රමාණ මැනගන්න එක",
      "en": "Measuring quantities"
     },
     {
@@ -218,13 +218,13 @@
    ],
    "a": 1,
    "x": {
-    "si": "QS ගේ පළමු පියවර.",
+    "si": "QS කෙනෙක්ගේ පළවෙනි පියවර.",
     "en": "The QS's first step."
    }
   },
   {
    "q": {
-    "si": "Mat 10 kg ට resin දළ වශයෙන්?",
+    "si": "Mat 10 kg කට resin දළ වශයෙන් කීයක් ඕනෙද?",
     "en": "Resin for 10 kg of mat, roughly?"
    },
    "o": [
@@ -243,18 +243,18 @@
    ],
    "a": 0,
    "x": {
-    "si": "2.5 ගුණයක්.",
+    "si": "දළ වශයෙන් 2.5 ගුණයක්.",
     "en": "About 2.5 times."
    }
   },
   {
    "q": {
-    "si": "BOQ එකේ තියෙන්නේ?",
+    "si": "BOQ එකක තියෙන්නේ මොනවද?",
     "en": "What is in a BOQ?"
    },
    "o": [
     {
-     "si": "අයිතම, ප්‍රමාණ, මිල",
+     "si": "Items, ප්‍රමාණ, rates",
      "en": "Items, quantities, rates"
     },
     {

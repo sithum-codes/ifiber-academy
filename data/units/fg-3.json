@@ -7,7 +7,7 @@
   "en": "Curing and MEKP ratio"
  },
  "intro": {
-  "si": "MEKP කියන්නේ 'පටන් ගන්න බොත්තම'. ප්‍රමාණය සහ උෂ්ණත්වය gel වෙන වේගය තීරණය කරනවා.",
+  "si": "MEKP කියන්නේ 'start button' එක වගේ. කොච්චර ඉක්මනට gel වෙනවද කියන එක තීරණය වෙන්නේ දාන ප්‍රමාණයයි රස්නෙයි අනුව.",
   "en": "MEKP is the 'start button'. The amount and the temperature decide how fast it gels."
  },
  "slides": [
@@ -18,7 +18,7 @@
     "en": "Liquid → gel → hard → strength"
    },
    "t": {
-    "si": "Gel වුණාට ඉවරයි නෙවෙයි. පූර්ණ ශක්තිය එන්න 25°C දී දින 7 ක් පමණ යනවා. ඒ කාලයේ කෑල්ලට ලොකු බරක් දාන්න එපා.",
+    "si": "Gel වුණා කියලා වැඩේ ඉවර නෑ. 25°C දී සම්පූර්ණ ශක්තිය එන්න දවස් 7ක් විතර යනවා. ඒ වෙනකම් කෑල්ලට ලොකු බරක් දාන්න එපා.",
     "en": "Gelled is not finished. Full strength takes about 7 days at 25°C. Do not load the part fully before then."
    }
   },
@@ -30,7 +30,7 @@
     "en": "The ratio: 1–2% by weight"
    },
    "t": {
-    "si": "Resin 1 kg ට MEKP 10 g = 1%. 20 g = 2%. ඔබේ resin එකේ TDS පරාසය බලන්න. කුඩා digital scale එකකින් කිරන්න.",
+    "si": "Resin 1 kg ට MEKP 10 g = 1%. 20 g = 2%. ඔයාගේ resin එකේ TDS එකේ තියෙන range එක බලන්න. පොඩි digital scale එකකින් කිරලා දාන්න.",
     "en": "10 g MEKP per 1 kg resin = 1%. 20 g = 2%. Check your resin's TDS range. Weigh with a small digital scale."
    }
   },
@@ -41,34 +41,34 @@
     "en": "Heat = speed"
    },
    "t": {
-    "si": "15°C ට අඩු නම් හරියට cure වෙන්නේ නෑ. ලංකාවේ 30°C+ දවාලක gel time කෙටියි, ඒ නිසා ලොකු jobs වලට 1% පැත්තට යන්න.",
+    "si": "15°C ට වඩා අඩු නම් හරියට cure වෙන්නේ නෑ. ලංකාවේ 30°C+ රස්නෙ දවල් කාලෙට gel time එක කෙටියි. ඒ නිසා ලොකු jobs වලට 1% ට කිට්ටුව දාන්න.",
     "en": "Below 15°C it does not cure properly. On a 30°C+ Sri Lankan afternoon gel time is short, so use the 1% end for big jobs."
    }
   },
   {
    "art": "gelbars",
    "h": {
-    "si": "Gel time, 23°C දී",
+    "si": "23°C දී gel time එක",
     "en": "Gel time at 23°C"
    },
    "t": {
-    "si": "එක් GP laminating resin එකක TDS එකෙන්: 1% → විනාඩි 20, 2% → විනාඩි 10. MEKP දෙගුණ කළාට වේගය දෙගුණ වෙන්නේ නෑ.",
-    "en": "From one GP laminating resin's TDS: 1% → 20 min, 2% → 10 min. Doubling MEKP does not double the speed."
+    "si": "එක GP laminating resin එකක TDS එකේ තියෙන්නේ: 1% → විනාඩි 20, 1.5% → විනාඩි 12, 2% → විනාඩි 10. 1.5% ට පස්සේ MEKP වැඩි කළාට වේගය එච්චර වැඩි වෙන්නේ නෑ. වැඩි වෙන්නේ රස්නයයි cracks වෙන අවදානමයි.",
+    "en": "From one GP laminating resin's TDS: 1% → 20 min, 1.5% → 12 min, 2% → 10 min. Past 1.5%, more MEKP barely speeds it up; it mostly adds heat and crack risk."
    }
   },
   {
    "art": "toomuch",
    "h": {
-    "si": "වැඩියි / අඩුයි",
+    "si": "වැඩි වුණොත් / අඩු වුණොත්",
     "en": "Too much / too little"
    },
    "pts": [
     {
-     "si": "**2% ට වැඩි:** ලොකු රස්නය, cracks, කහ පාට, brittle. වේගය වැඩි කරන්න MEKP වැඩි කරන්න එපා.",
+     "si": "**2% ට වැඩි නම්:** ගොඩක් රත් වෙනවා, cracks එනවා, කහ පාට වෙනවා, brittle වෙනවා. ඉක්මනට ඉවර කරන්න කියලා MEKP වැඩියෙන් දාන්න එපා.",
      "en": "**Over 2%:** high heat, cracks, yellowing, brittle. Do not add MEKP just to go faster."
     },
     {
-     "si": "**1% ට අඩු:** ඇලෙනසුලු, මෘදු, mould එකේ ඇලෙන්න පුළුවන්.",
+     "si": "**1% ට අඩු නම්:** ඇලෙනවා, මෘදුයි, mould එකේ ඇලෙන්නත් පුළුවන්.",
      "en": "**Under 1%:** sticky, soft, can stick in the mould."
     }
    ]
@@ -80,7 +80,7 @@
     "en": "Mix it well"
    },
    "t": {
-    "si": "විනාඩි 1–2 ක්, පතුලත් කඩේත් හූරලා. කලවම් නොවුණ කොටස් මෘදු පැල්ලම් වෙනවා. Gelcoat එකට පරාසය 1.2%–3%, 25°C දී 1.8% හොඳයි (එක් supplier guide එකක්). Gelcoat ඇඟිල්ලට නොඇලෙන තරමට tacky වුණාම (විනාඩි 45–60) laminate කරන්න.",
+    "si": "විනාඩි 1–2ක් කලවම් කරන්න, පතුලයි පැතියි හූරලා. කලවම් නොවුණ තැන් මෘදු පැල්ලම් විදිහට ඉතුරු වෙනවා. Gelcoat වලට 1.2%–3% දාන්න පුළුවන්, 25°C දී 1.8% හොඳම (එක supplier guide එකක හැටියට). Gelcoat එක tacky වෙලා, ඇල්ලුවම ඇඟිල්ලට නොඑන තරමට ආවම (විනාඩි 45–60) laminate කරන්න.",
     "en": "Stir 1–2 minutes, scraping the sides and bottom. Unmixed spots stay soft. Gelcoat: 1.2–3%, 1.8% is ideal at 25°C (one supplier guide). Laminate when the gelcoat is tacky but does not transfer to a finger (45–60 min)."
    }
   }
@@ -92,25 +92,25 @@
    "en": "Gel time test"
   },
   "warn": {
-   "si": "Goggles + gloves. Concrete බිමක හෝ metal tray එකක. Cup එක රත් වෙනවා, අල්ලන්න එපා. Resin 100 g ට වැඩිය එක cup එකකට එපා.",
+   "si": "Goggles + gloves. Concrete බිමක හරි metal tray එකක හරි කරන්න. Cup එක රත් වෙනවා, අතින් අල්ලන්න එපා. එක cup එකකට resin 100 g ට වඩා දාන්න එපා.",
    "en": "Goggles + gloves. On concrete or a metal tray. The cup gets hot, do not hold it. No more than 100 g resin per cup."
   },
   "art": "cups",
   "steps": [
    {
-    "si": "Paper cups 3 කට GP resin 100 g බැගින්.",
+    "si": "Paper cups 3කට GP resin 100 g බැගින් දාන්න.",
     "en": "Put 100 g of GP resin in each of 3 paper cups."
    },
    {
-    "si": "MEKP: cup 1 ට 1 g, cup 2 ට 1.5 g, cup 3 ට 2 g. හොඳට කලවම් කරලා timer එක පටන් ගන්න.",
+    "si": "MEKP: cup 1 ට 1 g, cup 2 ට 1.5 g, cup 3 ට 2 g. හොඳට කලවම් කරලා timer එක start කරන්න.",
     "en": "MEKP: 1 g in cup 1, 1.5 g in cup 2, 2 g in cup 3. Mix well and start a timer."
    },
    {
-    "si": "විනාඩියකට වරක් stick එකකින් බලන්න. නූල් ඇදෙන්නේ නැති jelly වගේ වුණාම = gel time.",
+    "si": "විනාඩියකට සැරයක් stick එකකින් ඇනලා බලන්න. නූල් ඇදෙන්නේ නැතුව jelly වගේ වුණාම, ඒ තමයි gel time එක.",
     "en": "Poke with a stick every minute. When it is like jelly and no longer strings = gel time."
    },
    {
-    "si": "පහළ log එකේ උෂ්ණත්වය සහ gel time ලියන්න.",
+    "si": "පහළ log එකේ temperature එකයි gel time එකයි ලියන්න.",
     "en": "Write the temperature and gel time in the log below."
    }
   ],
@@ -123,7 +123,7 @@
  "quiz": [
   {
    "q": {
-    "si": "Resin 2 kg ට 1.5% MEKP කීයද?",
+    "si": "Resin 2 kg ට 1.5% MEKP කොච්චරද?",
     "en": "1.5% MEKP for 2 kg resin?"
    },
    "o": [
@@ -148,7 +148,7 @@
   },
   {
    "q": {
-    "si": "රස්නෙ දවාලක ලොකු job එකකට?",
+    "si": "රස්නෙ දවල් කාලෙක ලොකු job එකකට?",
     "en": "Big job on a hot afternoon?"
    },
    "o": [
@@ -157,7 +157,7 @@
      "en": "MEKP 3%"
     },
     {
-     "si": "MEKP 1% පැත්තට",
+     "si": "MEKP 1% ට කිට්ටුව",
      "en": "MEKP near 1%"
     },
     {
@@ -167,7 +167,7 @@
    ],
    "a": 1,
    "x": {
-    "si": "රස්නයට gel time කෙටියි.",
+    "si": "රස්නෙට gel time එක කෙටි වෙනවා.",
     "en": "Heat shortens gel time."
    }
   },
@@ -178,27 +178,27 @@
    },
    "o": [
     {
-     "si": "Cracks, රස්නය, brittle",
+     "si": "Cracks, රස්නෙ, brittle",
      "en": "Cracks, heat, brittle"
     },
     {
-     "si": "වැඩි ශක්තිය",
+     "si": "ශක්තිය වැඩි වෙනවා",
      "en": "More strength"
     },
     {
-     "si": "කිසිවක් නෑ",
+     "si": "මුකුත් වෙන්නේ නෑ",
      "en": "Nothing"
     }
    ],
    "a": 0,
    "x": {
-    "si": "වේගය වැඩි වුණාට ගුණය අඩුයි.",
+    "si": "ඉක්මනට තද වුණාට ශක්තිය අඩුයි.",
     "en": "Faster but weaker."
    }
   },
   {
    "q": {
-    "si": "පූර්ණ ශක්තිය එන්නේ?",
+    "si": "සම්පූර්ණ ශක්තිය එන්නේ කවදාද?",
     "en": "When is full strength reached?"
    },
    "o": [
@@ -211,13 +211,13 @@
      "en": "1 hour"
     },
     {
-     "si": "දින 7 ක් පමණ",
+     "si": "දවස් 7ක් විතර",
      "en": "About 7 days"
     }
    ],
    "a": 2,
    "x": {
-    "si": "Gel වුණාට cure එකට දින ගණනක්.",
+    "si": "Gel වෙන්නේ ඉක්මනට, ඒත් full cure වෙන්න දවස් ගණනක් යනවා.",
     "en": "Gel is quick, full cure takes days."
    }
   }
@@ -241,38 +241,38 @@
   }
  ],
  "why": {
-  "si": "Sticky හෝ crack වෙච්ච කෑලි වලින් ගොඩක් එන්නේ MEKP හෝ රස්නය වැරදීමෙන්. Bucket එකක් lay-up එක මැද gel වුණොත් resin සහ කාලය දෙකම නාස්ති.",
+  "si": "ඇලෙන (sticky) හෝ crack වෙච්ච කෑලි වැඩිපුරම එන්නේ MEKP ප්‍රමාණය හරි රස්නය හරි වැරදුණාම. Lay-up එක මැද්දේ bucket එක gel වුණොත් resin එකත් කාලයත් දෙකම නාස්ති.",
   "en": "Most sticky or cracked parts come from wrong MEKP or heat. A bucket that gels mid lay-up wastes resin and time."
  },
  "benefit": {
-  "si": "හැමදාම එකම ගුණයේ කෑලි, අඩු wastage, රස්නයට ගැළපෙන්න වැඩ plan කරන්න පුළුවන්.",
+  "si": "හැමදාම එකම quality එකේ කෑලි එනවා, wastage අඩුයි, රස්නෙට ගැළපෙන්න වැඩ plan කරගන්නත් පුළුවන්.",
   "en": "Parts of the same quality every day, less waste, and work planned around the heat."
  },
  "story": [
   {
-   "si": "දවාල 12ට ලොකු job එකක්. 'ඉක්මනට ඉවර කරන්න' සේවකයෙක් MEKP එක දෙගුණ කරනවා.",
+   "si": "දවල් 12ට ලොකු job එකක්. 'ඉක්මනට ඉවර කරන්න' කියලා සේවකයෙක් MEKP දෙගුණයක් දානවා.",
    "en": "A big job at noon. To 'finish fast', a worker doubles the MEKP."
   },
   {
-   "si": "විනාඩි 5 න් bucket එක gel වෙලා රත් වෙනවා. පහුවදා laminate එකේ cracks.",
+   "si": "විනාඩි 5න් bucket එක gel වෙලා රත් වෙනවා. පහුවදා බලද්දී laminate එකේ cracks.",
    "en": "In 5 minutes the bucket gels and gets hot. Next day the laminate has cracks."
   },
   {
-   "si": "ඊළඟ job එකට: උදේ cup test, 1% dose, පොඩි batches. කෑලි හොඳට එනවා.",
+   "si": "ඊළඟ job එකට උදේම cup test එකක් කරලා, 1% dose එකක් දාලා, පොඩි batches වලින් වැඩ කරනවා. කෑලි ලස්සනට එනවා.",
    "en": "Next job: a morning cup test, a 1% dose, small batches. The parts come out clean."
   }
  ],
  "tips": [
   {
-   "si": "ඇහෙන් නෙවෙයි, scale එකෙන් කිරන්න.",
+   "si": "ඇහෙන් බලලා නෙවෙයි, scale එකෙන් කිරලාම දාන්න.",
    "en": "Weigh with a scale, never by eye."
   },
   {
-   "si": "බිත්තියේ dose chart එකක්: resin 0.5 / 1 / 2 / 5 kg ට MEKP ග්‍රෑම්.",
+   "si": "බිත්තියේ dose chart එකක් අලවන්න: resin 0.5 / 1 / 2 / 5 kg එකකට MEKP ග්‍රෑම් කීයද කියලා.",
    "en": "A dose chart on the wall: grams of MEKP for 0.5, 1, 2 and 5 kg of resin."
   },
   {
-   "si": "රස්නෙට පොඩි batches වැඩි වාර ගණනක්.",
+   "si": "රස්නෙ දවස් වල පොඩි batches, වැඩි වාර ගාණක් mix කරන්න.",
    "en": "In the heat, mix small batches more often."
   },
   {
@@ -280,37 +280,37 @@
    "en": "Plan big laminations for morning or evening."
   },
   {
-   "si": "Resin drum සෙවණේ තියන්න, එතකොට resin එක සීතලෙන් පටන් ගන්නවා.",
+   "si": "Resin drum එක සෙවණේ තියන්න. එතකොට mix කරද්දී resin එක සීතලෙන් තියෙනවා.",
    "en": "Keep the drum in the shade so the resin starts cool."
   },
   {
-   "si": "Job card එකේ gel time සහ උෂ්ණත්වය ලියන්න. සතියකින් ඔයාගේම chart එකක් හැදෙනවා.",
+   "si": "Job card එකේ gel time එකයි උෂ්ණත්වයයි ලියන්න. සතියක් යද්දී ඔයාගේම chart එකක් හැදෙනවා.",
    "en": "Write gel time and temperature on the job card. In a week you have your own chart."
   },
   {
-   "si": "Demould කරන්න කලින් නියපොත්තෙන් හෝ Barcol එකෙන් තදද බලන්න.",
+   "si": "Demould කරන්න කලින් නියපොත්තෙන් හරි Barcol tester එකෙන් හරි හොඳට තද වෙලාද බලන්න.",
    "en": "Check hardness with a fingernail or a Barcol tester before demoulding."
   }
  ],
  "terms": [
   {
    "term": "Gel time",
-   "si": "දියර jelly වෙන්න යන කාලය",
+   "si": "දියර resin එක jelly වගේ වෙන්න යන කාලය",
    "en": "Time until liquid turns to jelly"
   },
   {
    "term": "Pot life",
-   "si": "Bucket එකේ වැඩ කරන්න පුළුවන් කාලය",
+   "si": "Mix කරපු bucket එකෙන් වැඩ කරන්න පුළුවන් කාලය",
    "en": "How long the mixed bucket stays workable"
   },
   {
    "term": "Catalyst / initiator",
-   "si": "MEKP: reaction එක පටන් ගන්නේ",
+   "si": "MEKP: reaction එක පටන් ගන්නේ මේකෙන්",
    "en": "MEKP: starts the reaction"
   },
   {
    "term": "Accelerator / promoter",
-   "si": "Cobalt: reaction එක වේගවත් කරන්නේ",
+   "si": "Cobalt: reaction එක ඉක්මන් කරන්නේ මේකෙන්",
    "en": "Cobalt: speeds the reaction"
   },
   {
