@@ -328,8 +328,15 @@
     {
      "id": "pp-3",
      "title": {
-      "si": "වැටුප සහ motivation",
-      "en": "Pay and motivation"
+      "si": "වැටුප් තීරණය කරන හැටි",
+      "en": "Setting salaries"
+     }
+    },
+    {
+     "id": "pp-3b",
+     "title": {
+      "si": "Motivation සහ bonus",
+      "en": "Motivation and bonuses"
      }
     },
     {
@@ -407,6 +414,20 @@
      "title": {
       "si": "Budget සහ ඉලක්ක",
       "en": "Budget and targets"
+     }
+    },
+    {
+     "id": "fi-7",
+     "title": {
+      "si": "මට වැටුපක් ගන්න හැටි",
+      "en": "Paying yourself a salary"
+     }
+    },
+    {
+     "id": "fi-8",
+     "title": {
+      "si": "ලාභය ගන්න හැටි: වැටුප, drawings, නැවත ආයෝජනය",
+      "en": "Taking profit: salary, drawings, reinvesting"
      }
     }
    ]
@@ -489,8 +510,15 @@
     {
      "id": "ow-2",
      "title": {
-      "si": "කාලය කළමනාකරණය",
-      "en": "Managing time"
+      "si": "මගේ productivity වැඩි කරගැනීම",
+      "en": "Boosting my productivity"
+     }
+    },
+    {
+     "id": "ow-2b",
+     "title": {
+      "si": "කාලය සහ ප්‍රමුඛතා",
+      "en": "Time and priorities"
      }
     },
     {

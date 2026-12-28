@@ -222,10 +222,6 @@
    }
   }
  ],
- "tip": {
-  "si": "Mixing තැන බිත්තියේ dose chart එකක් අලවන්න: resin 0.5 / 1 / 2 / 5 kg ට 1%, 1.5%, 2% MEKP ග්‍රෑම් ගණන. රස්නෙ දවාලට MEKP අඩු කරනවට වඩා පොඩි batches වැඩි වාර ගණනක් කලවම් කරන්න.",
-  "en": "Stick a dose chart on the wall by the mixing spot: grams of MEKP at 1%, 1.5% and 2% for 0.5, 1, 2 and 5 kg of resin. On hot afternoons, mix smaller batches more often rather than cutting MEKP too far."
- },
  "sources": [
   {
    "name": "Easy Composites: GP polyester resin data sheet",
@@ -242,6 +238,85 @@
   {
    "name": "American Chemistry Council: MEKP safety summary",
    "url": "https://www.americanchemistry.com:443/content/download/5329/file/Safety-Summary-Methyl-Ethyl-Ketone-Peroxide-%28MEKP%29.pdf"
+  }
+ ],
+ "why": {
+  "si": "Sticky හෝ crack වෙච්ච කෑලි වලින් ගොඩක් එන්නේ MEKP හෝ රස්නය වැරදීමෙන්. Bucket එකක් lay-up එක මැද gel වුණොත් resin සහ කාලය දෙකම නාස්ති.",
+  "en": "Most sticky or cracked parts come from wrong MEKP or heat. A bucket that gels mid lay-up wastes resin and time."
+ },
+ "benefit": {
+  "si": "හැමදාම එකම ගුණයේ කෑලි, අඩු wastage, රස්නයට ගැළපෙන්න වැඩ plan කරන්න පුළුවන්.",
+  "en": "Parts of the same quality every day, less waste, and work planned around the heat."
+ },
+ "story": [
+  {
+   "si": "දවාල 12ට ලොකු job එකක්. 'ඉක්මනට ඉවර කරන්න' සේවකයෙක් MEKP එක දෙගුණ කරනවා.",
+   "en": "A big job at noon. To 'finish fast', a worker doubles the MEKP."
+  },
+  {
+   "si": "විනාඩි 5 න් bucket එක gel වෙලා රත් වෙනවා. පහුවදා laminate එකේ cracks.",
+   "en": "In 5 minutes the bucket gels and gets hot. Next day the laminate has cracks."
+  },
+  {
+   "si": "ඊළඟ job එකට: උදේ cup test, 1% dose, පොඩි batches. කෑලි හොඳට එනවා.",
+   "en": "Next job: a morning cup test, a 1% dose, small batches. The parts come out clean."
+  }
+ ],
+ "tips": [
+  {
+   "si": "ඇහෙන් නෙවෙයි, scale එකෙන් කිරන්න.",
+   "en": "Weigh with a scale, never by eye."
+  },
+  {
+   "si": "බිත්තියේ dose chart එකක්: resin 0.5 / 1 / 2 / 5 kg ට MEKP ග්‍රෑම්.",
+   "en": "A dose chart on the wall: grams of MEKP for 0.5, 1, 2 and 5 kg of resin."
+  },
+  {
+   "si": "රස්නෙට පොඩි batches වැඩි වාර ගණනක්.",
+   "en": "In the heat, mix small batches more often."
+  },
+  {
+   "si": "ලොකු laminations උදේට හෝ හවසට plan කරන්න.",
+   "en": "Plan big laminations for morning or evening."
+  },
+  {
+   "si": "Resin drum සෙවණේ තියන්න, එතකොට resin එක සීතලෙන් පටන් ගන්නවා.",
+   "en": "Keep the drum in the shade so the resin starts cool."
+  },
+  {
+   "si": "Job card එකේ gel time සහ උෂ්ණත්වය ලියන්න. සතියකින් ඔයාගේම chart එකක් හැදෙනවා.",
+   "en": "Write gel time and temperature on the job card. In a week you have your own chart."
+  },
+  {
+   "si": "Demould කරන්න කලින් නියපොත්තෙන් හෝ Barcol එකෙන් තදද බලන්න.",
+   "en": "Check hardness with a fingernail or a Barcol tester before demoulding."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Gel time",
+   "si": "දියර jelly වෙන්න යන කාලය",
+   "en": "Time until liquid turns to jelly"
+  },
+  {
+   "term": "Pot life",
+   "si": "Bucket එකේ වැඩ කරන්න පුළුවන් කාලය",
+   "en": "How long the mixed bucket stays workable"
+  },
+  {
+   "term": "Catalyst / initiator",
+   "si": "MEKP: reaction එක පටන් ගන්නේ",
+   "en": "MEKP: starts the reaction"
+  },
+  {
+   "term": "Accelerator / promoter",
+   "si": "Cobalt: reaction එක වේගවත් කරන්නේ",
+   "en": "Cobalt: speeds the reaction"
+  },
+  {
+   "term": "“What gel time does your TDS give at 25°C?”",
+   "si": "Supplier ගෙන් අහන හැටි",
+   "en": "How to ask a supplier"
   }
  ]
 }

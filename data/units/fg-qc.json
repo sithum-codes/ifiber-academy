@@ -244,10 +244,6 @@
    }
   }
  ],
- "tip": {
-  "si": "Goods-in පොතේ OK කියලා ලකුණු කරපු barrel එකක් විතරක් workshop එකට යන්න දෙන්න. Hold කියපු එකට රතු tape එකක් ගහන්න. විනාඩි 5 ක පුරුද්දක්, ඒත් නරක batch එකකින් job එකක් නැති වෙන එක නවත්තනවා.",
-  "en": "Only drums marked OK in the goods-in book go to the workshop. Put red tape on any drum on hold. A 5-minute habit that stops a bad batch from ruining a job."
- },
  "sources": [
   {
    "name": "ELANTAS: unsaturated polyester resin maintenance",
@@ -256,6 +252,85 @@
   {
    "name": "Easy Composites: GP polyester resin data sheet",
    "url": "https://media.easycomposites.co.uk/datasheets/EC-TDS-General-Purpose-Polyester-Laminating-Resin.pdf"
+  }
+ ],
+ "why": {
+  "si": "අපි resin drums වලින් ගන්නවා. නරක batch එකක් මුළු job එකක්ම නරක් කරනවා, සාක්ෂි නැත්නම් supplier ගෙන් refund ගන්නත් අමාරුයි.",
+  "en": "We buy resin by the drum. One bad batch spoils a whole job, and without proof a refund from the supplier is hard."
+ },
+ "benefit": {
+  "si": "නරක material පාවිච්චි කරන්න කලින් අල්ලගන්න පුළුවන්, refund ඉල්ලන්න සාක්ෂි, හැමදාම එකම ගුණය.",
+  "en": "You catch bad material before use, you have proof for refunds, and quality stays steady."
+ },
+ "story": [
+  {
+   "si": "අලුත් resin drum එකක් සාමාන්‍ය විදිහට පේනවා. කෙලින්ම ලොකු lining job එකට ගන්නවා.",
+   "en": "A new resin drum looks normal. It goes straight into a big lining job."
+  },
+  {
+   "si": "පහුවදාත් lining එක ඇලෙනවා. Batch අංකයක්, sample එකක් නෑ. Supplier: 'ඔප්පු කරන්න බෑ.'",
+   "en": "Next day the lining is still sticky. No batch number, no sample. Supplier: 'You cannot prove it.'"
+  },
+  {
+   "si": "දැන් goods-in පොතක්, cup test එකක්, sample jar එකක්. ඊළඟ නරක drum එක විනාඩි 10 කින් අහු වෙලා මාරු කරගත්තා.",
+   "en": "Now there is a goods-in book, a cup test and a sample jar. The next bad drum is caught in 10 minutes and replaced."
+  }
+ ],
+ "tips": [
+  {
+   "si": "Goods-in පොත: දිනය, supplier, product, batch, gel time, OK / hold.",
+   "en": "Goods-in book: date, supplier, product, batch, gel time, OK / hold."
+  },
+  {
+   "si": "හැම delivery එකකටම CoA ඉල්ලන්න. ටික කාලෙකින් supplier ඉබේම එවනවා.",
+   "en": "Ask for the CoA with every delivery. Soon the supplier sends it without asking."
+  },
+  {
+   "si": "Label එකේ photo එකක් phone එකේ 'Goods-in' album එකට.",
+   "en": "Photo every label into a 'Goods-in' phone album."
+  },
+  {
+   "si": "Hold කරපු drum එකට රතු tape. OK වෙනකම් workshop එකට යන්නේ නෑ.",
+   "en": "Red tape on a drum on hold. It does not enter the workshop until OK."
+  },
+  {
+   "si": "Shelf life ඇතුළේ පාවිච්චි කරන්න පුළුවන් තරමට විතරක් ගන්න. ලාභ නිසා ගොඩක් ගත්තොත් පරණ වෙනවා.",
+   "en": "Buy only what you can use within the shelf life. Bulk buying for price can leave you with old resin."
+  },
+  {
+   "si": "Drums බිම නෙවෙයි, pallet උඩ, සෙවණේ.",
+   "en": "Drums off the floor on pallets, in the shade."
+  },
+  {
+   "si": "Mat rolls plastic එකෙන් ඔතලා වියළි තැනක. තෙත් mat එකෙන් සුදු පැල්ලම් එනවා.",
+   "en": "Keep mat rolls wrapped and dry. Damp mat gives white patches."
+  }
+ ],
+ "terms": [
+  {
+   "term": "CoA",
+   "si": "Certificate of analysis: batch එකේ පරීක්ෂණ වාර්තාව",
+   "en": "Certificate of analysis: the batch's test report"
+  },
+  {
+   "term": "Batch / lot number",
+   "si": "එකම වතාවේ හදපු තොගයේ අංකය",
+   "en": "The number of one production run"
+  },
+  {
+   "term": "Shelf life",
+   "si": "පාවිච්චි කරන්න පුළුවන් කාලය",
+   "en": "How long it stays usable"
+  },
+  {
+   "term": "Quarantine / hold",
+   "si": "පරීක්ෂා වෙනකම් පැත්තකට තියන එක",
+   "en": "Set aside until checked"
+  },
+  {
+   "term": "“Please send the CoA for this batch number.”",
+   "si": "Supplier ගෙන් ඉල්ලන හැටි",
+   "en": "How to ask a supplier"
   }
  ]
 }

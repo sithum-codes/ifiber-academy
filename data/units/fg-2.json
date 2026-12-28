@@ -218,10 +218,6 @@
    }
   }
  ],
- "tip": {
-  "si": "පාටින් resin වෙන් කරන්න: GP එකට තැඹිලි bucket, ISO එකට නිල් bucket. Drum මූඩියේ සහ bucket එකේ paint marker එකෙන් GP / ISO ලියන්න. එතකොට කවදාවත් GP resin වතුර tank job එකකට යන්නේ නෑ.",
-  "en": "Colour-code your resins: orange buckets for GP, blue for ISO. Write GP or ISO on the drum lid and bucket with a paint marker. Then GP never ends up in a water tank job."
- },
  "sources": [
   {
    "name": "Scott Bader: polyester resins guide",
@@ -230,6 +226,85 @@
   {
    "name": "FAO: fibreglass boat building materials",
    "url": "https://www.fao.org/4/T0530E/T0530E02.htm"
+  }
+ ],
+ "why": {
+  "si": "වැරදි resin එකක් දැම්මොත් tank එක කාන්දු වෙනවා, ගඳ එනවා, warranty claim එනවා. Resin අනුව මිලත් වෙනස්, ඒ නිසා quotation එකත් වැරදෙනවා.",
+  "en": "Use the wrong resin and a tank leaks, smells or fails, and warranty claims come. Price changes with resin too, so the quote goes wrong."
+ },
+ "benefit": {
+  "si": "හරි resin එක තෝරලා හරි මිලක් දාන්න පුළුවන්. Suppliers, engineers එක්ක ඒ භාෂාවෙන්ම කතා කරන්න පුළුවන්.",
+  "en": "You pick the right resin and price it right, and you can talk to suppliers and engineers in their own words."
+ },
+ "story": [
+  {
+   "si": "Customer කෙනෙක් මාළු පොකුණු tank එකක් ඉල්ලනවා. ලාභ නිසා GP resin එකෙන් හදනවා.",
+   "en": "A customer orders a fish pond tank. It is made with GP resin because it is cheaper."
+  },
+  {
+   "si": "මාස කිහිපයකින් ඇතුළේ බිබිලි (blisters) එනවා, කාන්දුවක් පටන් ගන්නවා. Customer කෝල් කරනවා.",
+   "en": "A few months later blisters appear inside and a leak starts. The customer calls."
+  },
+  {
+   "si": "ISO resin සහ ISO gelcoat එකෙන් ආයෙ හදනවා. එදා පටන් හැම job එකකටම අහනවා: 'මේකට මොනවද ගෑවෙන්නේ?'",
+   "en": "It is redone with ISO resin and ISO gelcoat. From then on, every job starts with: 'What will touch it?'"
+  }
+ ],
+ "tips": [
+  {
+   "si": "හැම job එකකටම ප්‍රශ්න 3: මොනවද ගෑවෙන්නේ, කොච්චර රස්නෙද, කොච්චර කල්ද.",
+   "en": "Ask three questions on every job: what touches it, how hot, for how long."
+  },
+  {
+   "si": "පාටින් buckets වෙන් කරන්න: තැඹිලි GP, නිල් ISO. Drum මූඩියේත් ලියන්න.",
+   "en": "Colour-code buckets: orange GP, blue ISO. Write it on the drum lid too."
+  },
+  {
+   "si": "Job card එකේ resin වර්ගය ලියන්න. පස්සේ ප්‍රශ්නයක් ආවොත් හොයාගන්න පුළුවන්.",
+   "en": "Write the resin type on the job card, so you can trace it if a problem comes later."
+  },
+  {
+   "si": "වතුර jobs වලට ISO laminate එකටම ISO gelcoat එකක්. GP gelcoat එකක් දාලා ISO laminate කළාට වාසියක් නෑ.",
+   "en": "For water jobs use an ISO gelcoat over the ISO laminate. A GP gelcoat on top wastes the ISO."
+  },
+  {
+   "si": "බොන වතුර tank එකක් නම් potable water සඳහා අනුමත (උදා: NSF/ANSI 61 හෝ BS 6920) resin එකක් ගැන supplier ගෙන් අහන්න.",
+   "en": "For drinking water, ask the supplier for a resin approved for potable water (for example NSF/ANSI 61 or BS 6920)."
+  },
+  {
+   "si": "Chemical job එකකට chemical එකේ නම, ප්‍රමාණය (%), උෂ්ණත්වය එක්ක supplier ගේ chemical resistance chart එක බලන්න.",
+   "en": "For a chemical job, check the supplier's chemical resistance chart with the chemical name, strength (%) and temperature."
+  },
+  {
+   "si": "Customer ට විකල්ප දෙකක් දෙන්න: GP මිල සහ ISO මිල, වෙනස පැහැදිලි කරලා.",
+   "en": "Give the customer two options, GP price and ISO price, and explain the difference."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Matrix",
+   "si": "Resin කොටස (ඇලුම)",
+   "en": "The resin part (the glue)"
+  },
+  {
+   "term": "Reinforcement",
+   "si": "Glass fibre කොටස (ශක්තිය)",
+   "en": "The glass fibre part (the strength)"
+  },
+  {
+   "term": "Orthophthalic / Isophthalic",
+   "si": "GP resin / ISO resin වල සම්පූර්ණ නම",
+   "en": "Full names of GP and ISO resin"
+  },
+  {
+   "term": "Chemical resistance",
+   "si": "Chemicals වලට ඔරොත්තු දීම",
+   "en": "How well it stands up to chemicals"
+  },
+  {
+   "term": "“For water tanks we use isophthalic resin with an ISO gelcoat.”",
+   "si": "Customer කෙනෙක්ට කියන හැටි",
+   "en": "How to say it to a customer"
   }
  ]
 }

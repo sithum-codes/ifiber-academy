@@ -243,10 +243,6 @@
    }
   }
  ],
- "tip": {
-  "si": "MEKP දාන්න 'බෝතලේ මූඩියක්' කියලා ඇහෙන් මනින්න එපා. Workshop එකේ එක plastic syringe එකක් හෝ dispenser එකක් MEKP වලට විතරක් වෙන් කරලා, එයට label එකක් ගහන්න. හැමෝම එකම මිම්මෙන් මනිනකොට ගුණය හැමදාම එක වගේ.",
-  "en": "Never measure MEKP by eye as 'a cap full'. Keep one plastic syringe or dispenser for MEKP only, labelled. When everyone measures the same way, quality is the same every day."
- },
  "sources": [
   {
    "name": "American Chemistry Council: MEKP safety summary",
@@ -255,6 +251,85 @@
   {
    "name": "NJ Department of Health: MEKP fact sheet",
    "url": "https://www.nj.gov/health/eoh/rtkweb/documents/fs/1259.pdf"
+  }
+ ],
+ "why": {
+  "si": "එක වැරැද්දකින් සේවකයෙක්ගේ ඇසක් නැති වෙන්න, නැත්නම් workshop එකට ගිනි ගන්න පුළුවන්. අයිතිකරු විදිහට ඒ වගකීම ඔයාගේ. ලොකු factories සහ government jobs safety ගැනත් අහනවා.",
+  "en": "One mistake can cost a worker an eye or set the workshop on fire. As the owner, that responsibility is yours. Big factories and government jobs also ask about safety."
+ },
+ "benefit": {
+  "si": "අනතුරු නෑ, වැඩ දවස් නැති වෙන්නේ නෑ, customers ලා විශ්වාස කරනවා, chemicals ගැන බය නැතුව කතා කරන්න පුළුවන්.",
+  "en": "No injuries, no lost work days, customers trust you, and you can talk about chemicals without fear."
+ },
+ "story": [
+  {
+   "si": "රස්නෙ දවාලක අලුත් helper සමන් ඉතිරි MEKP ටික 'නාස්ති නොවෙන්න' ආපහු bottle එකට වත් කරනවා.",
+   "en": "On a hot afternoon, new helper Saman pours leftover MEKP back into the bottle 'so it is not wasted'."
+  },
+  {
+   "si": "පහුවදා උදේ bottle එකේ මූඩිය ඉදිමිලා, ඇල්ලුවාම රස්නෙයි. හැමෝම බයවෙනවා.",
+   "en": "Next morning the cap is bulging and the bottle feels warm. Everyone is scared."
+  },
+  {
+   "si": "අයිතිකරු bottle එක එළියට සෙවණට ගෙනියලා supplier ට කතා කරනවා. අලුත් නීතිය: MEKP වලට වෙනම dispenser එකක්, ආපහු වත් කරන්නේ නෑ.",
+   "en": "The owner moves it outside into the shade and calls the supplier. New rule: one dispenser for MEKP, nothing poured back."
+  }
+ ],
+ "tips": [
+  {
+   "si": "MEKP වලට label කරපු එක syringe/dispenser එකක් විතරයි. 'මූඩියක්' කියලා මනින්න එපා.",
+   "en": "One labelled syringe or dispenser for MEKP only. Never measure 'a cap full'."
+  },
+  {
+   "si": "MEKP රාක්කයට රතු tape, cobalt රාක්කයට දම් tape. එකම රාක්කයේ කවදාවත් නෑ.",
+   "en": "Red tape on the MEKP shelf, purple on the cobalt shelf. Never the same shelf."
+  },
+  {
+   "si": "Mixing තැනේම gloves box එකක් සහ goggles එල්ලන කොක්කක්. 'අමතක වුණා' කියන්න බැරි වෙන්න.",
+   "en": "A glove box and a goggles hook right at the mixing spot, so nobody can say they forgot."
+  },
+  {
+   "si": "ඇස් සෝදන වතුර බෝතලය හැම සඳුදාම අලුත් කරන්න.",
+   "en": "Refill the eye-wash bottle every Monday."
+  },
+  {
+   "si": "Chemicals කවදාවත් බීම බෝතල් වලට දාන්න එපා. කවුරු හරි බොන්න පුළුවන්.",
+   "en": "Never put chemicals in drink bottles. Someone may drink it."
+  },
+  {
+   "si": "අලුත් සේවකයෙක්ට පළමු දවසේ විනාඩි 10 ක safety කතාවක්: PPE, MEKP නීති, ගින්නක් ආවොත් මොකද කරන්නේ.",
+   "en": "Give every new worker a 10-minute safety talk on day one: PPE, MEKP rules, what to do in a fire."
+  },
+  {
+   "si": "හැම chemical එකකටම supplier ගෙන් SDS එක අරගෙන phone එකේ album එකක තියාගන්න.",
+   "en": "Get the SDS for every chemical from the supplier and keep them in a phone album."
+  }
+ ],
+ "terms": [
+  {
+   "term": "PPE",
+   "si": "Personal protective equipment: goggles, gloves, respirator",
+   "en": "Personal protective equipment: goggles, gloves, respirator"
+  },
+  {
+   "term": "SDS / MSDS",
+   "si": "Safety data sheet: chemical එකේ අනතුරු සහ first aid",
+   "en": "Safety data sheet: a chemical's hazards and first aid"
+  },
+  {
+   "term": "Exotherm",
+   "si": "Resin cure වෙද්දී එන රස්නය",
+   "en": "The heat resin gives off as it cures"
+  },
+  {
+   "term": "Ventilation",
+   "si": "වාෂ්ප එළියට යන්න හුළඟ",
+   "en": "Air flow that takes fumes away"
+  },
+  {
+   "term": "“Can you send me the SDS for this product?”",
+   "si": "Supplier ගෙන් ඉල්ලන හැටි",
+   "en": "How to ask a supplier"
   }
  ]
 }
