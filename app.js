@@ -3,7 +3,7 @@
 // Progress: localStorage, with optional sync to a private GitHub gist.
 {
 const T = {
- si: {tabToday:'අද', tabSkills:'Skills', tabSettings:'Settings', today:'අද පාඩම', start:'පාඩම පටන් ගන්න · පැය 1', lesson:'පාඩම', practical:'Practical', quiz:'Quiz', notes:'සටහන්', min:'min',
+ si: {tabToday:'අද', tabSkills:'Skills', tabSettings:'Settings', today:'අද පාඩම', start:'පාඩම පටන් ගන්න · පැය 1', lesson:'පාඩම', practical:'Practical', quiz:'Quiz', notes:'සටහන්', min:'min', optional:'විකල්ප', optNote:'Practical එක අනිවාර්ය නෑ. Unit එක ඉවර වෙන්නේ quiz එකෙන්. Workshop එකට යන්න පුළුවන් දවසක කරන්න.', skip:'දැන් skip කරලා quiz එකට →',
   thisWeek:'ඊළඟ පාඩම්', mySkills:'මගේ skills', whole:'මුළු පාඨමාලාව', units:'units', done:'ඉවරයි', next:'ඊළඟට', soon:'ළඟදීම', back:'← ආපසු', prev:'← පෙර', nxt:'ඊළඟ →',
   swipe:'පැත්තට swipe කරන්න', toPrac:'Practical එකට →', toQuiz:'Quiz එකට →', pass:'4 න් 3 ක් හරි නම් unit එක ඉවරයි.', right:'හරි! ', wrong:'නැහැ. ',
   passed:'Unit එක ඉවරයි. හොඳයි!', failed:'තව පොඩ්ඩයි. ආයෙ උත්සාහ කරන්න.', again:'නැවත කරන්න', toSkills:'Skills බලන්න', sources:'මූලාශ්‍ර',
@@ -14,7 +14,7 @@ const T = {
   token:'GitHub token', saveSync:'Save කරලා sync කරන්න', syncNow:'දැන් sync කරන්න', forget:'Token එක අයින් කරන්න', synced:'Sync වුණා', syncFail:'Sync වුණේ නෑ', noTok:'Token එකක් නෑ',
   backup:'Backup', copy:'Copy', download:'Download', copied:'Copy වුණා', imp:'Backup එකක් paste කරලා Import කරන්න', import:'Import', imported:'Import වුණා', badJson:'මේක backup එකක් නෙවෙයි',
   notCert:'මෙය iFiber ඇතුළත ඉගෙනුම් app එකක්. පිළිගත් (accredited) certificate එකක් නොවේ.'},
- en: {tabToday:'Today', tabSkills:'Skills', tabSettings:'Settings', today:"Today's lesson", start:'Start lesson · 1 hour', lesson:'Lesson', practical:'Practical', quiz:'Quiz', notes:'Notes', min:'min',
+ en: {tabToday:'Today', tabSkills:'Skills', tabSettings:'Settings', today:"Today's lesson", start:'Start lesson · 1 hour', lesson:'Lesson', practical:'Practical', quiz:'Quiz', notes:'Notes', min:'min', optional:'optional', optNote:'The practical is optional. The quiz finishes the unit. Do it on a day you are at the workshop.', skip:'Skip for now, to the quiz →',
   thisWeek:'Coming up', mySkills:'My skills', whole:'Whole course', units:'units', done:'Done', next:'Next', soon:'Soon', back:'← Back', prev:'← Back', nxt:'Next →',
   swipe:'Swipe sideways', toPrac:'To the practical →', toQuiz:'To the quiz →', pass:'3 of 4 right finishes the unit.', right:'Right! ', wrong:'Not quite. ',
   passed:'Unit done. Well done!', failed:'Nearly. Try again.', again:'Try again', toSkills:'See skills', sources:'Sources',
@@ -125,14 +125,14 @@ function mekpWire(){
 }
 function pracView(){
  const pr = U.practical, st = P.prac[U.id] || [], lg = P.log[U.id] || [];
- let h = head() + '<div class="card"><h2>' + esc(tx('practical')) + ': ' + esc(L(pr.title)) + '</h2><p class="note">' + pr.min + ' ' + esc(tx('min')) + '</p>' + (pr.warn ? '<div class="warn">' + fmt(L(pr.warn)) + '</div>' : '') + (pr.art ? '<div class="art">' + ART[pr.art] + '</div>' : '');
+ let h = head() + '<div class="card"><h2>' + esc(tx('practical')) + ': ' + esc(L(pr.title)) + '</h2><p class="note">' + pr.min + ' ' + esc(tx('min')) + ' · ' + esc(tx('optional')) + '</p><p class="note">' + esc(tx('optNote')) + '</p>' + (pr.warn ? '<div class="warn">' + fmt(L(pr.warn)) + '</div>' : '') + (pr.art ? '<div class="art">' + ART[pr.art] + '</div>' : '');
  h += pr.steps.map((s, i) => '<label class="chk"><input type="checkbox" id="pc-' + i + '"' + (st[i] ? ' checked' : '') + '><span>' + fmt(L(s)) + '</span></label>').join('');
  if(pr.log) h += '<table><thead><tr><th>' + esc(tx('mekp')) + '</th><th>' + esc(tx('temp')) + '</th><th>' + esc(tx('gel')) + '</th></tr></thead><tbody>' + pr.log.map((r, i) => '<tr><td>' + esc(r) + '</td><td><input id="lg-' + i + '-0" type="number" inputmode="decimal" value="' + esc((lg[i] || [])[0] || '') + '"></td><td><input id="lg-' + i + '-1" type="number" inputmode="decimal" value="' + esc((lg[i] || [])[1] || '') + '"></td></tr>').join('') + '</tbody></table>';
- h += '</div><div class="row2"><button class="btn ghost" type="button" id="pv">' + esc(tx('prev')) + '</button><button class="btn" type="button" id="nx">' + esc(tx('toQuiz')) + '</button></div>';
+ h += '</div><div class="row2"><button class="btn ghost" type="button" id="pv">' + esc(tx('prev')) + '</button><button class="btn" type="button" id="nx">' + esc(tx('toQuiz')) + '</button></div><button class="btn ghost" type="button" id="sk2" style="margin-top:8px">' + esc(tx('skip')) + '</button>';
  main.innerHTML = h;
  pr.steps.forEach((s, i) => $('#pc-' + i).onchange = e => {const a = P.prac[U.id] || (P.prac[U.id] = []); a[i] = e.target.checked; touchDay(); save()});
  if(pr.log) pr.log.forEach((r, i) => [0, 1].forEach(j => $('#lg-' + i + '-' + j).oninput = e => {const a = P.log[U.id] || (P.log[U.id] = []); a[i] = a[i] || ['', '']; a[i][j] = e.target.value; save()}));
- $('#pv').onclick = () => {stage = 0; drawUnit()}; $('#nx').onclick = () => {stage = 2; drawUnit()};
+ $('#pv').onclick = () => {stage = 0; drawUnit()}; $('#nx').onclick = $('#sk2').onclick = () => {stage = 2; drawUnit()};
 }
 function quizView(){
  const Q = U.quiz, got = {};
