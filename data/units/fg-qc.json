@@ -1,0 +1,336 @@
+{
+ "id": "fg-qc",
+ "skill": "fg",
+ "n": 4,
+ "title": {
+  "si": "ආපු material check කරන හැටි",
+  "en": "Checking materials that arrive"
+ },
+ "intro": {
+  "si": "Resin barrel ගණනක් එකපාර ගන්නවා නම්, පාවිච්චි කරන්න කලින් විනාඩි 10ක check එකක් කළොත් ලොකු job එකක් බේරගන්න පුළුවන්.",
+  "en": "When you buy resin by the drum, a 10-minute check before use can save a big job."
+ },
+ "slides": [
+  {
+   "art": "barrel",
+   "h": {
+    "si": "ඇයි check කරන්නේ?",
+    "en": "Why check?"
+   },
+   "t": {
+    "si": "නරක barrel එකක් කියලා දැනගන්නේ job එක මැදදී නම්, materials, labour, customer ගේ විශ්වාසය ඔක්කොම නැති වෙනවා. Check එකට යන්නේ resin 100 g කුයි විනාඩි 10කුයි විතරයි.",
+    "en": "Find a bad drum mid-job and you lose materials, labour and the customer's trust. The check costs 100 g of resin and 10 minutes."
+   }
+  },
+  {
+   "art": "label",
+   "h": {
+    "si": "1. Label එකයි documents ටිකයි",
+    "en": "1. Label and papers"
+   },
+   "pts": [
+    {
+     "si": "Product නමයි grade එකයි (GP / ISO) PO එකට ගැළපෙනවද?",
+     "en": "Do the product name and grade match the PO (GP / ISO)?"
+    },
+    {
+     "si": "Batch number එක, හදපු දවස, shelf life එක ලියාගන්න.",
+     "en": "Write down the batch number, made date and shelf life."
+    },
+    {
+     "si": "Supplier ගෙන් ඒ batch එකේ **CoA** (certificate of analysis) එකයි **TDS** එකයි ඉල්ලගන්න.",
+     "en": "Ask the supplier for that batch's **CoA** (certificate of analysis) and the **TDS**."
+    }
+   ]
+  },
+  {
+   "art": "compare",
+   "h": {
+    "si": "2. ඇසින් බලන්න, ගඳ බලන්න",
+    "en": "2. Look and smell"
+   },
+   "pts": [
+    {
+     "si": "කලින් batch එකෙන් තියාගත්ත sample එකත් එක්ක පාටයි පැහැදිලිකමයි සසඳලා බලන්න. කැටි ගැහිලා නම්, gel කෑලි තියෙනවා නම්, නැත්නම් වෙන් වෙලා නම් පාවිච්චි කරන්න එපා.",
+     "en": "Compare colour and clearness with a kept sample of the last batch. Lumps, gel bits or separation: do not use it."
+    },
+    {
+     "si": "Stick එකකින් උස්සලා, ආපහු වැටෙන වේගය බලන්න (viscosity). සාමාන්‍යයට වඩා ගොඩක් ඝන නම් පරණ resin හරි, රස්නෙට තිබිලා නරක් වුණ resin හරි වෙන්න පුළුවන්.",
+     "en": "Lift it on a stick and watch it run (viscosity). Much thicker can mean old or heat-damaged resin."
+    },
+    {
+     "si": "Mat roll එක වියළිද, හරියට ඔතලාද? MEKP බෝතලය ඉදිමිලාද, කාන්දු වෙනවද?",
+     "en": "Is the mat roll dry and wrapped? Is the MEKP bottle swollen or leaking?"
+    }
+   ]
+  },
+  {
+   "art": "cups",
+   "h": {
+    "si": "3. Gel time cup test",
+    "en": "3. Gel time cup test"
+   },
+   "t": {
+    "si": "හැම අලුත් batch එකකටම: resin 100 g + MEKP 1 g දාලා, temperature එක ලියලා gel time එක මනින්න. TDS එකේ අගයටයි කලින් batch එකටයි වඩා ලොකු වෙනසක් තියෙනවා නම්, barrel එක පැත්තකින් තියලා supplier ට call කරන්න.",
+    "en": "For every new batch: 100 g resin + 1 g MEKP, note the temperature, time the gel. If it is far from the TDS and the last batch, set the drum aside and call the supplier."
+   }
+  },
+  {
+   "art": "panel",
+   "h": {
+    "si": "4. පොඩි test panel එකක්",
+    "en": "4. A small test panel"
+   },
+   "t": {
+    "si": "ලොකු job එකකට කලින් mat layers 2කින් 30 × 30 cm panel එකක් හදන්න. පැය 24කට පස්සේ මතුපිට තදද, ඇලෙනවද, සුදු පාට වියළි පැල්ලම් තියෙනවද කියලා බලන්න. Barcol hardness tester එකක් තියෙනවා නම් ඒකෙනුත් මනින්න.",
+    "en": "Before a big job, lay a 30 × 30 cm panel with 2 layers of mat. After 24 hours check: hard surface, no sticky feel, no white dry spots. If you have a Barcol hardness tester, measure it too."
+   }
+  },
+  {
+   "art": "jar",
+   "h": {
+    "si": "5. Sample එකක් තියාගන්න, හරියට store කරන්න",
+    "en": "5. Keep a sample, store well"
+   },
+   "pts": [
+    {
+     "si": "හැම batch එකකින්ම 100–200 g ක් label කරපු, මූඩිය වහපු jar එකක දාලා barrel එක ඉවර වෙනකම් තියාගන්න. ප්‍රශ්නයක් ආවොත් supplier ට පෙන්නන්න පුළුවන්.",
+     "en": "Keep 100–200 g of each batch in a shut, labelled jar until the drum is used up. If a problem comes, you can show the supplier."
+    },
+    {
+     "si": "Resin වහලා, සීතල සෙවණ තැනක තියන්න. 32–38°C වගේ රස්නෙක තිබ්බොත් shelf life එක අඩු වෙනවා, resin ඝන වෙනවා, gel time එකත් කෙටි වෙනවා.",
+     "en": "Store resin shut, cool and shaded. At 32–38°C shelf life drops, it thickens and gel time shortens."
+    },
+    {
+     "si": "පරණම barrel එක මුලින්ම පාවිච්චි කරන්න (FIFO).",
+     "en": "Oldest drum first (FIFO)."
+    }
+   ]
+  }
+ ],
+ "practical": {
+  "min": 25,
+  "title": {
+   "si": "ඊළඟ delivery එක check කරන්න",
+   "en": "Check the next delivery"
+  },
+  "warn": {
+   "si": "Goggles + gloves. එක cup එකකට resin 100 g ට වඩා දාන්න එපා.",
+   "en": "Goggles + gloves. No more than 100 g resin per cup."
+  },
+  "steps": [
+   {
+    "si": "Goods-in පොතක් පටන් ගන්න: දවස, supplier, product, batch, gel time, OK / hold.",
+    "en": "Start a goods-in book: date, supplier, product, batch, gel time, OK / hold."
+   },
+   {
+    "si": "එක barrel එකකින් gel time cup test එකක් කරලා පොතේ ලියන්න.",
+    "en": "Do a gel time cup test on one drum and write it in the book."
+   },
+   {
+    "si": "ඒ batch එකෙන් sample jar එකක් අරගෙන label කරලා සෙවණේ තියන්න.",
+    "en": "Label a sample jar from that batch and keep it in the shade."
+   },
+   {
+    "si": "Supplier ගෙන් ඒ batch එකේ CoA එක ඉල්ලන්න.",
+    "en": "Ask the supplier for that batch's CoA."
+   }
+  ],
+  "log": [
+   "Batch 1",
+   "Batch 2",
+   "Batch 3"
+  ]
+ },
+ "quiz": [
+  {
+   "q": {
+    "si": "අලුත් resin batch එකකට මුලින්ම කරන්න පුළුවන් ලේසිම check එක?",
+    "en": "Easiest first check for a new resin batch?"
+   },
+   "o": [
+    {
+     "si": "Gel time cup test",
+     "en": "Gel time cup test"
+    },
+    {
+     "si": "මුකුත් කරන්නේ නෑ",
+     "en": "None"
+    },
+    {
+     "si": "මුළු job එකම කරලා බලනවා",
+     "en": "Do the whole job and see"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "100 g යි විනාඩි 10 යි විතරයි.",
+    "en": "100 g and 10 minutes."
+   }
+  },
+  {
+   "q": {
+    "si": "CoA කියන්නේ මොකද්ද?",
+    "en": "What is a CoA?"
+   },
+   "o": [
+    {
+     "si": "Invoice එක",
+     "en": "The invoice"
+    },
+    {
+     "si": "ඒ batch එකේ test report එක",
+     "en": "The test report for that batch"
+    },
+    {
+     "si": "Delivery note එක",
+     "en": "The delivery note"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "Certificate of analysis: ඒ batch එක test කරලා මැනපු අගයන් තියෙන document එක.",
+    "en": "Certificate of analysis: measured values for the batch."
+   }
+  },
+  {
+   "q": {
+    "si": "Resin රස්නෙ තැනක තිබ්බොත්?",
+    "en": "Resin stored hot?"
+   },
+   "o": [
+    {
+     "si": "Shelf life වැඩි වෙනවා",
+     "en": "Longer shelf life"
+    },
+    {
+     "si": "ඝන වෙලා gel time කෙටි වෙනවා",
+     "en": "Thickens, shorter gel time"
+    },
+    {
+     "si": "වෙනසක් නෑ",
+     "en": "No change"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "සීතල, සෙවණ තැනක තියන්න.",
+    "en": "Keep it cool and shaded."
+   }
+  },
+  {
+   "q": {
+    "si": "Sample jar එක තියාගන්නේ කවදා වෙනකම්?",
+    "en": "Keep the sample jar until?"
+   },
+   "o": [
+    {
+     "si": "එදාට විතරයි",
+     "en": "That day only"
+    },
+    {
+     "si": "Barrel එක ඉවර වෙනකම්",
+     "en": "The drum is used up"
+    },
+    {
+     "si": "තියාගන්න ඕනේ නෑ",
+     "en": "Never keep one"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "ප්‍රශ්නයක් ආවොත් ඒක තමයි සාක්ෂිය.",
+    "en": "It is your evidence if a problem comes."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "ELANTAS: unsaturated polyester resin maintenance",
+   "url": "https://www.elantas.com/fileadmin/elantas/companies/elantas_pgd/about_us/service/ti-4001_unsaturated_polyester_resin_maintenance.pdf"
+  },
+  {
+   "name": "Easy Composites: GP polyester resin data sheet",
+   "url": "https://media.easycomposites.co.uk/datasheets/EC-TDS-General-Purpose-Polyester-Laminating-Resin.pdf"
+  }
+ ],
+ "why": {
+  "si": "අපි resin ගන්නේ drums වලින්. එක නරක batch එකකින් මුළු job එකක්ම නරක් වෙනවා. සාක්ෂි නැත්නම් supplier ගෙන් refund එකක් ගන්නත් අමාරුයි.",
+  "en": "We buy resin by the drum. One bad batch spoils a whole job, and without proof a refund from the supplier is hard."
+ },
+ "benefit": {
+  "si": "නරක material පාවිච්චි කරන්න කලින්ම අල්ලගන්න පුළුවන්. Refund ඉල්ලන්න සාක්ෂි තියෙනවා, quality එකත් හැමදාම එක වගේ.",
+  "en": "You catch bad material before use, you have proof for refunds, and quality stays steady."
+ },
+ "story": [
+  {
+   "si": "අලුත් resin drum එකක් බැලුවම සාමාන්‍ය විදිහටම පේනවා. ඒක කෙලින්ම ලොකු lining job එකකට ගන්නවා.",
+   "en": "A new resin drum looks normal. It goes straight into a big lining job."
+  },
+  {
+   "si": "පහුවදාත් lining එක ඇලෙනවා. Batch number එකක්වත් sample එකක්වත් නෑ. Supplier කියනවා: 'ඒක ඔප්පු කරන්න බෑනේ.'",
+   "en": "Next day the lining is still sticky. No batch number, no sample. Supplier: 'You cannot prove it.'"
+  },
+  {
+   "si": "දැන් goods-in පොතක්, cup test එකක්, sample jar එකක් තියෙනවා. ඊළඟ නරක drum එක විනාඩි 10න් අහු වුණා, supplier ගෙන් මාරු කරලත් ගත්තා.",
+   "en": "Now there is a goods-in book, a cup test and a sample jar. The next bad drum is caught in 10 minutes and replaced."
+  }
+ ],
+ "tips": [
+  {
+   "si": "Goods-in පොතේ ලියන්න: දිනය, supplier, product, batch, gel time, OK / hold.",
+   "en": "Goods-in book: date, supplier, product, batch, gel time, OK / hold."
+  },
+  {
+   "si": "හැම delivery එකකටම CoA එක ඉල්ලන්න. ටික කාලෙකින් supplier අහන්නත් කලින් එවනවා.",
+   "en": "Ask for the CoA with every delivery. Soon the supplier sends it without asking."
+  },
+  {
+   "si": "හැම label එකකම photo එකක් අරගෙන phone එකේ 'Goods-in' album එකට දාන්න.",
+   "en": "Photo every label into a 'Goods-in' phone album."
+  },
+  {
+   "si": "Hold කරපු drum එකට රතු tape එකක් අලවන්න. OK වෙනකම් ඒක workshop එකට ගන්නේ නෑ.",
+   "en": "Red tape on a drum on hold. It does not enter the workshop until OK."
+  },
+  {
+   "si": "Shelf life එක ඉවර වෙන්න කලින් පාවිච්චි කරන්න පුළුවන් ප්‍රමාණයක් විතරක් ගන්න. ලාභයි කියලා ගොඩක් ගත්තොත් resin පරණ වෙලා ඉතුරු වෙනවා.",
+   "en": "Buy only what you can use within the shelf life. Bulk buying for price can leave you with old resin."
+  },
+  {
+   "si": "Drums බිම තියන්න එපා. Pallet එකක් උඩ, සෙවණේ තියන්න.",
+   "en": "Drums off the floor on pallets, in the shade."
+  },
+  {
+   "si": "Mat rolls plastic වලින් ඔතලා වියළි තැනක තියන්න. තෙත් වුණ mat එකෙන් සුදු පැල්ලම් එනවා.",
+   "en": "Keep mat rolls wrapped and dry. Damp mat gives white patches."
+  }
+ ],
+ "terms": [
+  {
+   "term": "CoA",
+   "si": "Certificate of analysis: ඒ batch එක test කරපු report එක",
+   "en": "Certificate of analysis: the batch's test report"
+  },
+  {
+   "term": "Batch / lot number",
+   "si": "එක පාරට හදපු තොගයට දෙන අංකය",
+   "en": "The number of one production run"
+  },
+  {
+   "term": "Shelf life",
+   "si": "හොඳ තත්ත්වයෙන් පාවිච්චි කරන්න පුළුවන් කාලය",
+   "en": "How long it stays usable"
+  },
+  {
+   "term": "Quarantine / hold",
+   "si": "Check කරලා OK වෙනකම් පැත්තකින් තියන එක",
+   "en": "Set aside until checked"
+  },
+  {
+   "term": "“Please send the CoA for this batch number.”",
+   "si": "Supplier ගෙන් ඉල්ලන හැටි",
+   "en": "How to ask a supplier"
+  }
+ ]
+}

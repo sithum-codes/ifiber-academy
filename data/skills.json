@@ -1,0 +1,595 @@
+{
+ "version": 3,
+ "skills": [
+  {
+   "id": "fg",
+   "color": "#ff7a1a",
+   "title": {
+    "si": "Composites technician",
+    "en": "Composites technician"
+   },
+   "about": {
+    "si": "Fiberglass මුල ඉඳන් ගැඹුරටම: chemicals, moulds, lay-up, lining, QC",
+    "en": "Fiberglass in depth: chemicals, moulds, lay-up, lining, QC"
+   },
+   "units": [
+    {
+     "id": "fg-1",
+     "title": {
+      "si": "ආරක්ෂාව මුලින්ම",
+      "en": "Safety first"
+     },
+     "ready": true
+    },
+    {
+     "id": "fg-2",
+     "title": {
+      "si": "FRP සහ resin වර්ග",
+      "en": "FRP and resin types"
+     },
+     "ready": true
+    },
+    {
+     "id": "fg-3",
+     "title": {
+      "si": "Curing සහ MEKP ratio",
+      "en": "Curing and MEKP ratio"
+     },
+     "ready": true
+    },
+    {
+     "id": "fg-qc",
+     "title": {
+      "si": "එන material check කරන හැටි",
+      "en": "Checking materials that arrive"
+     },
+     "ready": true
+    },
+    {
+     "id": "fg-4",
+     "title": {
+      "si": "Mat, roving, core",
+      "en": "Mat, roving and core"
+     },
+     "ready": true
+    },
+    {
+     "id": "fg-5",
+     "title": {
+      "si": "Gelcoat, talc, pigment",
+      "en": "Gelcoat, talc, pigment"
+     },
+     "ready": true
+    },
+    {
+     "id": "fg-chem",
+     "title": {
+      "si": "Workshop එකේ chemicals ඔක්කොම",
+      "en": "Every workshop chemical"
+     }
+    },
+    {
+     "id": "fg-mould",
+     "title": {
+      "si": "Mould හදන හැටි: MDF සහ ලී plugs",
+      "en": "Making moulds: MDF and wood plugs"
+     },
+     "ready": true
+    },
+    {
+     "id": "fg-release",
+     "title": {
+      "si": "Release system: wax, PVA",
+      "en": "Release systems: wax and PVA"
+     }
+    },
+    {
+     "id": "fg-7",
+     "title": {
+      "si": "Hand lay-up පියවරෙන් පියවර",
+      "en": "Hand lay-up step by step"
+     }
+    },
+    {
+     "id": "fg-design",
+     "title": {
+      "si": "ඝනකම, stiffeners, design",
+      "en": "Thickness, stiffeners, design"
+     }
+    },
+    {
+     "id": "fg-8",
+     "title": {
+      "si": "GRP lining සහ waterproofing",
+      "en": "GRP lining and waterproofing"
+     }
+    },
+    {
+     "id": "fg-tank",
+     "title": {
+      "si": "Tanks හදන හැටි",
+      "en": "Building tanks"
+     }
+    },
+    {
+     "id": "fg-9",
+     "title": {
+      "si": "Defects සහ විසඳුම්",
+      "en": "Defects and fixes"
+     }
+    },
+    {
+     "id": "fg-10",
+     "title": {
+      "si": "Standards සහ QC",
+      "en": "Standards and QC"
+     }
+    },
+    {
+     "id": "fg-11",
+     "title": {
+      "si": "Repairs",
+      "en": "Repairs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "co",
+   "color": "#3d6fb6",
+   "title": {
+    "si": "QS සහ cost estimator",
+    "en": "QS and cost estimator"
+   },
+   "about": {
+    "si": "මැනුම්, take-off, BOQ, wastage, job costing, quotation මිල",
+    "en": "Measuring, take-off, BOQ, wastage, job costing, quote prices"
+   },
+   "units": [
+    {
+     "id": "co-1",
+     "title": {
+      "si": "QS කරන්නේ මොකක්ද? Take-off සහ material ගණන්",
+      "en": "What a QS does: take-off and estimates"
+     },
+     "ready": true
+    },
+    {
+     "id": "co-2",
+     "title": {
+      "si": "Wastage අඩු කරගන්න හැටි",
+      "en": "Controlling wastage"
+     }
+    },
+    {
+     "id": "co-3",
+     "title": {
+      "si": "Labour සහ overhead",
+      "en": "Labour and overhead"
+     }
+    },
+    {
+     "id": "co-4",
+     "title": {
+      "si": "Job costing",
+      "en": "Job costing"
+     }
+    },
+    {
+     "id": "co-5",
+     "title": {
+      "si": "BOQ සහ quotation මිල",
+      "en": "BOQ and quotation pricing"
+     }
+    },
+    {
+     "id": "co-6",
+     "title": {
+      "si": "Variations සහ final account",
+      "en": "Variations and final account"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ws",
+   "color": "#0f8b8d",
+   "title": {
+    "si": "Workshop සහ production manager",
+    "en": "Workshop and production manager"
+   },
+   "about": {
+    "si": "Layout, 5S, ආරක්ෂාව, store, planning",
+    "en": "Layout, 5S, safety, stores, planning"
+   },
+   "units": [
+    {
+     "id": "ws-1",
+     "title": {
+      "si": "Layout සහ work flow",
+      "en": "Layout and work flow"
+     }
+    },
+    {
+     "id": "ws-2",
+     "title": {
+      "si": "5S: workshop එක පිළිවෙළට",
+      "en": "5S housekeeping"
+     }
+    },
+    {
+     "id": "ws-3",
+     "title": {
+      "si": "Ventilation සහ ගිනි ආරක්ෂාව",
+      "en": "Ventilation and fire safety"
+     }
+    },
+    {
+     "id": "ws-4",
+     "title": {
+      "si": "Chemical store සහ reorder",
+      "en": "Chemical store and reordering"
+     }
+    },
+    {
+     "id": "ws-5",
+     "title": {
+      "si": "Production planning",
+      "en": "Production planning"
+     }
+    },
+    {
+     "id": "ws-6",
+     "title": {
+      "si": "Tools සහ maintenance",
+      "en": "Tools and maintenance"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mk",
+   "color": "#11804a",
+   "title": {
+    "si": "Marketing executive",
+    "en": "Marketing executive"
+   },
+   "about": {
+    "si": "Customer, brand, Facebook, WhatsApp, website, content",
+    "en": "Customer, brand, Facebook, WhatsApp, website, content"
+   },
+   "units": [
+    {
+     "id": "mk-1",
+     "title": {
+      "si": "අපේ customer කවුද?",
+      "en": "Who our customer is"
+     }
+    },
+    {
+     "id": "mk-2",
+     "title": {
+      "si": "Brand සහ offer",
+      "en": "Brand and offer"
+     }
+    },
+    {
+     "id": "mk-3",
+     "title": {
+      "si": "Facebook සහ WhatsApp",
+      "en": "Facebook and WhatsApp"
+     }
+    },
+    {
+     "id": "mk-4",
+     "title": {
+      "si": "Website සහ Google",
+      "en": "Website and Google"
+     }
+    },
+    {
+     "id": "mk-5",
+     "title": {
+      "si": "Content plan සහ results බලන හැටි",
+      "en": "Content plan and measuring"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sa",
+   "color": "#b5359b",
+   "title": {
+    "si": "Sales executive",
+    "en": "Sales executive"
+   },
+   "about": {
+    "si": "Enquiry, site visit, quotation, close, follow-up",
+    "en": "Enquiries, site visits, quotes, closing, follow-up"
+   },
+   "units": [
+    {
+     "id": "sa-1",
+     "title": {
+      "si": "Enquiry එකක් handle කරන හැටි",
+      "en": "Handling an enquiry"
+     }
+    },
+    {
+     "id": "sa-2",
+     "title": {
+      "si": "Site visit සහ මැනුම් ගන්න හැටි",
+      "en": "Site visits and measuring"
+     }
+    },
+    {
+     "id": "sa-3",
+     "title": {
+      "si": "Quotation ලියන හැටි",
+      "en": "Writing a quotation"
+     }
+    },
+    {
+     "id": "sa-4",
+     "title": {
+      "si": "Deal එක close කරලා advance ගන්න හැටි",
+      "en": "Closing and advances"
+     }
+    },
+    {
+     "id": "sa-5",
+     "title": {
+      "si": "Follow-up සහ payments",
+      "en": "Follow-up and payments"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pp",
+   "color": "#c2540a",
+   "title": {
+    "si": "HR manager",
+    "en": "HR manager"
+   },
+   "about": {
+    "si": "Hiring, training, පඩි, performance, labour නීති",
+    "en": "Hiring, training, pay, performance, labour rules"
+   },
+   "units": [
+    {
+     "id": "pp-1",
+     "title": {
+      "si": "හරි කෙනාව hire කරගන්න හැටි",
+      "en": "Hiring the right person"
+     }
+    },
+    {
+     "id": "pp-2",
+     "title": {
+      "si": "Training සහ SOP",
+      "en": "Training and SOPs"
+     }
+    },
+    {
+     "id": "pp-3",
+     "title": {
+      "si": "පඩි තීරණය කරන හැටි",
+      "en": "Setting salaries"
+     }
+    },
+    {
+     "id": "pp-3b",
+     "title": {
+      "si": "Motivation සහ bonus",
+      "en": "Motivation and bonuses"
+     }
+    },
+    {
+     "id": "pp-4",
+     "title": {
+      "si": "Performance සහ defect %",
+      "en": "Performance and defect rate"
+     }
+    },
+    {
+     "id": "pp-5",
+     "title": {
+      "si": "විනය සහ labour නීති මූලිකව",
+      "en": "Discipline and labour law basics"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fi",
+   "color": "#5b4bd6",
+   "title": {
+    "si": "Accountant",
+    "en": "Accountant"
+   },
+   "about": {
+    "si": "Cash flow, ගිණුම් පොත්, P&L, margin, budget, මගේ පඩිය, ලාභය",
+    "en": "Cash flow, books, P&L, margin, budget, my salary, profit"
+   },
+   "units": [
+    {
+     "id": "fi-1",
+     "title": {
+      "si": "Cash flow",
+      "en": "Cash flow"
+     }
+    },
+    {
+     "id": "fi-2",
+     "title": {
+      "si": "ගිණුම් පොත් තියන හැටි",
+      "en": "Bookkeeping"
+     }
+    },
+    {
+     "id": "fi-3",
+     "title": {
+      "si": "P&L එකක් කියවන හැටි",
+      "en": "Reading profit and loss"
+     }
+    },
+    {
+     "id": "fi-4",
+     "title": {
+      "si": "Pricing සහ margin",
+      "en": "Pricing and margin"
+     }
+    },
+    {
+     "id": "fi-6",
+     "title": {
+      "si": "Budget",
+      "en": "Budgeting"
+     }
+    },
+    {
+     "id": "fi-7",
+     "title": {
+      "si": "මටම පඩියක් ගන්න හැටි",
+      "en": "Paying yourself a salary"
+     }
+    },
+    {
+     "id": "fi-8",
+     "title": {
+      "si": "ලාභය ගන්න හැටි: පඩිය, drawings, reinvest කරන එක",
+      "en": "Taking profit: salary, drawings, reinvesting"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tx",
+   "color": "#7a5c00",
+   "title": {
+    "si": "Tax සහ compliance",
+    "en": "Tax and compliance"
+   },
+   "about": {
+    "si": "ලියාපදිංචිය, income tax, VAT, EPF/ETF, IRD, contracts (මේ පොදු දැනුම විතරයි; තීරණ ගන්න කලින් tax adviser කෙනෙක්ගෙන් අහන්න)",
+    "en": "Registration, income tax, VAT, EPF/ETF, IRD, contracts (general knowledge; ask a tax adviser for decisions)"
+   },
+   "units": [
+    {
+     "id": "tx-1",
+     "title": {
+      "si": "Business වර්ග සහ register කරන හැටි",
+      "en": "Business types and registration"
+     }
+    },
+    {
+     "id": "tx-2",
+     "title": {
+      "si": "Income tax මූලිකව",
+      "en": "Income tax basics"
+     }
+    },
+    {
+     "id": "tx-3",
+     "title": {
+      "si": "VAT සහ SSCL",
+      "en": "VAT and SSCL"
+     }
+    },
+    {
+     "id": "tx-4",
+     "title": {
+      "si": "EPF, ETF, gratuity",
+      "en": "EPF, ETF and gratuity"
+     }
+    },
+    {
+     "id": "tx-5",
+     "title": {
+      "si": "IRD filing සහ records",
+      "en": "IRD filing and records"
+     }
+    },
+    {
+     "id": "tx-6",
+     "title": {
+      "si": "Contracts සහ warranty",
+      "en": "Contracts and warranties"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ow",
+   "color": "#334155",
+   "title": {
+    "si": "Owner සහ CEO",
+    "en": "Owner and CEO"
+   },
+   "about": {
+    "si": "Targets, business analysis, business plan, bank loans, productivity",
+    "en": "Targets, business analysis, business plan, bank loans, productivity"
+   },
+   "units": [
+    {
+     "id": "ow-1",
+     "title": {
+      "si": "Target එකක් සහ action plan එකක්",
+      "en": "A target and an action plan"
+     },
+     "ready": true
+    },
+    {
+     "id": "ow-2",
+     "title": {
+      "si": "Business එක analyse කරන හැටි",
+      "en": "Analysing the business"
+     }
+    },
+    {
+     "id": "ow-3",
+     "title": {
+      "si": "Business plan එකක් ලියන හැටි",
+      "en": "Writing a business plan"
+     }
+    },
+    {
+     "id": "ow-4",
+     "title": {
+      "si": "Bank loans: ඇයි ගන්නේ, කොහොමද ගන්නේ",
+      "en": "Banks and loans: why and how"
+     }
+    },
+    {
+     "id": "ow-5",
+     "title": {
+      "si": "බැංකුවට යන්න කලින් ලෑස්ති වෙන හැටි",
+      "en": "Getting ready for the bank"
+     }
+    },
+    {
+     "id": "ow-6",
+     "title": {
+      "si": "මගේ productivity",
+      "en": "My productivity"
+     }
+    },
+    {
+     "id": "ow-7",
+     "title": {
+      "si": "කාලය සහ priorities",
+      "en": "Time and priorities"
+     }
+    },
+    {
+     "id": "ow-8",
+     "title": {
+      "si": "අලුත් products සහ growth",
+      "en": "New products and growth"
+     }
+    }
+   ]
+  }
+ ]
+}

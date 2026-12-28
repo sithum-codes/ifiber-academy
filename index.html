@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iFiber Academy</title>
+<meta name="claude:search" content="A small installable learning app: a today screen with one lesson a day, a skills dashboard with progress for fiberglass, costing, marketing, sales, people and finance, swipeable picture lessons, workshop practicals with checklists, quizzes and a settings page for language, backup and sync. Sinhala or English, navy and orange. Like a mini Duolingo-style course app.">
+<meta name="theme-color" content="#0b1b33">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="iFiber Academy">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;700;800&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app">
+ <header class="bar"><b><i>i</i>Fiber Academy</b><span class="sp"></span><span class="streak" id="streak"></span><button type="button" id="lang" class="lang" aria-label="Language">EN</button></header>
+ <main id="main"><p class="load">Loading…</p></main>
+ <nav class="tabs" aria-label="App sections">
+  <button type="button" data-tab="today"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z" fill="currentColor"/></svg><span data-t="tabToday"></span></button>
+  <button type="button" data-tab="skills"><svg viewBox="0 0 24 24"><rect x="3" y="12" width="4" height="8" rx="1" fill="currentColor"/><rect x="10" y="7" width="4" height="13" rx="1" fill="currentColor"/><rect x="17" y="3" width="4" height="17" rx="1" fill="currentColor"/></svg><span data-t="tabSkills"></span></button>
+  <button type="button" data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" stroke="currentColor" stroke-width="2"/></svg><span data-t="tabSettings"></span></button>
+ </nav>
+</div>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

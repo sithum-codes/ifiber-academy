@@ -1,0 +1,310 @@
+{
+ "id": "fg-2",
+ "skill": "fg",
+ "n": 2,
+ "title": {
+  "si": "FRP සහ resin වර්ග",
+  "en": "FRP and resin types"
+ },
+ "intro": {
+  "si": "FRP = resin (අලවන කොටස) + glass fibre (ශක්තිය දෙන කොටස). Job එකට ගැළපෙන resin එක තෝරන හැටි ඉගෙන ගමු.",
+  "en": "FRP = resin (the glue) + glass fibre (the strength). Learn to pick the right resin for the job."
+ },
+ "slides": [
+  {
+   "art": "frp",
+   "h": {
+    "si": "FRP කියන්නේ මොකක්ද?",
+    "en": "What is FRP?"
+   },
+   "t": {
+    "si": "කොන්ක්‍රීට් ඇතුළට කම්බි දානවා වගේමයි. Resin එකෙන් කෑල්ලේ හැඩය තියාගන්නවා, glass fibre එකෙන් ශක්තිය එනවා. GRP (glass reinforced plastic) කියන්නෙත් මේකමයි.",
+    "en": "Just like steel bars in concrete. The resin holds the shape, the glass fibre gives the strength. GRP (glass reinforced plastic) is the same thing."
+   }
+  },
+  {
+   "art": "resins",
+   "h": {
+    "si": "Resin වර්ග 4",
+    "en": "Four resin types"
+   },
+   "pts": [
+    {
+     "si": "**GP / Ortho:** ලාභම එක. Moulds, මේස, pots, ගේ ඇතුළේ තියෙන දේවල්.",
+     "en": "**GP / Ortho:** cheapest. Moulds, tables, pots, indoor work."
+    },
+    {
+     "si": "**ISO:** වතුරට හොඳට ඔරොත්තු දෙනවා. Water tanks, GRP lining.",
+     "en": "**ISO:** good with water. Water tanks, GRP lining."
+    },
+    {
+     "si": "**Vinyl ester:** තද acids තියෙන තැන්, රත් වෙන tanks.",
+     "en": "**Vinyl ester:** strong acids, hot tanks."
+    },
+    {
+     "si": "**Epoxy:** repairs වලට, ශක්තිය ඕනේ තැන් වලට. MEKP නෙවෙයි, ඒකටම හදපු hardener එකක් දාන්නේ.",
+     "en": "**Epoxy:** repairs, strength. Not MEKP: its own hardener."
+    }
+   ]
+  },
+  {
+   "art": "decide",
+   "h": {
+    "si": "Job එකට resin තෝරන හැටි",
+    "en": "Picking resin for a job"
+   },
+   "t": {
+    "si": "වතුර, chemicals නිතරම ගෑවෙන්නේ නැත්නම් GP. වතුර විතරක් නම් ISO (gelcoat එකත් ISO ම ගන්න). Acid, alkali හරි රස්නය හරි තියෙනවා නම් vinyl ester. ඒත් supplier ගේ chemical resistance guide එක බලලාම තෝරන්න.",
+    "en": "No constant water or chemicals: GP. Water only: ISO (with an ISO gelcoat). Acid, alkali or heat: vinyl ester, and check the supplier's chemical resistance guide."
+   }
+  },
+  {
+   "art": "tds",
+   "h": {
+    "si": "TDS එක බලන්න",
+    "en": "Read the TDS"
+   },
+   "t": {
+    "si": "සමහර වෙලාවට quote එකේ 'ISO' කියලා තිබ්බට, data sheet (TDS) එකේ තියෙන්නේ 'ortho' කියලා. Order කරන්න කලින් grade එක supplier ගෙන් confirm කරගන්න.",
+    "en": "Sometimes a quote says 'ISO' but the data sheet (TDS) says 'ortho'. Confirm the grade with the supplier before you order."
+   }
+  },
+  {
+   "art": "drop",
+   "h": {
+    "si": "වචන 3ක්",
+    "en": "Three words"
+   },
+   "pts": [
+    {
+     "si": "**Styrene:** resin එකේ තියෙන දියර කොටස. MEKP දැම්මාම ඒක resin එකත් එක්ක බැඳිලා තද වෙනවා. ගඳ එන්නේ මේකෙන්.",
+     "en": "**Styrene:** the thin liquid part of the resin. With MEKP it bonds into the solid. That is the smell."
+    },
+    {
+     "si": "**Pre-accelerated:** cobalt දැනටමත් දාලා තියෙන්නේ. MEKP විතරක් දාන්න.",
+     "en": "**Pre-accelerated:** cobalt is already inside. Add MEKP only."
+    },
+    {
+     "si": "**Shelf life:** resin එකටත් expiry date එකක් තියෙනවා. TDS එකේ බලන්න. පරණ වුණාම resin ඝන වෙනවා.",
+     "en": "**Shelf life:** resin expires. Check the TDS. Old resin thickens."
+    }
+   ]
+  }
+ ],
+ "practical": {
+  "min": 30,
+  "title": {
+   "si": "Store එකේ තියෙන resin හඳුනගන්න",
+   "en": "Know the resin in your store"
+  },
+  "warn": {
+   "si": "Barrel අරින්න ඕනේ හුළඟ තියෙන තැනක, gloves සහ goggles දාගෙන.",
+   "en": "Open drums only in fresh air, with gloves and goggles."
+  },
+  "steps": [
+   {
+    "si": "හැම resin barrel එකකම, can එකකම label එක කියවලා GP ද, ISO ද, වෙන එකක්ද කියලා marker එකෙන් ලොකුවට ලියන්න.",
+    "en": "Read each drum or can label and write GP, ISO or other on it in big marker letters."
+   },
+   {
+    "si": "එක resin එකක TDS එක supplier ගෙන් අරගෙන, ඒකේ gel time එක, pre-accelerated ද කියන එක, shelf life එක හොයාගන්න.",
+    "en": "Get a TDS for one resin and find its gel time, whether it is pre-accelerated, and its shelf life."
+   },
+   {
+    "si": "හැම barrel එකකම ගත්ත දවස ලියන්න. පරණම එක මුලින්ම පාවිච්චි කරන්න (FIFO).",
+    "en": "Write the date bought on each drum. Use the oldest first (FIFO)."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": {
+    "si": "Water tank lining එකකට ගන්න ඕනේ resin එක?",
+    "en": "Resin for a water tank lining?"
+   },
+   "o": [
+    {
+     "si": "GP / Ortho",
+     "en": "GP / Ortho"
+    },
+    {
+     "si": "ISO",
+     "en": "ISO"
+    },
+    {
+     "si": "ඕනම එකක්",
+     "en": "Any"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "නිතරම වතුර ගෑවෙන තැනට ISO.",
+    "en": "ISO where water is always in contact."
+   }
+  },
+  {
+   "q": {
+    "si": "Epoxy cure කරන්නේ මොකෙන්ද?",
+    "en": "What cures epoxy?"
+   },
+   "o": [
+    {
+     "si": "MEKP",
+     "en": "MEKP"
+    },
+    {
+     "si": "Cobalt",
+     "en": "Cobalt"
+    },
+    {
+     "si": "ඒකේම hardener එක",
+     "en": "Its own hardener"
+    }
+   ],
+   "a": 2,
+   "x": {
+    "si": "Epoxy වලට MEKP දාන්නේ නෑ.",
+    "en": "No MEKP for epoxy."
+   }
+  },
+  {
+   "q": {
+    "si": "FRP එකට ශක්තිය දෙන්නේ මොකද්ද?",
+    "en": "What gives FRP its strength?"
+   },
+   "o": [
+    {
+     "si": "Resin",
+     "en": "Resin"
+    },
+    {
+     "si": "Glass fibre",
+     "en": "Glass fibre"
+    },
+    {
+     "si": "Talc",
+     "en": "Talc"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "Resin එකෙන් අලවනවා, glass එකෙන් ශක්තිය.",
+    "en": "Resin glues, glass gives strength."
+   }
+  },
+  {
+   "q": {
+    "si": "Quote එකේ ISO, TDS එකේ ortho. දැන් මොකද කරන්නේ?",
+    "en": "Quote says ISO, TDS says ortho. What now?"
+   },
+   "o": [
+    {
+     "si": "Quote එක විශ්වාස කරනවා",
+     "en": "Trust the quote"
+    },
+    {
+     "si": "Order කරන්න කලින් confirm කරගන්නවා",
+     "en": "Confirm before ordering"
+    },
+    {
+     "si": "ලාභ එක ගන්නවා",
+     "en": "Buy the cheaper one"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "TDS එක බලලා supplier ගෙන් confirm කරගන්න.",
+    "en": "Check the TDS and confirm with the supplier."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Scott Bader: polyester resins guide",
+   "url": "https://www.scottbader.com/knowledge-hub/composites/polyester-resins-guide/"
+  },
+  {
+   "name": "FAO: fibreglass boat building materials",
+   "url": "https://www.fao.org/4/T0530E/T0530E02.htm"
+  }
+ ],
+ "why": {
+  "si": "වැරදි resin එකක් දැම්මොත් tank එක කාන්දු වෙනවා, ගඳ එනවා, නැත්නම් කැඩෙනවා. ඊට පස්සේ warranty claims එනවා. Resin එක අනුව මිලත් වෙනස් වෙන නිසා quotation එකත් වැරදෙනවා.",
+  "en": "Use the wrong resin and a tank leaks, smells or fails, and warranty claims come. Price changes with resin too, so the quote goes wrong."
+ },
+ "benefit": {
+  "si": "හරි resin එක තෝරලා ඒකට හරි මිල දාන්න පුළුවන්. Suppliers ලා, engineers ලා එක්ක එයාලගේම භාෂාවෙන් කතා කරන්නත් පුළුවන්.",
+  "en": "You pick the right resin and price it right, and you can talk to suppliers and engineers in their own words."
+ },
+ "story": [
+  {
+   "si": "Customer කෙනෙක් මාළු පොකුණකට tank එකක් order කරනවා. ලාභයි කියලා GP resin වලින් හදනවා.",
+   "en": "A customer orders a fish pond tank. It is made with GP resin because it is cheaper."
+  },
+  {
+   "si": "මාස කීපයකින් ඇතුළේ බිබිලි (blisters) මතු වෙලා කාන්දු වෙන්න පටන් ගන්නවා. Customer call කරනවා.",
+   "en": "A few months later blisters appear inside and a leak starts. The customer calls."
+  },
+  {
+   "si": "ISO resin සහ ISO gelcoat වලින් ආයෙ හදලා දෙනවා. එදා ඉඳන් හැම job එකක්ම පටන් ගන්නේ මේ ප්‍රශ්නෙන්: 'මේකේ මොනවද ගෑවෙන්නේ?'",
+   "en": "It is redone with ISO resin and ISO gelcoat. From then on, every job starts with: 'What will touch it?'"
+  }
+ ],
+ "tips": [
+  {
+   "si": "හැම job එකකදීම ප්‍රශ්න 3ක් අහන්න: මොනවද ගෑවෙන්නේ, කොච්චර රස්නෙද, කොච්චර කාලයක්ද.",
+   "en": "Ask three questions on every job: what touches it, how hot, for how long."
+  },
+  {
+   "si": "Buckets පාටින් වෙන් කරන්න: GP වලට තැඹිලි, ISO වලට නිල්. Drum එකේ මූඩියෙත් ලියලා තියන්න.",
+   "en": "Colour-code buckets: orange GP, blue ISO. Write it on the drum lid too."
+  },
+  {
+   "si": "Job card එකේ resin වර්ගය ලියන්න. පස්සේ මොකක් හරි අවුලක් ආවොත් හොයලා බලන්න පුළුවන්.",
+   "en": "Write the resin type on the job card, so you can trace it if a problem comes later."
+  },
+  {
+   "si": "වතුර ගෑවෙන jobs වලට ISO laminate එකට උඩින් ISO gelcoat එකක්ම දාන්න. උඩට GP gelcoat දැම්මොත් ISO වලට වියදම් කරපු එක නිකන්.",
+   "en": "For water jobs use an ISO gelcoat over the ISO laminate. A GP gelcoat on top wastes the ISO."
+  },
+  {
+   "si": "බොන වතුර tank එකක් නම්, බොන වතුරට අනුමත (උදා: NSF/ANSI 61 හෝ BS 6920) resin එකක් තියෙනවද කියලා supplier ගෙන් අහන්න.",
+   "en": "For drinking water, ask the supplier for a resin approved for potable water (for example NSF/ANSI 61 or BS 6920)."
+  },
+  {
+   "si": "Chemical job එකකදී chemical එකේ නම, strength එක (%) සහ උෂ්ණත්වය අරගෙන supplier ගේ chemical resistance chart එකේ බලන්න.",
+   "en": "For a chemical job, check the supplier's chemical resistance chart with the chemical name, strength (%) and temperature."
+  },
+  {
+   "si": "Customer ට options දෙකක් දෙන්න: GP මිලයි ISO මිලයි. වෙනස මොකක්ද කියලත් පැහැදිලි කරන්න.",
+   "en": "Give the customer two options, GP price and ISO price, and explain the difference."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Matrix",
+   "si": "Resin කොටස (මැලියම වගේ වැඩේ කරන්නේ මේක)",
+   "en": "The resin part (the glue)"
+  },
+  {
+   "term": "Reinforcement",
+   "si": "Glass fibre කොටස (ශක්තිය දෙන්නේ මේකෙන්)",
+   "en": "The glass fibre part (the strength)"
+  },
+  {
+   "term": "Orthophthalic / Isophthalic",
+   "si": "GP resin සහ ISO resin වල සම්පූර්ණ නම්",
+   "en": "Full names of GP and ISO resin"
+  },
+  {
+   "term": "Chemical resistance",
+   "si": "Chemicals වලට කොච්චර ඔරොත්තු දෙනවද කියන එක",
+   "en": "How well it stands up to chemicals"
+  },
+  {
+   "term": "“For water tanks we use isophthalic resin with an ISO gelcoat.”",
+   "si": "Customer කෙනෙක්ට කියන හැටි",
+   "en": "How to say it to a customer"
+  }
+ ]
+}

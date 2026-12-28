@@ -1,0 +1,335 @@
+{
+ "id": "fg-1",
+ "skill": "fg",
+ "n": 1,
+ "title": {
+  "si": "මුලින්ම ආරක්ෂාව",
+  "en": "Safety first"
+ },
+ "intro": {
+  "si": "මේ chemicals වැරදියට පාවිච්චි කළොත් ඇස්, හම, පෙනහළු වලට හානි වෙනවා. ගිනි ගන්නත් පුළුවන්. මේ නීති ටික දැනගත්තොත් practical වැඩ ආරක්ෂිතව කරන්න පුළුවන්.",
+  "en": "Handled wrongly, these chemicals hurt eyes, skin and lungs, and can catch fire. Learn these rules and the practicals stay safe."
+ },
+ "slides": [
+  {
+   "art": "ppe",
+   "h": {
+    "si": "PPE: ඇඟ ආරක්ෂා කරගන්න",
+    "en": "PPE: protect your body"
+   },
+   "pts": [
+    {
+     "si": "**Goggles:** MEKP ඇසට ගියොත් **විනාඩි 15ක්** වතුරෙන් සෝදලා, වහාම දොස්තර කෙනෙක්ට පෙන්නන්න.",
+     "en": "**Goggles:** if MEKP gets in the eye, rinse with water for **15 minutes** and see a doctor at once."
+    },
+    {
+     "si": "**Respirator:** styrene වාෂ්ප වලට organic vapour cartridge එකක් තියෙන respirator එකක් දාන්න. Sanding කරද්දී dust වලට P2/N95 mask එකක්.",
+     "en": "**Respirator:** organic vapour cartridge for styrene fumes. P2/N95 dust mask for sanding."
+    },
+    {
+     "si": "**Nitrile gloves** දාලා, අත් දිග ඇඳුමක් අඳින්න. හමේ ගෑවුණොත් සබන් වතුරෙන් සෝදන්න, acetone දාන්න එපා.",
+     "en": "**Nitrile gloves** and long sleeves. Wash skin with soap and water, not acetone."
+    }
+   ]
+  },
+  {
+   "art": "mixorder",
+   "h": {
+    "si": "MEKP + cobalt කෙලින්ම එකට = ගින්න",
+    "en": "MEKP + cobalt straight together = fire"
+   },
+   "t": {
+    "si": "මුලින් cobalt ටික resin එකට දාලා හොඳට කලවම් කරන්න. ඊට පස්සේ තමයි වෙනම MEKP දාන්නේ. මේ බෝතල් දෙක එකම රාක්කයේ කවදාවත් තියන්න එපා. Pre-accelerated resin එකක නම් cobalt දැනටමත් දාලා තියෙන්නේ.",
+    "en": "Mix cobalt into the resin first, then add MEKP separately. Never store the two on the same shelf. Pre-accelerated resin already has cobalt in it."
+   }
+  },
+  {
+   "art": "bottle",
+   "h": {
+    "si": "MEKP බෝතලය",
+    "en": "The MEKP bottle"
+   },
+   "pts": [
+    {
+     "si": "ඉතුරු වුණ MEKP **ආපහු bottle එකට දාන්න එපා.** කුණු ටිකක් ගියත් bottle එක ඇතුළෙම reaction එකක් පටන් ගන්න පුළුවන්.",
+     "en": "**Never pour unused MEKP back** into the bottle. Dirt can start a reaction inside it."
+    },
+    {
+     "si": "**Plastic** cup එකක් හරි dispenser එකක් හරි විතරක් පාවිච්චි කරන්න. Glass, metal එපා.",
+     "en": "**Plastic** cups or dispensers only. No glass or metal."
+    },
+    {
+     "si": "සීතල, සෙවණ තැනක තියන්න. කෑම තියෙන fridge එකක නම් කවදාවත් තියන්න එපා.",
+     "en": "Keep it cool and shaded. Never in a fridge that holds food."
+    }
+   ]
+  },
+  {
+   "art": "spill",
+   "h": {
+    "si": "MEKP හැලුණොත්",
+    "en": "If MEKP spills"
+   },
+   "t": {
+    "si": "Calcium carbonate (හුණු කුඩු) හරි sodium bicarbonate හරි දාලා උරාගන්න. **වැලි, vermiculite එපා.** ඒවා එක්ක MEKP ඉක්මනට decompose වෙලා (කැඩිලා) අනතුරක් වෙන්න පුළුවන්.",
+    "en": "Absorb it with calcium carbonate or sodium bicarbonate. **Not sand or vermiculite**: they can set off fast decomposition."
+   }
+  },
+  {
+   "art": "hotcup",
+   "h": {
+    "si": "රත් වෙන cup එක (exotherm)",
+    "en": "The hot cup (exotherm)"
+   },
+   "t": {
+    "si": "MEKP දාපු resin ගොඩක් එක cup එකක තිබ්බොත් ඒක රත් වෙලා, දුම් දාලා, ගිනි ගන්නත් පුළුවන්. පාවිච්චි කරන ප්‍රමාණය විතරක් කලවම් කරන්න. ඉතුරු වුණොත් තුනියට අතුරලා දාන්න.",
+    "en": "A big mass of catalysed resin in one cup heats up, smokes and can even catch fire. Mix only what you will use, and spread any leftover thin."
+   }
+  },
+  {
+   "art": "station",
+   "h": {
+    "si": "ආරක්ෂිත mixing තැනක්",
+    "en": "A safe mixing spot"
+   },
+   "pts": [
+    {
+     "si": "දොරවල් අරින්න, fan එකක් දාන්න.",
+     "en": "Open doors and a fan."
+    },
+    {
+     "si": "දුම් බොන්න, welding කරන්න, ගිනි දල්වන්න එපා.",
+     "en": "No smoking, welding or flames."
+    },
+    {
+     "si": "ඇස් සෝදන්න පිරිසිදු වතුර ළඟින්ම තියන්න.",
+     "en": "Clean water close by for eyes."
+    },
+    {
+     "si": "හැම බෝතලයකම නමයි ගත්ත දවසයි ලියලා තියන්න.",
+     "en": "Every bottle labelled with name and date."
+    }
+   ]
+  }
+ ],
+ "practical": {
+  "min": 20,
+  "title": {
+   "si": "ඔයාගේ safety check එක",
+   "en": "Your safety check"
+  },
+  "warn": {
+   "si": "මේ practical එකේ chemicals කලවම් කරන්නේ නෑ. බලලා, ලෑස්ති කරන එක විතරයි.",
+   "en": "No mixing in this one. Just check and set up."
+  },
+  "steps": [
+   {
+    "si": "හැමෝටම goggles, respirator, nitrile gloves තියෙනවද? නැති ඒවා ලිස්ට් එකක ලියන්න.",
+    "en": "Does everyone have goggles, a respirator and nitrile gloves? List what is missing."
+   },
+   {
+    "si": "MEKP සහ cobalt තියලා තියෙන තැන් බලන්න. එකම රාක්කයේ නම් වෙන් කරලා තියන්න.",
+    "en": "Find where MEKP and cobalt are kept. If on one shelf, separate them."
+   },
+   {
+    "si": "MEKP මනින්න plastic dispenser එකක් හරි cup එකක් හරි, පොඩි digital scale එකකුත් තියෙනවද?",
+    "en": "Is there a plastic MEKP dispenser or measuring cup, and a small digital scale?"
+   },
+   {
+    "si": "ඇස් සෝදන්න වතුරයි, calcium carbonate බෑග් එකකුයි mixing තැන ළඟින් තියන්න.",
+    "en": "Put eye-wash water and a bag of calcium carbonate by the mixing spot."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": {
+    "si": "MEKP ඇසට ගියොත් මුලින්ම කරන්නේ?",
+    "en": "MEKP in the eye: first step?"
+   },
+   "o": [
+    {
+     "si": "ඇස පිහදාන්න",
+     "en": "Wipe the eye"
+    },
+    {
+     "si": "විනාඩි 15ක් වතුරෙන් සෝදලා දොස්තර ළඟට",
+     "en": "Rinse 15 minutes with water, then a doctor"
+    },
+    {
+     "si": "Acetone දාන්න",
+     "en": "Use acetone"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "විනාඩි 15ක් වතුරෙන් සෝදලා, වහාම දොස්තර කෙනෙක්ට පෙන්නන්න.",
+    "en": "Water for 15 minutes, then medical help at once."
+   }
+  },
+  {
+   "q": {
+    "si": "MEKP සහ cobalt කෙලින්ම එකට කලවම් කළොත්?",
+    "en": "MEKP and cobalt mixed straight together?"
+   },
+   "o": [
+    {
+     "si": "ඉක්මනට cure වෙනවා",
+     "en": "Faster cure"
+    },
+    {
+     "si": "මුකුත් වෙන්නේ නෑ",
+     "en": "Nothing"
+    },
+    {
+     "si": "ගින්නක් හරි පිපිරීමක් හරි",
+     "en": "Fire or explosion"
+    }
+   ],
+   "a": 2,
+   "x": {
+    "si": "Cobalt මුලින් resin එකට, ඊට පස්සේ MEKP.",
+    "en": "Cobalt into the resin first, then MEKP."
+   }
+  },
+  {
+   "q": {
+    "si": "MEKP හැලුණොත් උරාගන්න දාන්නේ?",
+    "en": "What soaks up an MEKP spill?"
+   },
+   "o": [
+    {
+     "si": "Calcium carbonate",
+     "en": "Calcium carbonate"
+    },
+    {
+     "si": "වැලි",
+     "en": "Sand"
+    },
+    {
+     "si": "Vermiculite",
+     "en": "Vermiculite"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "වැලි, vermiculite දාන එක අවදානම්.",
+    "en": "Sand and vermiculite are risky."
+   }
+  },
+  {
+   "q": {
+    "si": "Styrene වාෂ්ප වලින් ආරක්ෂා වෙන්න මොනවද ඕනේ?",
+    "en": "Protection from styrene fumes?"
+   },
+   "o": [
+    {
+     "si": "රෙදි mask එකක්",
+     "en": "A cloth mask"
+    },
+    {
+     "si": "Organic vapour respirator + හොඳ හුළඟ",
+     "en": "Organic vapour respirator + fresh air"
+    },
+    {
+     "si": "මුකුත් ඕනේ නෑ",
+     "en": "Nothing needed"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "Dust mask එක වාෂ්ප නවත්තන්නේ නෑ.",
+    "en": "A dust mask does not stop fumes."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "American Chemistry Council: MEKP safety summary",
+   "url": "https://www.americanchemistry.com:443/content/download/5329/file/Safety-Summary-Methyl-Ethyl-Ketone-Peroxide-%28MEKP%29.pdf"
+  },
+  {
+   "name": "NJ Department of Health: MEKP fact sheet",
+   "url": "https://www.nj.gov/health/eoh/rtkweb/documents/fs/1259.pdf"
+  }
+ ],
+ "why": {
+  "si": "එකම එක වැරැද්දකින් සේවකයෙක්ගේ ඇහැක් නැති වෙන්න පුළුවන්, නැත්නම් workshop එකටම ගිනි ගන්න පුළුවන්. Owner විදිහට ඒ වගකීම ඔයාගේ. ලොකු factories සහ government jobs වලදී safety ගැනත් අහනවා.",
+  "en": "One mistake can cost a worker an eye or set the workshop on fire. As the owner, that responsibility is yours. Big factories and government jobs also ask about safety."
+ },
+ "benefit": {
+  "si": "අනතුරු වෙන්නේ නෑ, වැඩ දවස් නාස්ති වෙන්නේ නෑ, customers ලා ඔයාව විශ්වාස කරනවා. Chemicals ගැන බය නැතුව කතා කරන්නත් පුළුවන්.",
+  "en": "No injuries, no lost work days, customers trust you, and you can talk about chemicals without fear."
+ },
+ "story": [
+  {
+   "si": "රස්නෙ දවල් වරුවක අලුත් helper සමන්, ඉතුරු වුණ MEKP ටික 'නාස්ති වෙන්න එපා' කියලා ආයෙ bottle එකටම වත් කරනවා.",
+   "en": "On a hot afternoon, new helper Saman pours leftover MEKP back into the bottle 'so it is not wasted'."
+  },
+  {
+   "si": "පහුවදා උදේ බලද්දී bottle එකේ මූඩිය ඉදිමිලා, අල්ලලා බැලුවම රස්නෙයි. හැමෝම බය වෙනවා.",
+   "en": "Next morning the cap is bulging and the bottle feels warm. Everyone is scared."
+  },
+  {
+   "si": "Owner bottle එක එළියට අරන් ගිහින් සෙවණක තියලා supplier ට call කරනවා. එදා ඉඳන් අලුත් නීතියක්: MEKP වලට වෙනම dispenser එකක්, ඉතුරු ටික කවදාවත් ආයෙ bottle එකට දාන්නේ නෑ.",
+   "en": "The owner moves it outside into the shade and calls the supplier. New rule: one dispenser for MEKP, nothing poured back."
+  }
+ ],
+ "tips": [
+  {
+   "si": "MEKP මනින්න, ඒකට විතරක් වෙන් කරපු label කරපු syringe එකක් හරි dispenser එකක් හරි තියාගන්න. 'මූඩියක් පුරා' කියලා කවදාවත් මනින්න එපා.",
+   "en": "One labelled syringe or dispenser for MEKP only. Never measure 'a cap full'."
+  },
+  {
+   "si": "MEKP තියන රාක්කයට රතු tape, cobalt රාක්කයට දම් tape. මේ දෙක කවදාවත් එකම රාක්කයේ තියන්න එපා.",
+   "en": "Red tape on the MEKP shelf, purple on the cobalt shelf. Never the same shelf."
+  },
+  {
+   "si": "Mix කරන තැනේම gloves box එකක් සහ goggles එල්ලන්න කොක්කක් තියන්න. එතකොට කාටවත් 'අමතක වුණා' කියන්න බෑ.",
+   "en": "A glove box and a goggles hook right at the mixing spot, so nobody can say they forgot."
+  },
+  {
+   "si": "ඇස් සෝදන වතුර බෝතලය හැම සඳුදාම අලුතින් පුරවන්න.",
+   "en": "Refill the eye-wash bottle every Monday."
+  },
+  {
+   "si": "Chemicals කවදාවත් බීම බෝතල් වලට දාන්න එපා. කවුරු හරි වැරදිලාවත් බොන්න පුළුවන්.",
+   "en": "Never put chemicals in drink bottles. Someone may drink it."
+  },
+  {
+   "si": "අලුතින් එන හැම සේවකයෙක්ටම පළවෙනි දවසේම විනාඩි 10ක safety කතාවක් දෙන්න: PPE, MEKP නීති, ගින්නක් ගත්තොත් කරන්න ඕන දේ.",
+   "en": "Give every new worker a 10-minute safety talk on day one: PPE, MEKP rules, what to do in a fire."
+  },
+  {
+   "si": "හැම chemical එකකම SDS එක supplier ගෙන් අරගෙන phone එකේ album එකක save කරලා තියාගන්න.",
+   "en": "Get the SDS for every chemical from the supplier and keep them in a phone album."
+  }
+ ],
+ "terms": [
+  {
+   "term": "PPE",
+   "si": "ආරක්ෂාවට අඳින උපකරණ: goggles, gloves, respirator",
+   "en": "Personal protective equipment: goggles, gloves, respirator"
+  },
+  {
+   "term": "SDS / MSDS",
+   "si": "Safety data sheet: chemical එකේ අනතුරු මොනවද, first aid මොකක්ද කියලා තියෙන sheet එක",
+   "en": "Safety data sheet: a chemical's hazards and first aid"
+  },
+  {
+   "term": "Exotherm",
+   "si": "Resin cure වෙද්දී හැදෙන රස්නය",
+   "en": "The heat resin gives off as it cures"
+  },
+  {
+   "term": "Ventilation",
+   "si": "Fumes එළියට යන්න හුළං යන එන විදිහ",
+   "en": "Air flow that takes fumes away"
+  },
+  {
+   "term": "“Can you send me the SDS for this product?”",
+   "si": "Supplier ගෙන් ඉල්ලන හැටි",
+   "en": "How to ask a supplier"
+  }
+ ]
+}

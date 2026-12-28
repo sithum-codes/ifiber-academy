@@ -1,0 +1,270 @@
+{
+ "id": "ow-1",
+ "skill": "ow",
+ "n": 1,
+ "title": {
+  "si": "Target එකක් සහ action plan එකක්",
+  "en": "A target and an action plan"
+ },
+ "intro": {
+  "si": "'Business එක ලොකු කරන්න ඕනේ' කියන එක target එකක් නෙවෙයි. අංකයක්, දිනයක්, මේ සතියේ කරන්න ඕන දේවල් තිබ්බොත් තමයි target එකක් වෙන්නේ.",
+  "en": "'I want to grow' is not a target. A number, a date and this week's actions make a target."
+ },
+ "why": {
+  "si": "Target එකක් නැත්නම් වෙන්නේ හැමදාම එන හදිසි ප්‍රශ්න විසඳන එක විතරයි. Business එක ඉස්සරහට යන්නේ නෑ.",
+  "en": "Without a target you only put out each day's fires, and the business does not move forward."
+ },
+ "benefit": {
+  "si": "හැම සතියකම කරන්න ඕන දේ පැහැදිලියි, progress එක පේනවා, team එකටත් යන්න ඕන පාර තේරෙනවා.",
+  "en": "You know what to do each week, you see progress, and the team has a direction."
+ },
+ "story": [
+  {
+   "si": "Owner කෙනෙක් 'මේ අවුරුද්දේ හොඳට කරමු' කියලා අවුරුද්ද පටන් ගන්නවා. මාස 6ක් ගියාට කිසිම වෙනසක් නෑ.",
+   "en": "An owner starts the year with 'let's do well'. Six months later nothing has changed."
+  },
+  {
+   "si": "ඊට පස්සේ අංකයක් දාගන්නවා: මාසෙට sales Rs 1.5M. Job එකක සාමාන්‍ය වටිනාකම Rs 150,000 නම් jobs 10ක් ඕනේ.",
+   "en": "Then a number: Rs 1.5M sales a month. With an average job of Rs 150,000, that is 10 jobs."
+  },
+  {
+   "si": "Quotes 3න් 1ක් ලැබෙනවා නම් enquiries 30ක් ඕනේ. දැන් සතියේ කරන්න ඕන දේ පැහැදිලියි: enquiries 8ක් ගේන්න.",
+   "en": "If 1 in 3 quotes wins, the owner needs 30 enquiries. Now the weekly job is clear: bring in 8 enquiries."
+  }
+ ],
+ "slides": [
+  {
+   "art": "target",
+   "h": {
+    "si": "SMART target එකක්",
+    "en": "A SMART target"
+   },
+   "pts": [
+    {
+     "si": "**S**pecific: හරියටම මොකක්ද කියලා (උදා: lining jobs).",
+     "en": "**S**pecific: exactly what (e.g. lining jobs)."
+    },
+    {
+     "si": "**M**easurable: මනින්න පුළුවන් අංකයක් (Rs, jobs).",
+     "en": "**M**easurable: a number (Rs, jobs)."
+    },
+    {
+     "si": "**A**chievable: දැන් ඉන්න තැන ඉඳන් කරන්න පුළුවන් එකක්.",
+     "en": "**A**chievable: possible from where you are."
+    },
+    {
+     "si": "**R**elevant: business එකට ඇත්තටම වැදගත් එකක්.",
+     "en": "**R**elevant: matters to the business."
+    },
+    {
+     "si": "**T**ime-bound: ඉවර කරන්න දිනයක්.",
+     "en": "**T**ime-bound: a date."
+    }
+   ]
+  },
+  {
+   "art": "funnel",
+   "h": {
+    "si": "Target එකේ ඉඳන් ආපස්සට ගණන් හදන්න",
+    "en": "Work backwards"
+   },
+   "t": {
+    "si": "Sales target ÷ job එකක සාමාන්‍ය වටිනාකම = ඕන jobs ගණන. Jobs ÷ close rate = quotes ගණන. Quotes ÷ quote rate = enquiries ගණන. මේවා උදාහරණ අංක විතරයි. ඔයාගේ Zoho එකේ තියෙන අංක දාලා බලන්න.",
+    "en": "Sales target ÷ average job = jobs needed. Jobs ÷ close rate = quotes. Quotes ÷ quote rate = enquiries. Example numbers only; use your own figures from your books."
+   }
+  },
+  {
+   "art": "weekly",
+   "h": {
+    "si": "සතියේ කරන actions",
+    "en": "Weekly actions"
+   },
+   "pts": [
+    {
+     "si": "Target එක සතියකට කරන actions 3කට කඩන්න (උදා: posts 3ක්, පරණ customers 5කට call, quotes 2ක් follow-up).",
+     "en": "Break the target into 3 weekly actions (e.g. 3 posts, call 5 past customers, follow up 2 quotes)."
+    },
+    {
+     "si": "සිකුරාදට විනාඩි 15ක් අරගෙන බලන්න: කළාද, අංක කීයද, ඊළඟ සතියේ මොනවද කරන්නේ.",
+     "en": "Friday, 15 minutes: did I do it, what are the numbers, what next week."
+    },
+    {
+     "si": "මාසෙකට සැරයක් target එක බලලා, ඕන නම් වෙනස් කරන්න.",
+     "en": "Once a month, review the target and adjust if needed."
+    }
+   ]
+  }
+ ],
+ "practical": {
+  "min": 20,
+  "title": {
+   "si": "ඔයාගේ target එක",
+   "en": "Your target"
+  },
+  "warn": {
+   "si": "කොළයකුයි ඔයාගේ පොත් (Zoho) විතරයි ඕනේ.",
+   "en": "Just paper and your books."
+  },
+  "steps": [
+   {
+    "si": "ඊළඟ මාස 3ට SMART target එකක් ලියන්න.",
+    "en": "Write one SMART target for the next 3 months."
+   },
+   {
+    "si": "පොත් බලලා job එකක සාමාන්‍ය වටිනාකමයි, දාන quotes වලින් කීයක් ලැබෙනවද කියලයි හොයාගන්න.",
+    "en": "From your books, find the average job value and how many quotes you win."
+   },
+   {
+    "si": "Enquiries කීයක් ඕනෙද කියලා ගණන් හදලා, සතියේ actions 3ක් ලියන්න.",
+    "en": "Work out enquiries needed and write 3 weekly actions."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "එක පාරට targets 1–3ක් විතරයි. 10ක් තිබ්බොත් එකක්වත් වෙන්නේ නෑ.",
+   "en": "Only 1–3 targets at a time. With 10, none get done."
+  },
+  {
+   "si": "Target එක බිත්තියේ අලවන්න, නැත්නම් phone එකේ wallpaper එක කරගන්න.",
+   "en": "Put the target on the wall or your phone wallpaper."
+  },
+  {
+   "si": "Results (sales) විතරක් නෙවෙයි, actions (calls, posts) කීයක් කළාද කියලත් measure කරන්න. Actions තියෙන්නේ ඔයාගේ අතේ.",
+   "en": "Measure actions (calls, posts) as well as results (sales). Actions are in your control."
+  },
+  {
+   "si": "Team එකටත් target එක කියන්න. හැම කෙනෙක්ගෙම කොටස මොකක්ද කියලත් කියන්න.",
+   "en": "Share the target with the team and tell each person their part."
+  },
+  {
+   "si": "පොඩි ජයග්‍රහණයක් වුණත් ඒක සමරන්න. ඒකෙන් පුරුද්ද හැදෙනවා.",
+   "en": "Celebrate small wins. It builds the habit."
+  }
+ ],
+ "terms": [
+  {
+   "term": "KPI",
+   "si": "Key performance indicator: ඔයා නිතරම බලන ප්‍රධාන අංකය",
+   "en": "Key performance indicator: the main number you watch"
+  },
+  {
+   "term": "Close rate / conversion",
+   "si": "දාන quotes වලින් jobs වෙන ප්‍රතිශතය",
+   "en": "Share of quotes that become jobs"
+  },
+  {
+   "term": "Action plan",
+   "si": "Target එකට යන්න කරන පියවර ලැයිස්තුව",
+   "en": "The list of steps to the target"
+  },
+  {
+   "term": "“Our target is ten lining jobs a month by June.”",
+   "si": "Bank එකකට හරි partner කෙනෙක්ට හරි කියන හැටි",
+   "en": "How to say it to a bank or partner"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "SMART වල T එකෙන් කියන්නේ මොකක්ද?",
+    "en": "What is the T in SMART?"
+   },
+   "o": [
+    {
+     "si": "Team",
+     "en": "Team"
+    },
+    {
+     "si": "Time-bound (දිනයක්)",
+     "en": "Time-bound (a date)"
+    },
+    {
+     "si": "Tax",
+     "en": "Tax"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "දිනයක් නැත්නම් ඒක target එකක් නෙවෙයි.",
+    "en": "No date, no target."
+   }
+  },
+  {
+   "q": {
+    "si": "Target එක Rs 1.5M, job එකක් Rs 150,000. Jobs කීයක් ඕනෙද?",
+    "en": "Rs 1.5M target, Rs 150,000 per job. How many jobs?"
+   },
+   "o": [
+    {
+     "si": "5",
+     "en": "5"
+    },
+    {
+     "si": "10",
+     "en": "10"
+    },
+    {
+     "si": "15",
+     "en": "15"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "1.5M ÷ 150k = 10.",
+    "en": "1.5M ÷ 150k = 10."
+   }
+  },
+  {
+   "q": {
+    "si": "Jobs 10ක් ඕනේ, close rate එක 1/3. Quotes කීයක් දාන්න ඕනෙද?",
+    "en": "10 jobs, close rate 1 in 3. How many quotes?"
+   },
+   "o": [
+    {
+     "si": "10",
+     "en": "10"
+    },
+    {
+     "si": "30",
+     "en": "30"
+    },
+    {
+     "si": "3",
+     "en": "3"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "10 × 3 = 30.",
+    "en": "10 × 3 = 30."
+   }
+  },
+  {
+   "q": {
+    "si": "සතියේ review එකට හොඳම ක්‍රමය?",
+    "en": "Best weekly review?"
+   },
+   "o": [
+    {
+     "si": "කවදාවත් කරන්නේ නෑ",
+     "en": "Never"
+    },
+    {
+     "si": "සතිය අන්තිමේ විනාඩි 15ක්",
+     "en": "15 minutes at week's end"
+    },
+    {
+     "si": "අවුරුද්දකට සැරයක්",
+     "en": "Once a year"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "කෙටියෙන්, නිතර review කරන්න.",
+    "en": "Short and regular."
+   }
+  }
+ ],
+ "sources": []
+}
