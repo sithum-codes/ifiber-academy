@@ -1,0 +1,243 @@
+{
+ "id": "fg-3",
+ "skill": "fg",
+ "n": 3,
+ "title": {
+  "si": "Curing සහ MEKP ratio",
+  "en": "Curing and MEKP ratio"
+ },
+ "intro": {
+  "si": "MEKP කියන්නේ 'පටන් ගන්න බොත්තම'. ප්‍රමාණය සහ උෂ්ණත්වය gel වෙන වේගය තීරණය කරනවා.",
+  "en": "MEKP is the 'start button'. The amount and the temperature decide how fast it gels."
+ },
+ "slides": [
+  {
+   "art": "timeline",
+   "h": {
+    "si": "දියර → gel → තද → ශක්තිය",
+    "en": "Liquid → gel → hard → strength"
+   },
+   "t": {
+    "si": "Gel වුණාට ඉවරයි නෙවෙයි. පූර්ණ ශක්තිය එන්න 25°C දී දින 7 ක් පමණ යනවා. ඒ කාලයේ කෑල්ලට ලොකු බරක් දාන්න එපා.",
+    "en": "Gelled is not finished. Full strength takes about 7 days at 25°C. Do not load the part fully before then."
+   }
+  },
+  {
+   "art": "ratio",
+   "widget": "mekp",
+   "h": {
+    "si": "Ratio එක: බරින් 1%–2%",
+    "en": "The ratio: 1–2% by weight"
+   },
+   "t": {
+    "si": "Resin 1 kg ට MEKP 10 g = 1%. 20 g = 2%. ඔබේ resin එකේ TDS පරාසය බලන්න. කුඩා digital scale එකකින් කිරන්න.",
+    "en": "10 g MEKP per 1 kg resin = 1%. 20 g = 2%. Check your resin's TDS range. Weigh with a small digital scale."
+   }
+  },
+  {
+   "art": "thermo",
+   "h": {
+    "si": "රස්නය = වේගය",
+    "en": "Heat = speed"
+   },
+   "t": {
+    "si": "15°C ට අඩු නම් හරියට cure වෙන්නේ නෑ. ලංකාවේ 30°C+ දවාලක gel time කෙටියි, ඒ නිසා ලොකු jobs වලට 1% පැත්තට යන්න.",
+    "en": "Below 15°C it does not cure properly. On a 30°C+ Sri Lankan afternoon gel time is short, so use the 1% end for big jobs."
+   }
+  },
+  {
+   "art": "gelbars",
+   "h": {
+    "si": "Gel time, 23°C දී",
+    "en": "Gel time at 23°C"
+   },
+   "t": {
+    "si": "එක් GP laminating resin එකක TDS එකෙන්: 1% → විනාඩි 20, 2% → විනාඩි 10. MEKP දෙගුණ කළාට වේගය දෙගුණ වෙන්නේ නෑ.",
+    "en": "From one GP laminating resin's TDS: 1% → 20 min, 2% → 10 min. Doubling MEKP does not double the speed."
+   }
+  },
+  {
+   "art": "toomuch",
+   "h": {
+    "si": "වැඩියි / අඩුයි",
+    "en": "Too much / too little"
+   },
+   "pts": [
+    {
+     "si": "**2% ට වැඩි:** ලොකු රස්නය, cracks, කහ පාට, brittle. වේගය වැඩි කරන්න MEKP වැඩි කරන්න එපා.",
+     "en": "**Over 2%:** high heat, cracks, yellowing, brittle. Do not add MEKP just to go faster."
+    },
+    {
+     "si": "**1% ට අඩු:** ඇලෙනසුලු, මෘදු, mould එකේ ඇලෙන්න පුළුවන්.",
+     "en": "**Under 1%:** sticky, soft, can stick in the mould."
+    }
+   ]
+  },
+  {
+   "art": "mixwell",
+   "h": {
+    "si": "හොඳට කලවම් කරන්න",
+    "en": "Mix it well"
+   },
+   "t": {
+    "si": "විනාඩි 1–2 ක්, පතුලත් කඩේත් හූරලා. කලවම් නොවුණ කොටස් මෘදු පැල්ලම් වෙනවා. Gelcoat එකට පරාසය 1.2%–3%, 25°C දී 1.8% හොඳයි (එක් supplier guide එකක්). Gelcoat ඇඟිල්ලට නොඇලෙන තරමට tacky වුණාම (විනාඩි 45–60) laminate කරන්න.",
+    "en": "Stir 1–2 minutes, scraping the sides and bottom. Unmixed spots stay soft. Gelcoat: 1.2–3%, 1.8% is ideal at 25°C (one supplier guide). Laminate when the gelcoat is tacky but does not transfer to a finger (45–60 min)."
+   }
+  }
+ ],
+ "practical": {
+  "min": 40,
+  "title": {
+   "si": "Gel time test",
+   "en": "Gel time test"
+  },
+  "warn": {
+   "si": "Goggles + gloves. Concrete බිමක හෝ metal tray එකක. Cup එක රත් වෙනවා, අල්ලන්න එපා. Resin 100 g ට වැඩිය එක cup එකකට එපා.",
+   "en": "Goggles + gloves. On concrete or a metal tray. The cup gets hot, do not hold it. No more than 100 g resin per cup."
+  },
+  "art": "cups",
+  "steps": [
+   {
+    "si": "Paper cups 3 කට GP resin 100 g බැගින්.",
+    "en": "Put 100 g of GP resin in each of 3 paper cups."
+   },
+   {
+    "si": "MEKP: cup 1 ට 1 g, cup 2 ට 1.5 g, cup 3 ට 2 g. හොඳට කලවම් කරලා timer එක පටන් ගන්න.",
+    "en": "MEKP: 1 g in cup 1, 1.5 g in cup 2, 2 g in cup 3. Mix well and start a timer."
+   },
+   {
+    "si": "විනාඩියකට වරක් stick එකකින් බලන්න. නූල් ඇදෙන්නේ නැති jelly වගේ වුණාම = gel time.",
+    "en": "Poke with a stick every minute. When it is like jelly and no longer strings = gel time."
+   },
+   {
+    "si": "පහළ log එකේ උෂ්ණත්වය සහ gel time ලියන්න.",
+    "en": "Write the temperature and gel time in the log below."
+   }
+  ],
+  "log": [
+   "1%",
+   "1.5%",
+   "2%"
+  ]
+ },
+ "quiz": [
+  {
+   "q": {
+    "si": "Resin 2 kg ට 1.5% MEKP කීයද?",
+    "en": "1.5% MEKP for 2 kg resin?"
+   },
+   "o": [
+    {
+     "si": "15 g",
+     "en": "15 g"
+    },
+    {
+     "si": "30 g",
+     "en": "30 g"
+    },
+    {
+     "si": "3 g",
+     "en": "3 g"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "2000 g × 1.5% = 30 g.",
+    "en": "2000 g × 1.5% = 30 g."
+   }
+  },
+  {
+   "q": {
+    "si": "රස්නෙ දවාලක ලොකු job එකකට?",
+    "en": "Big job on a hot afternoon?"
+   },
+   "o": [
+    {
+     "si": "MEKP 3%",
+     "en": "MEKP 3%"
+    },
+    {
+     "si": "MEKP 1% පැත්තට",
+     "en": "MEKP near 1%"
+    },
+    {
+     "si": "MEKP නැතුව",
+     "en": "No MEKP"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "රස්නයට gel time කෙටියි.",
+    "en": "Heat shortens gel time."
+   }
+  },
+  {
+   "q": {
+    "si": "MEKP වැඩියෙන් දැම්මොත්?",
+    "en": "Too much MEKP?"
+   },
+   "o": [
+    {
+     "si": "Cracks, රස්නය, brittle",
+     "en": "Cracks, heat, brittle"
+    },
+    {
+     "si": "වැඩි ශක්තිය",
+     "en": "More strength"
+    },
+    {
+     "si": "කිසිවක් නෑ",
+     "en": "Nothing"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "වේගය වැඩි වුණාට ගුණය අඩුයි.",
+    "en": "Faster but weaker."
+   }
+  },
+  {
+   "q": {
+    "si": "පූර්ණ ශක්තිය එන්නේ?",
+    "en": "When is full strength reached?"
+   },
+   "o": [
+    {
+     "si": "විනාඩි 20",
+     "en": "20 minutes"
+    },
+    {
+     "si": "පැය 1",
+     "en": "1 hour"
+    },
+    {
+     "si": "දින 7 ක් පමණ",
+     "en": "About 7 days"
+    }
+   ],
+   "a": 2,
+   "x": {
+    "si": "Gel වුණාට cure එකට දින ගණනක්.",
+    "en": "Gel is quick, full cure takes days."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Easy Composites: GP polyester resin data sheet",
+   "url": "https://media.easycomposites.co.uk/datasheets/EC-TDS-General-Purpose-Polyester-Laminating-Resin.pdf"
+  },
+  {
+   "name": "Fibreglass Direct: gelcoat application",
+   "url": "https://www.fibreglassdirect.co.uk/blog/post/gel-coat-application-open-moulding"
+  },
+  {
+   "name": "Jamestown Distributors: how much MEKP",
+   "url": "https://support.jamestowndistributors.com/hc/en-us/articles/360022327273-Why-do-I-need-to-add-MEKP-to-polyester-resin-or-gelcoat-How-much-do-I-add-"
+  },
+  {
+   "name": "American Chemistry Council: MEKP safety summary",
+   "url": "https://www.americanchemistry.com:443/content/download/5329/file/Safety-Summary-Methyl-Ethyl-Ketone-Peroxide-%28MEKP%29.pdf"
+  }
+ ]
+}

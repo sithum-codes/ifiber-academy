@@ -1,0 +1,231 @@
+{
+ "id": "fg-2",
+ "skill": "fg",
+ "n": 2,
+ "title": {
+  "si": "FRP සහ resin වර්ග",
+  "en": "FRP and resin types"
+ },
+ "intro": {
+  "si": "FRP = resin (ඇලෙන කොටස) + glass fibre (ශක්තිය). Job එකට හරි resin එක තෝරන්න ඉගෙන ගමු.",
+  "en": "FRP = resin (the glue) + glass fibre (the strength). Learn to pick the right resin for the job."
+ },
+ "slides": [
+  {
+   "art": "frp",
+   "h": {
+    "si": "FRP කියන්නේ මොකක්ද?",
+    "en": "What is FRP?"
+   },
+   "t": {
+    "si": "කොන්ක්‍රීට් ඇතුළේ කම්බි වගේමයි. Resin එක කෑල්ලේ හැඩය තියාගන්නවා, glass fibre ශක්තිය දෙනවා. GRP කියන්නෙත් මේකමයි (glass reinforced plastic).",
+    "en": "Just like steel bars in concrete. The resin holds the shape, the glass fibre gives the strength. GRP (glass reinforced plastic) is the same thing."
+   }
+  },
+  {
+   "art": "resins",
+   "h": {
+    "si": "Resin වර්ග 4",
+    "en": "Four resin types"
+   },
+   "pts": [
+    {
+     "si": "**GP / Ortho:** ලාභයි. Moulds, මේස, pots, ඇතුළත වැඩ.",
+     "en": "**GP / Ortho:** cheapest. Moulds, tables, pots, indoor work."
+    },
+    {
+     "si": "**ISO:** වතුරට හොඳයි. Water tanks, GRP lining.",
+     "en": "**ISO:** good with water. Water tanks, GRP lining."
+    },
+    {
+     "si": "**Vinyl ester:** ශක්තිමත් acids, රත් වෙන tanks.",
+     "en": "**Vinyl ester:** strong acids, hot tanks."
+    },
+    {
+     "si": "**Epoxy:** repairs, ශක්තිය. MEKP නෙවෙයි, එයාගේම hardener එකක්.",
+     "en": "**Epoxy:** repairs, strength. Not MEKP: its own hardener."
+    }
+   ]
+  },
+  {
+   "art": "decide",
+   "h": {
+    "si": "Job එකට resin තෝරන හැටි",
+    "en": "Picking resin for a job"
+   },
+   "t": {
+    "si": "වතුර හෝ chemicals නිතරම ගෑවෙන්නේ නැත්නම් GP. වතුර විතරක් නම් ISO (ISO gelcoat එකත් එක්ක). Acid, alkali හෝ රස්නය නම් vinyl ester, ඒත් supplier ගේ chemical resistance guide එක බලන්න.",
+    "en": "No constant water or chemicals: GP. Water only: ISO (with an ISO gelcoat). Acid, alkali or heat: vinyl ester, and check the supplier's chemical resistance guide."
+   }
+  },
+  {
+   "art": "tds",
+   "h": {
+    "si": "TDS එක බලන්න",
+    "en": "Read the TDS"
+   },
+   "t": {
+    "si": "සමහර වෙලාවට quote එකේ 'ISO' කියලා, data sheet (TDS) එකේ 'ortho' කියලා තියෙනවා. Order කරන්න කලින් grade එක supplier ගෙන් තහවුරු කරගන්න.",
+    "en": "Sometimes a quote says 'ISO' but the data sheet (TDS) says 'ortho'. Confirm the grade with the supplier before you order."
+   }
+  },
+  {
+   "art": "drop",
+   "h": {
+    "si": "වචන 3ක්",
+    "en": "Three words"
+   },
+   "pts": [
+    {
+     "si": "**Styrene:** resin එකේ දියර කොටස. MEKP දැම්මාම resin එකත් එක්ක බැඳිලා ඝන වෙනවා. ඒකයි ගඳ.",
+     "en": "**Styrene:** the thin liquid part of the resin. With MEKP it bonds into the solid. That is the smell."
+    },
+    {
+     "si": "**Pre-accelerated:** cobalt දැනටමත් ඇතුළේ. MEKP විතරක් දාන්න.",
+     "en": "**Pre-accelerated:** cobalt is already inside. Add MEKP only."
+    },
+    {
+     "si": "**Shelf life:** resin එකට කල් ඉකුත් දිනයක් තියෙනවා. TDS බලන්න. පරණ resin ඝන වෙනවා.",
+     "en": "**Shelf life:** resin expires. Check the TDS. Old resin thickens."
+    }
+   ]
+  }
+ ],
+ "practical": {
+  "min": 30,
+  "title": {
+   "si": "Store එකේ resin හඳුනාගන්න",
+   "en": "Know the resin in your store"
+  },
+  "warn": {
+   "si": "Barrel අරින්නේ හුළඟ තියෙන තැනක, gloves සහ goggles එක්ක.",
+   "en": "Open drums only in fresh air, with gloves and goggles."
+  },
+  "steps": [
+   {
+    "si": "හැම resin barrel/can එකකම label කියවලා GP, ISO, හෝ වෙනත් කියලා marker එකෙන් ලොකුවට ලියන්න.",
+    "en": "Read each drum or can label and write GP, ISO or other on it in big marker letters."
+   },
+   {
+    "si": "එක resin එකකට supplier ගෙන් TDS එකක් අරගෙන gel time, pre-accelerated ද, shelf life හොයාගන්න.",
+    "en": "Get a TDS for one resin and find its gel time, whether it is pre-accelerated, and its shelf life."
+   },
+   {
+    "si": "Barrel එකේ ගත්ත දිනය ලියන්න. පරණම එක මුලින්ම පාවිච්චි කරන්න (FIFO).",
+    "en": "Write the date bought on each drum. Use the oldest first (FIFO)."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": {
+    "si": "Water tank lining එකකට resin එක?",
+    "en": "Resin for a water tank lining?"
+   },
+   "o": [
+    {
+     "si": "GP / Ortho",
+     "en": "GP / Ortho"
+    },
+    {
+     "si": "ISO",
+     "en": "ISO"
+    },
+    {
+     "si": "ඕනම එකක්",
+     "en": "Any"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "නිතරම වතුර ගෑවෙන තැනට ISO.",
+    "en": "ISO where water is always in contact."
+   }
+  },
+  {
+   "q": {
+    "si": "Epoxy cure කරන්නේ?",
+    "en": "What cures epoxy?"
+   },
+   "o": [
+    {
+     "si": "MEKP",
+     "en": "MEKP"
+    },
+    {
+     "si": "Cobalt",
+     "en": "Cobalt"
+    },
+    {
+     "si": "එයාගේම hardener එක",
+     "en": "Its own hardener"
+    }
+   ],
+   "a": 2,
+   "x": {
+    "si": "Epoxy එකට MEKP නෑ.",
+    "en": "No MEKP for epoxy."
+   }
+  },
+  {
+   "q": {
+    "si": "FRP එකේ ශක්තිය දෙන්නේ?",
+    "en": "What gives FRP its strength?"
+   },
+   "o": [
+    {
+     "si": "Resin",
+     "en": "Resin"
+    },
+    {
+     "si": "Glass fibre",
+     "en": "Glass fibre"
+    },
+    {
+     "si": "Talc",
+     "en": "Talc"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "Resin ඇලුම, glass ශක්තිය.",
+    "en": "Resin glues, glass gives strength."
+   }
+  },
+  {
+   "q": {
+    "si": "Quote එකේ ISO, TDS එකේ ortho. මොකද කරන්නේ?",
+    "en": "Quote says ISO, TDS says ortho. What now?"
+   },
+   "o": [
+    {
+     "si": "Quote එක විශ්වාස කරනවා",
+     "en": "Trust the quote"
+    },
+    {
+     "si": "Order කරන්න කලින් තහවුරු කරගන්නවා",
+     "en": "Confirm before ordering"
+    },
+    {
+     "si": "ලාභ එක ගන්නවා",
+     "en": "Buy the cheaper one"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "TDS සහ supplier තහවුරු කිරීම.",
+    "en": "Check the TDS and confirm with the supplier."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Scott Bader: polyester resins guide",
+   "url": "https://www.scottbader.com/knowledge-hub/composites/polyester-resins-guide/"
+  },
+  {
+   "name": "FAO: fibreglass boat building materials",
+   "url": "https://www.fao.org/4/T0530E/T0530E02.htm"
+  }
+ ]
+}

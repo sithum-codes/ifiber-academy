@@ -1,0 +1,228 @@
+// iFiber Academy: plain JavaScript, no build step.
+// Content: data/skills.json and data/units/<id>.json. Pictures: art.js.
+// Progress: localStorage, with optional sync to a private GitHub gist.
+{
+const T = {
+ si: {tabToday:'අද', tabSkills:'Skills', tabSettings:'Settings', today:'අද පාඩම', start:'පාඩම පටන් ගන්න · පැය 1', lesson:'පාඩම', practical:'Practical', quiz:'Quiz', notes:'සටහන්', min:'min',
+  thisWeek:'ඊළඟ පාඩම්', mySkills:'මගේ skills', whole:'මුළු පාඨමාලාව', units:'units', done:'ඉවරයි', next:'ඊළඟට', soon:'ළඟදීම', back:'← ආපසු', prev:'← පෙර', nxt:'ඊළඟ →',
+  swipe:'පැත්තට swipe කරන්න', toPrac:'Practical එකට →', toQuiz:'Quiz එකට →', pass:'4 න් 3 ක් හරි නම් unit එක ඉවරයි.', right:'හරි! ', wrong:'නැහැ. ',
+  passed:'Unit එක ඉවරයි. හොඳයි!', failed:'තව පොඩ්ඩයි. ආයෙ උත්සාහ කරන්න.', again:'නැවත කරන්න', toSkills:'Skills බලන්න', sources:'මූලාශ්‍ර',
+  temp:'උෂ්ණත්වය °C', gel:'Gel time (min)', mekp:'MEKP', resinKg:'Resin (kg)', inRange:'TDS පරාසය ඇතුළේ', over:'2% ට වැඩියි: cracks සහ රස්නය අවදානම', under:'1% ට අඩුයි: හරියට cure නොවෙන්න පුළුවන්',
+  allDone:'දැනට තියෙන පාඩම් ඔක්කොම ඉවරයි. අලුත් units ළඟදීම.', days:'දින', streak:'දිනක් පිළිවෙළින්',
+  lang:'භාෂාව', sync:'Progress sync (GitHub gist)', syncHelp:'Progress එක phone එකෙන් පිටත තියාගන්න, gist වලට විතරක් අවසර තියෙන GitHub token එකක් එක පාරක් දාන්න. Token එක මේ phone එකේ විතරයි save වෙන්නේ.',
+  tokHow:'Token හදන හැටි: GitHub → Settings → Developer settings → Fine-grained tokens → Generate. Account permissions → Gists → Read and write. වෙන කිසිම අවසරයක් දෙන්න එපා.',
+  token:'GitHub token', saveSync:'Save කරලා sync කරන්න', syncNow:'දැන් sync කරන්න', forget:'Token එක අයින් කරන්න', synced:'Sync වුණා', syncFail:'Sync වුණේ නෑ', noTok:'Token එකක් නෑ',
+  backup:'Backup', copy:'Copy', download:'Download', copied:'Copy වුණා', imp:'Backup එකක් paste කරලා Import කරන්න', import:'Import', imported:'Import වුණා', badJson:'මේක backup එකක් නෙවෙයි',
+  notCert:'මෙය iFiber ඇතුළත ඉගෙනුම් app එකක්. පිළිගත් (accredited) certificate එකක් නොවේ.'},
+ en: {tabToday:'Today', tabSkills:'Skills', tabSettings:'Settings', today:"Today's lesson", start:'Start lesson · 1 hour', lesson:'Lesson', practical:'Practical', quiz:'Quiz', notes:'Notes', min:'min',
+  thisWeek:'Coming up', mySkills:'My skills', whole:'Whole course', units:'units', done:'Done', next:'Next', soon:'Soon', back:'← Back', prev:'← Back', nxt:'Next →',
+  swipe:'Swipe sideways', toPrac:'To the practical →', toQuiz:'To the quiz →', pass:'3 of 4 right finishes the unit.', right:'Right! ', wrong:'Not quite. ',
+  passed:'Unit done. Well done!', failed:'Nearly. Try again.', again:'Try again', toSkills:'See skills', sources:'Sources',
+  temp:'Temperature °C', gel:'Gel time (min)', mekp:'MEKP', resinKg:'Resin (kg)', inRange:'Inside the TDS range', over:'Over 2%: risk of cracks and heat', under:'Under 1%: may not cure properly',
+  allDone:'All lessons so far are done. New units are coming.', days:'days', streak:'day streak',
+  lang:'Language', sync:'Progress sync (GitHub gist)', syncHelp:'To keep progress off the phone too, paste a GitHub token that can only use gists, once. The token is saved on this phone only.',
+  tokHow:'How: GitHub → Settings → Developer settings → Fine-grained tokens → Generate. Account permissions → Gists → Read and write. Give it nothing else.',
+  token:'GitHub token', saveSync:'Save and sync', syncNow:'Sync now', forget:'Remove token', synced:'Synced', syncFail:'Sync failed', noTok:'No token',
+  backup:'Backup', copy:'Copy', download:'Download', copied:'Copied', imp:'Paste a backup and press Import', import:'Import', imported:'Imported', badJson:'That is not a backup',
+  notCert:'This is an in-house iFiber learning app, not an accredited certificate.'}
+};
+const $ = s => document.querySelector(s);
+const main = $('#main');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+const ls = {get(k, d){try{const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v)}catch(e){return d}}, set(k, v){try{localStorage.setItem(k, JSON.stringify(v))}catch(e){}}, del(k){try{localStorage.removeItem(k)}catch(e){}}};
+const pad = n => String(n).padStart(2, '0');
+const today = () => {const d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate())};
+
+let lang = ls.get('ifa-lang', 'si');
+let P = ls.get('ifa-progress', null) || {v:1, updatedAt:'', units:{}, prac:{}, log:{}, days:[]};
+const tx = k => T[lang][k] || k;
+const L = o => o ? (o[lang] ?? o.si ?? o.en ?? '') : '';
+let SK = null; const UC = {};
+
+function save(){P.updatedAt = new Date().toISOString(); ls.set('ifa-progress', P); clearTimeout(save.t); save.t = setTimeout(() => sync(true), 1500)}
+function touchDay(){const d = today(); if(!P.days.includes(d)){P.days.push(d); P.days.sort()}}
+function streak(){
+ const set = new Set(P.days); let n = 0; const d = new Date();
+ if(!set.has(today())) d.setDate(d.getDate() - 1);
+ for(;;){const k = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); if(!set.has(k)) break; n++; d.setDate(d.getDate() - 1)}
+ return n;
+}
+const isDone = id => !!(P.units[id] && P.units[id].done);
+
+async function getJSON(u){const r = await fetch(u, {cache:'no-cache'}); if(!r.ok) throw new Error(u + ' ' + r.status); return r.json()}
+async function unit(id){return UC[id] || (UC[id] = await getJSON('data/units/' + id + '.json'))}
+
+function chrome(tab){
+ document.documentElement.lang = lang;
+ $('#lang').textContent = lang === 'si' ? 'EN' : 'සිං';
+ document.querySelectorAll('[data-t]').forEach(e => e.textContent = tx(e.dataset.t));
+ document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
+ const s = streak(); $('#streak').textContent = s ? s + ' ' + tx('streak') : '';
+}
+function nextUnit(){for(const s of SK.skills) for(const u of s.units) if(u.ready && !isDone(u.id)) return {s, u}; return null}
+function uState(u, s){if(isDone(u.id)) return 'done'; if(!u.ready) return 'lock'; const nx = nextUnit(); return nx && nx.u.id === u.id ? 'next' : ''}
+function uRow(u, s, i){
+ const st = uState(u, s), lab = st === 'done' ? tx('done') : st === 'next' ? tx('next') : st === 'lock' ? tx('soon') : '';
+ return '<button type="button" class="u ' + st + '"' + (u.ready ? ' data-go="unit-' + u.id + '"' : '') + '><span class="n">' + (i + 1) + '</span><span><b>' + esc(L(u.title)) + '</b><small>' + esc(L(s.title)) + (lab ? ' · ' + esc(lab) : '') + '</small></span></button>';
+}
+
+function vToday(){
+ const nx = nextUnit();
+ let h = '';
+ if(nx){
+  h += '<div class="hero"><div><h2>' + esc(tx('today')) + '</h2><p>' + esc(L(nx.s.title)) + ' · Unit ' + (nx.s.units.indexOf(nx.u) + 1) + '<br><b style="color:#fff">' + esc(L(nx.u.title)) + '</b></p></div><div class="bob">' + ART.drop + '</div></div>';
+  h += '<div class="plan"><div><b>15</b>' + esc(tx('min') + ' ' + tx('lesson')) + '</div><div><b>25</b>' + esc(tx('min') + ' ' + tx('practical')) + '</div><div><b>10</b>' + esc(tx('min') + ' ' + tx('quiz')) + '</div><div><b>10</b>' + esc(tx('min') + ' ' + tx('notes')) + '</div></div>';
+  h += '<button class="btn" type="button" data-go="unit-' + nx.u.id + '">' + esc(tx('start')) + '</button>';
+ } else h += '<div class="hero"><div><h2>' + esc(tx('today')) + '</h2><p>' + esc(tx('allDone')) + '</p></div><div>' + ART.drop + '</div></div>';
+ const all = []; SK.skills.forEach(s => s.units.forEach((u, i) => all.push([u, s, i])));
+ const start = Math.max(0, all.findIndex(([u]) => !isDone(u.id)));
+ h += '<h3 style="margin-top:20px">' + esc(tx('thisWeek')) + '</h3><div class="list">' + all.slice(start, start + 5).map(([u, s, i]) => uRow(u, s, i)).join('') + '</div>';
+ main.innerHTML = h;
+}
+function vSkills(){
+ const tot = SK.skills.reduce((a, s) => a + s.units.length, 0), dn = SK.skills.reduce((a, s) => a + s.units.filter(u => isDone(u.id)).length, 0), p = Math.round(dn / tot * 100);
+ let h = '<h1>' + esc(tx('mySkills')) + '</h1><div class="ring"><svg viewBox="0 0 140 140" width="140"><circle cx="70" cy="70" r="58" fill="none" stroke="var(--soft)" stroke-width="16"/><circle cx="70" cy="70" r="58" fill="none" stroke="#ff7a1a" stroke-width="16" stroke-linecap="round" stroke-dasharray="364.4" stroke-dashoffset="' + (364.4 - 364.4 * dn / tot) + '" transform="rotate(-90 70 70)"/><text x="70" y="72" text-anchor="middle" font-family="Sora" font-weight="800" font-size="30" fill="currentColor">' + p + '%</text><text x="70" y="96" text-anchor="middle" font-size="12" fill="currentColor">' + esc(tx('whole')) + '</text></svg></div><div class="list">';
+ h += SK.skills.map(s => {const d = s.units.filter(u => isDone(u.id)).length, q = Math.round(d / s.units.length * 100);
+  return '<button type="button" class="sk" data-go="skill-' + s.id + '"><span class="ic" style="background:' + esc(s.color) + '">' + esc(L(s.title)[0]) + '</span><span class="mid"><b>' + esc(L(s.title)) + '</b><small style="display:block;color:var(--mut);font-size:13px">' + d + ' / ' + s.units.length + ' ' + esc(tx('units')) + '</small><span class="tr" style="display:block"><i style="width:' + q + '%;background:' + esc(s.color) + '"></i></span></span><span class="pct">' + q + '%</span></button>'}).join('');
+ main.innerHTML = h + '</div><p class="note" style="margin-top:14px">' + esc(tx('notCert')) + '</p>';
+}
+function vSkill(id){
+ const s = SK.skills.find(x => x.id === id); if(!s) return go('skills');
+ main.innerHTML = '<button class="btn ghost small" type="button" data-go="skills">' + esc(tx('back')) + '</button><h1 style="margin-top:12px">' + esc(L(s.title)) + '</h1><p style="color:var(--mut)">' + esc(L(s.about)) + '</p><div class="list">' + s.units.map((u, i) => uRow(u, s, i)).join('') + '</div>';
+}
+
+// ---- unit: lesson → practical → quiz
+let U = null, stage = 0;
+async function vUnit(id){
+ try{U = await unit(id)}catch(e){main.innerHTML = '<p>' + esc(e.message) + '</p>'; return}
+ stage = 0; drawUnit();
+}
+function head(){
+ return '<button class="btn ghost small" type="button" data-go="skill-' + esc(U.skill) + '">' + esc(tx('back')) + '</button><h2 style="margin-top:12px">Unit ' + U.n + ': ' + esc(L(U.title)) + '</h2><div class="steps">' + [0, 1, 2].map(i => '<span class="' + (i <= stage ? 'on' : '') + '"></span>').join('') + '</div>';
+}
+function drawUnit(){
+ window.scrollTo(0, 0);
+ if(stage === 0) lessonView(); else if(stage === 1) pracView(); else quizView();
+}
+function lessonView(){
+ const sl = U.slides.map(s => '<div class="slide"><h2>' + esc(L(s.h)) + '</h2><div class="art">' + (ART[s.art] || '') + '</div>' + (s.t ? '<p>' + fmt(L(s.t)) + '</p>' : '') + (s.pts ? '<ul>' + s.pts.map(p => '<li>' + fmt(L(p)) + '</li>').join('') + '</ul>' : '') + (s.widget === 'mekp' ? mekpHTML() : '') + '</div>').join('');
+ main.innerHTML = head() + '<p style="color:var(--mut);margin:0 0 8px">' + fmt(L(U.intro)) + '<br><small>' + esc(tx('swipe')) + '</small></p><div class="deck" id="deck">' + sl + '</div><div class="dots" id="dots">' + U.slides.map(() => '<i></i>').join('') + '</div><div class="row2"><button class="btn ghost" type="button" id="pv">' + esc(tx('prev')) + '</button><button class="btn" type="button" id="nx">' + esc(tx('nxt')) + '</button></div>';
+ const deck = $('#deck'), sls = [...deck.children], dots = [...$('#dots').children]; let cur = 0;
+ const mark = () => dots.forEach((d, i) => d.classList.toggle('on', i === cur));
+ const io = new IntersectionObserver(es => es.forEach(en => {if(en.isIntersecting){cur = sls.indexOf(en.target); mark(); $('#nx').textContent = cur === sls.length - 1 ? tx('toPrac') : tx('nxt')}}), {root:deck, threshold:.6});
+ sls.forEach(s => io.observe(s)); mark();
+ const mv = d => {const n = cur + d; if(n >= sls.length){io.disconnect(); stage = 1; drawUnit(); return} if(n < 0) return; sls[n].scrollIntoView({behavior:'smooth', block:'nearest', inline:'center'})};
+ $('#pv').onclick = () => mv(-1); $('#nx').onclick = () => mv(1);
+ document.onkeydown = e => {if(stage !== 0 || !$('#deck')) return; if(e.key === 'ArrowRight') mv(1); if(e.key === 'ArrowLeft') mv(-1)};
+ if($('#mk-kg')) mekpWire();
+}
+function mekpHTML(){return '<div><label for="mk-kg">' + esc(tx('resinKg')) + '</label><input id="mk-kg" type="number" min="0" step="0.1" value="2" inputmode="decimal"><label for="mk-p">' + esc(tx('mekp')) + ': <b id="mk-pv">1.5</b>%</label><input id="mk-p" type="range" min="0.5" max="3" step="0.25" value="1.5"><div class="out"><b id="mk-g"></b><div id="mk-w" style="font-size:14px"></div></div></div>'}
+function mekpWire(){
+ const f = () => {const kg = parseFloat($('#mk-kg').value) || 0, p = parseFloat($('#mk-p').value) || 0, g = kg * 1000 * p / 100;
+  $('#mk-pv').textContent = p; $('#mk-g').textContent = (Math.round(g * 10) / 10) + ' g MEKP'; $('#mk-w').textContent = p > 2 ? tx('over') : p < 1 ? tx('under') : tx('inRange')};
+ $('#mk-kg').oninput = f; $('#mk-p').oninput = f; f();
+}
+function pracView(){
+ const pr = U.practical, st = P.prac[U.id] || [], lg = P.log[U.id] || [];
+ let h = head() + '<div class="card"><h2>' + esc(tx('practical')) + ': ' + esc(L(pr.title)) + '</h2><p class="note">' + pr.min + ' ' + esc(tx('min')) + '</p>' + (pr.warn ? '<div class="warn">' + fmt(L(pr.warn)) + '</div>' : '') + (pr.art ? '<div class="art">' + ART[pr.art] + '</div>' : '');
+ h += pr.steps.map((s, i) => '<label class="chk"><input type="checkbox" id="pc-' + i + '"' + (st[i] ? ' checked' : '') + '><span>' + fmt(L(s)) + '</span></label>').join('');
+ if(pr.log) h += '<table><thead><tr><th>' + esc(tx('mekp')) + '</th><th>' + esc(tx('temp')) + '</th><th>' + esc(tx('gel')) + '</th></tr></thead><tbody>' + pr.log.map((r, i) => '<tr><td>' + esc(r) + '</td><td><input id="lg-' + i + '-0" type="number" inputmode="decimal" value="' + esc((lg[i] || [])[0] || '') + '"></td><td><input id="lg-' + i + '-1" type="number" inputmode="decimal" value="' + esc((lg[i] || [])[1] || '') + '"></td></tr>').join('') + '</tbody></table>';
+ h += '</div><div class="row2"><button class="btn ghost" type="button" id="pv">' + esc(tx('prev')) + '</button><button class="btn" type="button" id="nx">' + esc(tx('toQuiz')) + '</button></div>';
+ main.innerHTML = h;
+ pr.steps.forEach((s, i) => $('#pc-' + i).onchange = e => {const a = P.prac[U.id] || (P.prac[U.id] = []); a[i] = e.target.checked; touchDay(); save()});
+ if(pr.log) pr.log.forEach((r, i) => [0, 1].forEach(j => $('#lg-' + i + '-' + j).oninput = e => {const a = P.log[U.id] || (P.log[U.id] = []); a[i] = a[i] || ['', '']; a[i][j] = e.target.value; save()}));
+ $('#pv').onclick = () => {stage = 0; drawUnit()}; $('#nx').onclick = () => {stage = 2; drawUnit()};
+}
+function quizView(){
+ const Q = U.quiz, got = {};
+ main.innerHTML = head() + '<h2>' + esc(tx('quiz')) + '</h2><p class="note">' + esc(tx('pass')) + '</p><div id="qz">' + Q.map((q, i) => '<div class="q" data-i="' + i + '"><b>' + (i + 1) + '. ' + esc(L(q.q)) + '</b><div class="opts">' + q.o.map((o, j) => '<button type="button" data-j="' + j + '">' + esc(L(o)) + '</button>').join('') + '</div><div class="ex"></div></div>').join('') + '</div><div class="res" id="res" hidden></div>' +
+  '<h3 style="margin-top:20px">' + esc(tx('sources')) + '</h3><ul class="src">' + U.sources.map(s => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a></li>').join('') + '</ul>';
+ $('#qz').onclick = e => {
+  const b = e.target.closest('button[data-j]'); if(!b) return;
+  const qd = b.closest('.q'), i = +qd.dataset.i; if(i in got) return;
+  const r = +b.dataset.j === Q[i].a; got[i] = r; b.classList.add(r ? 'r' : 'w'); if(!r) qd.querySelectorAll('button')[Q[i].a].classList.add('r');
+  qd.querySelector('.ex').textContent = (r ? tx('right') : tx('wrong')) + L(Q[i].x);
+  if(Object.keys(got).length === Q.length){
+   const s = Object.values(got).filter(Boolean).length, ok = s >= Math.ceil(Q.length * .75);
+   const rec = P.units[U.id] || (P.units[U.id] = {best:0, done:''});
+   rec.best = Math.max(rec.best || 0, s); if(ok && !rec.done) rec.done = today();
+   touchDay(); save(); chrome('');
+   const res = $('#res'); res.hidden = false;
+   res.innerHTML = '<div class="big">' + s + ' / ' + Q.length + '</div><p>' + esc(ok ? tx('passed') : tx('failed')) + '</p><button class="btn" type="button" data-go="' + (ok ? 'today' : 'skills') + '">' + esc(ok ? tx('tabToday') + ' →' : tx('toSkills')) + '</button><button class="btn ghost" type="button" id="ag" style="margin-top:8px">' + esc(tx('again')) + '</button>';
+   $('#ag').onclick = quizView; res.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+ };
+}
+
+// ---- settings: language, gist sync, backup
+function vSettings(){
+ const hasTok = !!ls.get('ifa-token', '');
+ main.innerHTML = '<h1>' + esc(tx('tabSettings')) + '</h1>' +
+  '<div class="card"><h3>' + esc(tx('lang')) + '</h3><div class="row2"><button type="button" class="btn ' + (lang === 'si' ? '' : 'ghost') + '" data-lang="si">සිංහල</button><button type="button" class="btn ' + (lang === 'en' ? '' : 'ghost') + '" data-lang="en">English</button></div></div>' +
+  '<div class="card"><h3>' + esc(tx('sync')) + '</h3><p>' + esc(tx('syncHelp')) + '</p><p class="note">' + esc(tx('tokHow')) + '</p>' +
+  '<label for="tok">' + esc(tx('token')) + '</label><input id="tok" type="password" autocomplete="off" placeholder="' + (hasTok ? '••••••••' : 'github_pat_…') + '">' +
+  '<div class="row2" style="margin-top:10px"><button class="btn" type="button" id="tsave">' + esc(tx('saveSync')) + '</button><button class="btn ghost" type="button" id="tsync">' + esc(tx('syncNow')) + '</button></div>' +
+  (hasTok ? '<button class="btn ghost" type="button" id="tdel" style="margin-top:8px">' + esc(tx('forget')) + '</button>' : '') + '<p class="msg" id="smsg">' + esc(ls.get('ifa-lastsync', '') ? tx('synced') + ': ' + new Date(ls.get('ifa-lastsync', '')).toLocaleString() : '') + '</p></div>' +
+  '<div class="card"><h3>' + esc(tx('backup')) + '</h3><textarea id="bk" readonly></textarea><div class="row2" style="margin-top:8px"><button class="btn ghost" type="button" id="bcopy">' + esc(tx('copy')) + '</button><button class="btn ghost" type="button" id="bdl">' + esc(tx('download')) + '</button></div>' +
+  '<label for="bin">' + esc(tx('imp')) + '</label><textarea id="bin"></textarea><button class="btn ghost" type="button" id="bimp" style="margin-top:8px">' + esc(tx('import')) + '</button><p class="msg" id="bmsg"></p></div>' +
+  '<p class="note">' + esc(tx('notCert')) + '</p>';
+ $('#bk').value = JSON.stringify(P);
+ const sm = t => $('#smsg').textContent = t;
+ $('#tsave').onclick = async () => {const v = $('#tok').value.trim(); if(v){ls.set('ifa-token', v); $('#tok').value = ''} const r = await sync(false); sm(r)};
+ $('#tsync').onclick = async () => sm(await sync(false));
+ if($('#tdel')) $('#tdel').onclick = () => {ls.del('ifa-token'); vSettings()};
+ $('#bcopy').onclick = async () => {try{await navigator.clipboard.writeText($('#bk').value); $('#bmsg').textContent = tx('copied')}catch(e){$('#bk').select()}};
+ $('#bdl').onclick = () => {const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([$('#bk').value], {type:'application/json'})); a.download = 'ifiber-academy-backup-' + today() + '.json'; document.body.appendChild(a); a.click(); a.remove()};
+ $('#bimp').onclick = () => {try{const o = JSON.parse($('#bin').value); if(!o || typeof o.units !== 'object') throw 0; merge(o); save(); $('#bmsg').textContent = tx('imported'); $('#bk').value = JSON.stringify(P)}catch(e){$('#bmsg').textContent = tx('badJson')}};
+}
+function merge(o){
+ for(const [id, r] of Object.entries(o.units || {})){const m = P.units[id] || (P.units[id] = {best:0, done:''}); m.best = Math.max(m.best || 0, r.best || 0); if(r.done && (!m.done || r.done < m.done)) m.done = r.done}
+ for(const [id, a] of Object.entries(o.prac || {})){const m = P.prac[id] || (P.prac[id] = []); a.forEach((v, i) => m[i] = !!(m[i] || v))}
+ for(const [id, a] of Object.entries(o.log || {})) if(!P.log[id] || !P.log[id].some(r => r && (r[0] || r[1]))) P.log[id] = a;
+ P.days = [...new Set([...(P.days || []), ...(o.days || [])])].sort();
+}
+const GF = 'ifiber-academy-progress.json';
+let syncing = false;
+async function sync(quiet){
+ const tok = ls.get('ifa-token', ''); if(!tok) return tx('noTok');
+ if(syncing) return ''; syncing = true;
+ const gh = async (path, opt) => {const r = await fetch('https://api.github.com' + path, Object.assign({}, opt, {headers:{Authorization:'Bearer ' + tok, Accept:'application/vnd.github+json', 'Content-Type':'application/json'}})); if(!r.ok) throw new Error('GitHub ' + r.status); return r.json()};
+ try{
+  let id = ls.get('ifa-gist', '');
+  if(!id){const list = await gh('/gists?per_page=100'); const f = list.find(g => g.files && g.files[GF]); id = f ? f.id : ''}
+  if(id){const g = await gh('/gists/' + id); const f = g.files && g.files[GF]; if(f && f.content){try{merge(JSON.parse(f.content))}catch(e){}}}
+  P.updatedAt = new Date().toISOString(); ls.set('ifa-progress', P);
+  const body = {files:{[GF]:{content:JSON.stringify(P)}}};
+  if(id) await gh('/gists/' + id, {method:'PATCH', body:JSON.stringify(body)});
+  else {const g = await gh('/gists', {method:'POST', body:JSON.stringify(Object.assign({description:'iFiber Academy progress', public:false}, body))}); id = g.id}
+  ls.set('ifa-gist', id); ls.set('ifa-lastsync', new Date().toISOString());
+  if(!quiet) route();
+  return tx('synced');
+ }catch(e){return tx('syncFail') + ' (' + e.message + ')'}
+ finally{syncing = false}
+}
+
+// ---- routing
+function go(h){if(location.hash === '#' + h) route(); else location.hash = h}
+function route(){
+ if(!SK) return;
+ const h = (location.hash || '#today').slice(1);
+ document.onkeydown = null;
+ if(h.startsWith('unit-')){chrome(''); vUnit(h.slice(5))}
+ else if(h.startsWith('skill-')){chrome('skills'); vSkill(h.slice(6))}
+ else if(h === 'skills'){chrome('skills'); vSkills()}
+ else if(h === 'settings'){chrome('settings'); vSettings()}
+ else {chrome('today'); vToday()}
+ window.scrollTo(0, 0);
+}
+document.addEventListener('click', e => {
+ const g = e.target.closest('[data-go]'); if(g){go(g.dataset.go); return}
+ const t = e.target.closest('[data-tab]'); if(t){go(t.dataset.tab); return}
+ const l = e.target.closest('[data-lang]'); if(l){lang = l.dataset.lang; ls.set('ifa-lang', lang); route()}
+});
+$('#lang').addEventListener('click', () => {lang = lang === 'si' ? 'en' : 'si'; ls.set('ifa-lang', lang); if(U && location.hash.startsWith('#unit-')){chrome(''); drawUnit()} else route()});
+addEventListener('hashchange', route);
+getJSON('data/skills.json').then(d => {SK = d; route(); sync(true)}).catch(e => {main.innerHTML = '<p>' + esc(e.message) + '</p>'});
+if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+}

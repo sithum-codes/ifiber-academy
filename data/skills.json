@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "skills": [
+    {"id": "fg", "color": "#ff7a1a", "title": {"si": "Fiberglass", "en": "Fiberglass"},
+     "about": {"si": "ආරක්ෂාව, resin, MEKP, mat, gelcoat, moulds, lay-up, වැරදි, standards", "en": "Safety, resin, MEKP, mat, gelcoat, moulds, lay-up, defects, standards"},
+     "units": [
+      {"id": "fg-1", "ready": true, "title": {"si": "ආරක්ෂාව මුලින්ම", "en": "Safety first"}},
+      {"id": "fg-2", "ready": true, "title": {"si": "FRP සහ resin වර්ග", "en": "FRP and resin types"}},
+      {"id": "fg-3", "ready": true, "title": {"si": "Curing සහ MEKP ratio", "en": "Curing and MEKP ratio"}},
+      {"id": "fg-4", "title": {"si": "Mat සහ roving", "en": "Mat and roving"}},
+      {"id": "fg-5", "title": {"si": "Gelcoat, talc, pigment", "en": "Gelcoat, talc, pigment"}},
+      {"id": "fg-6", "title": {"si": "Release සහ moulds", "en": "Release agents and moulds"}},
+      {"id": "fg-7", "title": {"si": "Hand lay-up පියවරෙන්", "en": "Hand lay-up step by step"}},
+      {"id": "fg-8", "title": {"si": "වැරදි සහ විසඳුම්", "en": "Defects and fixes"}},
+      {"id": "fg-9", "title": {"si": "Standards සහ QC", "en": "Standards and QC"}}
+     ]},
+    {"id": "co", "color": "#3d6fb6", "title": {"si": "Costing සහ materials", "en": "Costing and materials"},
+     "about": {"si": "Material ගණනය, wastage, job costing, store", "en": "Material estimates, wastage, job costing, stores"},
+     "units": [
+      {"id": "co-1", "title": {"si": "Material ගණනය", "en": "Estimating materials"}},
+      {"id": "co-2", "title": {"si": "Wastage පාලනය", "en": "Controlling wastage"}},
+      {"id": "co-3", "title": {"si": "Job costing", "en": "Job costing"}},
+      {"id": "co-4", "title": {"si": "Store සහ stock", "en": "Stores and stock"}}
+     ]},
+    {"id": "mk", "color": "#11804a", "title": {"si": "Marketing", "en": "Marketing"},
+     "about": {"si": "Customer කවුද, Facebook, WhatsApp, website", "en": "Who the customer is, Facebook, WhatsApp, website"},
+     "units": [
+      {"id": "mk-1", "title": {"si": "අපේ customer කවුද", "en": "Who our customer is"}},
+      {"id": "mk-2", "title": {"si": "Facebook සහ WhatsApp", "en": "Facebook and WhatsApp"}},
+      {"id": "mk-3", "title": {"si": "Website සහ Google", "en": "Website and Google"}},
+      {"id": "mk-4", "title": {"si": "Content plan", "en": "Content plan"}}
+     ]},
+    {"id": "sa", "color": "#b5359b", "title": {"si": "Sales", "en": "Sales"},
+     "about": {"si": "Enquiry, quotation, close කිරීම, follow-up", "en": "Enquiries, quotations, closing, follow-up"},
+     "units": [
+      {"id": "sa-1", "title": {"si": "Enquiry එකක් හසුරුවන හැටි", "en": "Handling an enquiry"}},
+      {"id": "sa-2", "title": {"si": "Quotation ලියන හැටි", "en": "Writing a quotation"}},
+      {"id": "sa-3", "title": {"si": "Close කිරීම සහ advance", "en": "Closing and advances"}},
+      {"id": "sa-4", "title": {"si": "Follow-up සහ ගෙවීම්", "en": "Follow-up and payments"}}
+     ]},
+    {"id": "pp", "color": "#c2540a", "title": {"si": "මිනිස්සු සහ hiring", "en": "People and hiring"},
+     "about": {"si": "Hire කිරීම, training, වැටුප්, නායකත්වය", "en": "Hiring, training, pay, leading a team"},
+     "units": [
+      {"id": "pp-1", "title": {"si": "හරි කෙනා hire කිරීම", "en": "Hiring the right person"}},
+      {"id": "pp-2", "title": {"si": "Training සහ SOP", "en": "Training and SOPs"}},
+      {"id": "pp-3", "title": {"si": "වැටුප සහ motivation", "en": "Pay and motivation"}},
+      {"id": "pp-4", "title": {"si": "ගැටලු විසඳීම", "en": "Solving people problems"}}
+     ]},
+    {"id": "fi", "color": "#5b4bd6", "title": {"si": "Finance", "en": "Finance"},
+     "about": {"si": "Cash flow, පොත් තැබීම, margin, බැංකු", "en": "Cash flow, bookkeeping, margin, banks"},
+     "units": [
+      {"id": "fi-1", "title": {"si": "Cash flow", "en": "Cash flow"}},
+      {"id": "fi-2", "title": {"si": "පොත් තැබීම", "en": "Bookkeeping"}},
+      {"id": "fi-3", "title": {"si": "Pricing සහ margin", "en": "Pricing and margin"}},
+      {"id": "fi-4", "title": {"si": "බැංකු සහ ණය", "en": "Banks and loans"}}
+     ]}
+  ]
+}
