@@ -594,28 +594,32 @@
      "title": {
       "si": "Business එක analyse කරන හැටි",
       "en": "Analysing the business"
-     }
+     },
+     "ready": true
     },
     {
      "id": "ow-3",
      "title": {
       "si": "Business plan එකක් ලියන හැටි",
       "en": "Writing a business plan"
-     }
+     },
+     "ready": true
     },
     {
      "id": "ow-4",
      "title": {
       "si": "Bank loans: ඇයි ගන්නේ, කොහොමද ගන්නේ",
       "en": "Banks and loans: why and how"
-     }
+     },
+     "ready": true
     },
     {
      "id": "ow-5",
      "title": {
       "si": "බැංකුවට යන්න කලින් ලෑස්ති වෙන හැටි",
       "en": "Getting ready for the bank"
-     }
+     },
+     "ready": true
     },
     {
      "id": "ow-6",

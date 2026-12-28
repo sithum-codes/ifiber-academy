@@ -1,0 +1,311 @@
+{
+ "id": "ow-2",
+ "skill": "ow",
+ "title": {
+  "si": "Business එක analyse කරන හැටි",
+  "en": "Analysing the business"
+ },
+ "intro": {
+  "si": "Business එක 'හොඳට යනවා' කියලා හිතාගෙන ඉන්නවට වඩා, ඉලක්කම් 4–5ක් බලලා ඇත්තටම ඉන්නේ කොහෙද කියලා දැනගන්න. එතකොට තමයි ඊළඟ පියවර හරියට තියන්න පුළුවන් වෙන්නේ.",
+  "en": "Instead of 'things are going well', look at 4–5 numbers to see where you really stand. Only then can you take the right next step."
+ },
+ "why": {
+  "si": "මනින්නේ නැති දේ හදන්න බෑ. ලාභය අඩු වෙන්නේ කොහෙන්ද, cash හිර වෙන්නේ කොහෙද කියලා නොදැන ඉස්සරහට ගියොත් වැඩිපුර වැඩ කරලත් එකම තැන ඉන්න වෙනවා.",
+  "en": "You can't fix what you don't measure. Without knowing where profit leaks or cash gets stuck, you can work harder and still stay in the same place."
+ },
+ "benefit": {
+  "si": "මාසෙකට සැරයක් පැයක් දුන්නොත් business එකේ තත්ත්වය පැහැදිලිව පේනවා. ලාභය එන්නේ මොන products වලින්ද කියලා දැනගෙන ඒවා වැඩියෙන් කරන්න පුළුවන්. බැංකුවක් එක්ක, partner කෙනෙක් එක්ක ඇත්ත ඉලක්කම් අතේ තියාගෙන කතා කරන්නත් පුළුවන්.",
+  "en": "One hour a month gives you a clear picture. You see which products bring profit and do more of them, and you can talk to a bank or partner with real numbers."
+ },
+ "story": [
+  {
+   "si": "එක workshop එකක් හැමදාම busy. ඒත් මාසේ අන්තිමට අතේ සල්ලි නෑ. අයිතිකරු හිතන්නේ තව jobs ගන්න ඕනේ කියලා.",
+   "en": "A workshop is busy every day, yet at month end there is no cash. The owner thinks they need more jobs."
+  },
+  {
+   "si": "පොත් ටික අරන් job එකින් එක ලාභය බලද්දී තේරෙනවා, ලොකු tank jobs වලින් හොඳ ලාභයක් තියෙනවා, ඒත් පොඩි repair jobs පාඩුයි කියලා.",
+   "en": "Checking profit job by job, they find big tank jobs pay well but small repairs lose money."
+  },
+  {
+   "si": "දැන් repairs වලට අවම මිලක් දාලා, tank jobs වලට marketing වැඩි කරනවා. Jobs ගාණ අඩු වුණත් ලාභය වැඩි වෙලා.",
+   "en": "They set a minimum price for repairs and market tank jobs more. Fewer jobs, more profit."
+  }
+ ],
+ "slides": [
+  {
+   "art": "kpis",
+   "h": {
+    "si": "හැම මාසෙම බලන්න ඕන ඉලක්කම් 5",
+    "en": "Five numbers to check every month"
+   },
+   "pts": [
+    {
+     "si": "**Sales:** මේ මාසේ invoice කරපු මුළු ගාණ. කලින් මාසෙට වඩා වැඩිද අඩුද?",
+     "en": "**Sales:** total invoiced this month. Up or down on last month?"
+    },
+    {
+     "si": "**Gross margin %:** (sales − materials − labour) ÷ sales. Job එකක් කරලා ඇත්තටම ඉතුරු වෙන්නේ කීයද කියලා මේකෙන් පේනවා.",
+     "en": "**Gross margin %:** (sales − materials − labour) ÷ sales. Shows what each job really leaves."
+    },
+    {
+     "si": "**Cash:** බැංකුවේ තියෙන සල්ලි වලින් fixed වියදම් මාස කීයක් කවර් වෙනවද?",
+     "en": "**Cash:** how many months of fixed costs does the bank balance cover?"
+    },
+    {
+     "si": "**ලැබෙන්න තියෙන සල්ලි:** customers ලා තවම ගෙවලා නැති ගාණ. දවස් 30ට වඩා පරණ ඒවා මොනවද?",
+     "en": "**Money owed to you:** what customers still owe. Which is older than 30 days?"
+    },
+    {
+     "si": "**Enquiries → jobs:** enquiries 10කින් jobs කීයක් ලැබෙනවද?",
+     "en": "**Enquiries → jobs:** out of 10 enquiries, how many become jobs?"
+    }
+   ]
+  },
+  {
+   "art": "compare",
+   "h": {
+    "si": "Product එකින් එක, customer එකින් එක ලාභය",
+    "en": "Profit by product and by customer"
+   },
+   "t": {
+    "si": "හැම product එකකටම (moulds, tanks, lining, repairs) පහුගිය මාස 3–6 ඇතුළත sales සහ gross margin වෙන වෙනම ලියන්න. සාමාන්‍යයෙන් පේන්නේ, ලාභයෙන් වැඩි කොටසක් එන්නේ products එකකින් දෙකකින් විතරයි කියලා. ඒවාට වැඩිපුර වෙලාවයි marketing එකයි දෙන්න. පාඩු වෙන ඒවාට මිල වැඩි කරන්න, නැත්නම් නවත්තන්න.",
+    "en": "For each product (moulds, tanks, lining, repairs) write sales and gross margin for the last 3–6 months. Usually one or two products bring most of the profit. Give them more time and marketing. Raise prices on loss-makers or stop them."
+   }
+  },
+  {
+   "art": "swot",
+   "h": {
+    "si": "SWOT: ඇතුළතයි පිටතයි",
+    "en": "SWOT: inside and outside"
+   },
+   "pts": [
+    {
+     "si": "**Strengths:** අපි හොඳට කරන දේවල් (උදා: අවුරුදු 25ක අත්දැකීම, තියෙන moulds).",
+     "en": "**Strengths:** what we do well (e.g. 25 years' experience, existing moulds)."
+    },
+    {
+     "si": "**Weaknesses:** අපිට අඩු දේවල් (උදා: system නෑ, එක්කෙනෙක් මතම රැඳිලා ඉන්න එක).",
+     "en": "**Weaknesses:** what we lack (e.g. no systems, relying on one person)."
+    },
+    {
+     "si": "**Opportunities:** පිටතින් එන අවස්ථා (උදා: lining jobs, online sales).",
+     "en": "**Opportunities:** chances outside (e.g. lining jobs, online sales)."
+    },
+    {
+     "si": "**Threats:** පිටතින් එන අවදානම් (උදා: chemical මිල වැඩි වෙන එක, අලුත් competitors).",
+     "en": "**Threats:** risks outside (e.g. rising chemical prices, new competitors)."
+    },
+    {
+     "si": "SWOT එක ලියලා නවතින්න එපා. හැම කොටුවකින්ම එක action එකක් ගන්න.",
+     "en": "Don't stop at the grid. Take one action from each box."
+    }
+   ]
+  },
+  {
+   "art": "flow",
+   "h": {
+    "si": "Analysis එකේ ඉඳන් action එකට",
+    "en": "From analysis to action"
+   },
+   "t": {
+    "si": "හැම මාසෙම එකම පියවර 4: ඉලක්කම් ටික එකතු කරන්න, කලින් මාසෙත් එක්ක සසඳන්න, ලොකුම වෙනස මොකක්ද කියලා හොයන්න, ඊළඟ මාසෙට action එකක් දෙකක් තීරණය කරන්න. Actions ගොඩක් දැම්මොත් එකක්වත් හරියට වෙන්නේ නෑ.",
+    "en": "The same 4 steps every month: collect the numbers, compare with last month, find the biggest change, pick one or two actions for next month. Too many actions and none get done."
+   }
+  }
+ ],
+ "practical": {
+  "min": 30,
+  "title": {
+   "si": "අපේ මාසික business check එක",
+   "en": "Our monthly business check"
+  },
+  "warn": {
+   "si": "ඔයාගේම Zoho reports පාවිච්චි කරන්න. ඉලක්කම් කාටවත් share කරන්න ඕන නෑ.",
+   "en": "Use your own Zoho reports. No need to share the numbers."
+  },
+  "steps": [
+   {
+    "si": "ගිය මාසේ sales, materials, labour වියදම් ලියන්න. Gross margin % හොයන්න.",
+    "en": "Write last month's sales, materials and labour. Work out gross margin %."
+   },
+   {
+    "si": "ලැබෙන්න තියෙන සල්ලි ලිස්ට් එක බලලා දවස් 30ට වඩා පරණ ඒවා ලකුණු කරන්න.",
+    "en": "Check money owed and mark anything older than 30 days."
+   },
+   {
+    "si": "Product වර්ග 3ක ලාභය සසඳලා, හොඳම එක සහ නරකම එක ලියන්න.",
+    "en": "Compare profit on 3 product types and note the best and worst."
+   },
+   {
+    "si": "ඊළඟ මාසෙට action එකක් දෙකක් ලියලා calendar එකේ දාන්න.",
+    "en": "Write one or two actions for next month and put them in your calendar."
+   }
+  ],
+  "log": [
+   "Sales",
+   "Gross margin %",
+   "Cash (months)",
+   "Action"
+  ]
+ },
+ "tips": [
+  {
+   "si": "හැම මාසෙම එකම දවසක (උදා: 5 වෙනිදා) analyse කරන්න. එතකොට ඒක පුරුද්දක් වෙනවා.",
+   "en": "Do it on the same date each month (e.g. the 5th) so it becomes a habit."
+  },
+  {
+   "si": "එක මාසෙක ඉලක්කම් බලලා විතරක් තීරණයකට එන්න එපා. මාස 3ක trend එක බලන්න.",
+   "en": "Don't judge on one month. Look at the 3-month trend."
+  },
+  {
+   "si": "Sales වැඩි වුණාට ලාභය වැඩි නැත්නම්, මුලින්ම බලන්න මිලයි wastage එකයි.",
+   "en": "If sales rise but profit doesn't, check prices and wastage first."
+  },
+  {
+   "si": "පොතේ ලාභ පෙන්නුවට අතේ cash නැත්නම්, සාමාන්‍යයෙන් සල්ලි හිර වෙලා තියෙන්නේ ලැබෙන්න තියෙන ගාණවල හරි stock වල හරි.",
+   "en": "Profit on paper but no cash usually means money owed or stock is stuck."
+  },
+  {
+   "si": "එක customer කෙනෙක්ගෙන් විතරක් ඔයාගේ sales වලින් 30%කට වඩා එනවා නම්, ඒක අවදානමක්. තව customers ලා හොයන්න.",
+   "en": "If one customer is over 30% of sales, that is a risk. Find more customers."
+  },
+  {
+   "si": "Uvindu ටත් බලලා තේරුම් ගන්න පුළුවන් විදිහට එක පිටුවේ dashboard එකක් හදාගන්න.",
+   "en": "Keep a one-page dashboard that Uvindu can read too."
+  },
+  {
+   "si": "Analysis එකේ අරමුණ දොස් කියන එක නෙවෙයි. ඊළඟ හොඳම පියවර හොයාගන්න එක.",
+   "en": "The point is not to blame anyone, but to find the next best step."
+  }
+ ],
+ "terms": [
+  {
+   "term": "KPI",
+   "si": "Business එකේ සෞඛ්‍යය පෙන්නන ප්‍රධාන ඉලක්කම",
+   "en": "Key performance indicator"
+  },
+  {
+   "term": "Gross margin",
+   "si": "Sales වලින් materials, labour අඩු කළාම ඉතුරු වෙන %",
+   "en": "What is left after materials and labour, as a %"
+  },
+  {
+   "term": "Receivables / debtors",
+   "si": "Customers ලා අපිට ගෙවන්න තියෙන සල්ලි",
+   "en": "Money customers owe us"
+  },
+  {
+   "term": "Trend",
+   "si": "මාස කීපයක් තිස්සේ ඉලක්කමක් යන දිශාව",
+   "en": "The direction a number moves over months"
+  },
+  {
+   "term": "“Our margin on lining jobs is lower, so we're reviewing the price.”",
+   "si": "ඉලක්කම් එක්ක තීරණයක් පැහැදිලි කරන හැටි",
+   "en": "Explaining a decision with numbers"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "Gross margin % හොයන්නේ කොහොමද?",
+    "en": "How do you find gross margin %?"
+   },
+   "o": [
+    {
+     "si": "(Sales − materials − labour) ÷ sales",
+     "en": "(Sales − materials − labour) ÷ sales"
+    },
+    {
+     "si": "Sales ÷ jobs ගාණ",
+     "en": "Sales ÷ number of jobs"
+    },
+    {
+     "si": "බැංකුවේ තියෙන සල්ලි",
+     "en": "Money in the bank"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "Job එකකින් ඇත්තටම ඉතුරු වෙන කොටස.",
+    "en": "What each job really leaves."
+   }
+  },
+  {
+   "q": {
+    "si": "ලාභ පොතේ තියෙනවා, ඒත් cash නෑ. මුලින්ම බලන්න ඕනේ මොකක්ද?",
+    "en": "Profit on paper, no cash. Check first?"
+   },
+   "o": [
+    {
+     "si": "ලැබෙන්න තියෙන සල්ලි සහ stock",
+     "en": "Money owed and stock"
+    },
+    {
+     "si": "Facebook likes",
+     "en": "Facebook likes"
+    },
+    {
+     "si": "කිසිම දෙයක් නෑ",
+     "en": "Nothing"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "සල්ලි හිර වෙන්නේ එතන.",
+    "en": "That is where cash gets stuck."
+   }
+  },
+  {
+   "q": {
+    "si": "SWOT එකේ 'Threats' කියන්නේ?",
+    "en": "What are 'Threats' in SWOT?"
+   },
+   "o": [
+    {
+     "si": "පිටතින් එන අවදානම්",
+     "en": "Risks from outside"
+    },
+    {
+     "si": "අපිට අඩු දේවල්",
+     "en": "What we lack"
+    },
+    {
+     "si": "අපි හොඳට කරන දේ",
+     "en": "What we do well"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "උදා: chemical මිල වැඩි වෙන එක.",
+    "en": "E.g. rising chemical prices."
+   }
+  },
+  {
+   "q": {
+    "si": "Analysis එකෙන් පස්සේ actions කීයක් ගන්න ඕනේ?",
+    "en": "How many actions after analysis?"
+   },
+   "o": [
+    {
+     "si": "එකක් දෙකක්",
+     "en": "One or two"
+    },
+    {
+     "si": "දහයක්",
+     "en": "Ten"
+    },
+    {
+     "si": "එකක්වත් නෑ",
+     "en": "None"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "ටිකක් ගත්තොත් තමයි ඒවා ඇත්තටම කරලා ඉවර වෙන්නේ.",
+    "en": "Few actions actually get done."
+   }
+  }
+ ],
+ "sources": []
+}

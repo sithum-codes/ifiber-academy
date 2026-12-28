@@ -1,0 +1,318 @@
+{
+ "id": "ow-5",
+ "skill": "ow",
+ "title": {
+  "si": "බැංකුවට යන්න කලින් ලෑස්ති වෙන හැටි",
+  "en": "Getting ready for the bank"
+ },
+ "intro": {
+  "si": "බැංකු meeting එක කියන්නේ විභාගයක් වගේ. Documents ටිකයි ඉලක්කම් ටිකයි කලින්ම ලෑස්ති කරගෙන ගියොත්, බයක් නැතුව කතා කරන්න පුළුවන්.",
+  "en": "A bank meeting is like an exam. Go with your documents and numbers ready and you can talk without fear."
+ },
+ "why": {
+  "si": "ලෑස්ති නැතුව ගියොත් ආයෙ ආයෙ යන්න වෙනවා, මාස ගාණක් යනවා, සමහර විට loan එක reject වෙනවා. ඒක ඊළඟ අයදුම්පතටත් බලපානවා.",
+  "en": "Going unprepared means repeat visits, months of delay, maybe a rejection that affects your next application."
+ },
+ "benefit": {
+  "si": "ඉක්මනට තීරණයක්, හොඳ පොලියක් ඉල්ලන්න ශක්තියක්, බැංකුවත් එක්ක දිගු කාලීන හොඳ සම්බන්ධයක්.",
+  "en": "A faster decision, the confidence to ask for a better rate, and a lasting relationship with the bank."
+ },
+ "story": [
+  {
+   "si": "එක අයිතිකරුවෙක් බැංකුවට යනවා. Manager accounts ඉල්ලනවා. එයා ළඟ තියෙන්නේ notebook එකක් විතරයි.",
+   "en": "An owner goes to the bank. The manager asks for accounts. He only has a notebook."
+  },
+  {
+   "si": "ඊළඟ මාස 3 එයා ඔක්කොම Zoho එකට දානවා, accountant කෙනෙක්ගෙන් accounts හදාගන්නවා, folder එකක් හදනවා.",
+   "en": "Over 3 months he puts everything in Zoho, gets accounts prepared by an accountant and builds a folder."
+  },
+  {
+   "si": "දෙවෙනි meeting එකට folder එකයි පිටු 2ක summary එකයි අරන් යනවා. Manager කියනවා 'මේ වගේ ලෑස්ති වෙලා එන අය අඩුයි' කියලා.",
+   "en": "He brings the folder and a 2-page summary. The manager says few people come this prepared."
+  }
+ ],
+ "slides": [
+  {
+   "art": "docs",
+   "h": {
+    "si": "සාමාන්‍යයෙන් ඉල්ලන documents",
+    "en": "Documents banks usually ask for"
+   },
+   "pts": [
+    {
+     "si": "Business registration (BR) සහ අයිතිකරුවන්ගේ NIC.",
+     "en": "Business registration (BR) and owners' NICs."
+    },
+    {
+     "si": "අවුරුදු 2–3ක financial statements. සමහර බැංකු audited accounts ඉල්ලනවා.",
+     "en": "2–3 years of financial statements; some banks want audited accounts."
+    },
+    {
+     "si": "මාස 6–12ක bank statements.",
+     "en": "6–12 months of bank statements."
+    },
+    {
+     "si": "Tax file number (TIN) සහ tax ගෙවපු සාක්ෂි.",
+     "en": "Tax file number (TIN) and proof of tax paid."
+    },
+    {
+     "si": "Business plan, cash flow forecast එක, loan එකෙන් ගන්න දේට quotation එකක්.",
+     "en": "Business plan, cash flow forecast, and a quotation for what the loan buys."
+    },
+    {
+     "si": "Collateral documents (ඉඩම් ඔප්පු, valuation report), POs හෝ customer contracts.",
+     "en": "Collateral papers (deeds, valuation report) and customer POs or contracts."
+    }
+   ]
+  },
+  {
+   "art": "warning",
+   "h": {
+    "si": "යන්න කලින් පිරිසිදු කරගන්න",
+    "en": "Clean up before you go"
+   },
+   "t": {
+    "si": "හිඟ EPF, tax, supplier ණය වගේ ප්‍රශ්න තියෙනවා නම් කලින්ම ගෙවන්න, නැත්නම් ගෙවීමේ plan එකක් ලිඛිතව හදාගන්න. බැංකුව කොහොමහරි මේවා දැනගන්නවා. හංගන එක තරම් ඉක්මනට විශ්වාසය නැති කරන දෙයක් තවත් නෑ. Business account එකෙන් පෞද්ගලික වියදම් ගෙවන එක නවත්තන්න.",
+    "en": "Settle arrears like EPF, tax or supplier debt first, or get a written payment plan. Banks find out, and hiding them destroys trust faster than anything. Stop paying personal bills from the business account."
+   }
+  },
+  {
+   "art": "questions",
+   "h": {
+    "si": "Manager අහන ප්‍රශ්න",
+    "en": "Questions the manager will ask"
+   },
+   "pts": [
+    {
+     "si": "සල්ලි මොකටද? (හරියටම: machine එක, මිල, quotation එක.)",
+     "en": "What is the money for? (Exactly: the machine, price, quotation.)"
+    },
+    {
+     "si": "ආපහු ගෙවන්නේ කොහොමද? (Cash flow එක, ඒ ගණන් පදනම් වෙන දේ.)",
+     "en": "How will you repay? (Cash flow and what it is based on.)"
+    },
+    {
+     "si": "ඔයාලගේම සල්ලි කීයක් දානවද?",
+     "en": "How much of your own money goes in?"
+    },
+    {
+     "si": "Sales අඩු වුණොත් මොකද කරන්නේ?",
+     "en": "What if sales fall?"
+    },
+    {
+     "si": "Security එක මොකක්ද?",
+     "en": "What is the security?"
+    }
+   ]
+  },
+  {
+   "art": "persona",
+   "h": {
+    "si": "Meeting එකේදී",
+    "en": "In the meeting"
+   },
+   "t": {
+    "si": "වෙලාවට යන්න. Business එක ගැන විනාඩි 2ක කෙටි හැඳින්වීමක් පුරුදු වෙලා යන්න. ඉලක්කම් කටපාඩම් කරනවට වඩා folder එකෙන් පෙන්නන්න. නොදන්න ප්‍රශ්නයකට 'ඒක check කරලා හෙට කියන්නම්' කියන්න. Offer එක ලිඛිතව ඉල්ලගන්න. ඒ වෙලාවෙම අත්සන් කරන්න එපා. ගෙදර ගිහින් හොඳට කියවලා, accountant ටත් පෙන්නලා තීරණය කරන්න.",
+    "en": "Arrive on time. Practise a 2-minute introduction. Show numbers from the folder rather than reciting them. If you don't know, say 'I'll check and tell you tomorrow.' Ask for the offer in writing; don't sign on the spot. Read it at home, show your accountant, then decide."
+   }
+  }
+ ],
+ "practical": {
+  "min": 25,
+  "title": {
+   "si": "බැංකු folder එක",
+   "en": "The bank folder"
+  },
+  "warn": {
+   "si": "Documents ලෑස්ති කරන එක විතරයි. Original documents ආරක්ෂිතව තියාගන්න.",
+   "en": "Just gathering papers. Keep originals safe."
+  },
+  "steps": [
+   {
+    "si": "උඩ ලිස්ට් එකේ තියෙන documents වලින් දැනට ළඟ තියෙන ඒවා ✓ කරන්න.",
+    "en": "Tick the documents from the list you already have."
+   },
+   {
+    "si": "නැති ඒවා ගන්න කාගෙන්ද, කවදටද කියලා ලියන්න.",
+    "en": "For missing ones, write who to get them from and by when."
+   },
+   {
+    "si": "Business එක ගැන විනාඩි 2ක හැඳින්වීමක් ලියලා, Uvindu ට කියලා පුරුදු වෙන්න.",
+    "en": "Write a 2-minute introduction and practise it on Uvindu."
+   },
+   {
+    "si": "Manager අහන ප්‍රශ්න 5ට කෙටි උත්තර ලියන්න.",
+    "en": "Write short answers to the 5 manager questions."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "Loan එකක් ඕන වෙන්න කලින්ම බැංකු manager කෙනෙක්ව අඳුරගන්න. හොඳ සම්බන්ධයක් එක දවසින් හැදෙන්නේ නෑ.",
+   "en": "Get to know a bank manager before you need a loan."
+  },
+  {
+   "si": "හැම ගනුදෙනුවක්ම business account එකෙන් කරන්න. Statements වලින් තමයි බැංකුව ඔයාගේ ඇත්ත business එක දකින්නේ.",
+   "en": "Run all business money through the business account. Statements show the bank your real business."
+  },
+  {
+   "si": "Cash වලින් ලැබෙන payments බැංකුවට දාන්න. නැත්නම් sales අඩුවට පේනවා.",
+   "en": "Deposit cash receipts; otherwise sales look smaller."
+  },
+  {
+   "si": "Collateral නැත්නම්, leasing සහ SME යෝජනා ක්‍රම ගැන අහන්න. ඒවාට සමහර විට ඉඩම් ඕන නෑ.",
+   "en": "With no collateral, ask about leasing and SME schemes; some don't need land."
+  },
+  {
+   "si": "Reject වුණොත් හේතුව ලිඛිතව අහගන්න. ඒක හදාගෙන ආයෙ යන්න පුළුවන්.",
+   "en": "If rejected, ask for the reason in writing, fix it and reapply."
+  },
+  {
+   "si": "Personal guarantee එකක් දෙන්න කලින් ඒකේ තේරුම හොඳට තේරුම් ගන්න. Business එක ගෙවන්නේ නැත්නම් ඔයා පෞද්ගලිකව ගෙවන්න වෙනවා.",
+   "en": "Understand a personal guarantee before giving it: you pay personally if the business can't."
+  },
+  {
+   "si": "ලොකු loan එකක් නම් accountant කෙනෙක්ව meeting එකට එක්කන් යන්න.",
+   "en": "For a large loan, bring your accountant to the meeting."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Financial statements",
+   "si": "P&L, balance sheet, cash flow statement",
+   "en": "Profit and loss, balance sheet, cash flow statement"
+  },
+  {
+   "term": "Audited accounts",
+   "si": "පිටත auditor කෙනෙක් පරීක්ෂා කරපු ගිණුම්",
+   "en": "Accounts checked by an outside auditor"
+  },
+  {
+   "term": "Personal guarantee",
+   "si": "Business එක ගෙවන්නේ නැත්නම් ඔයා පෞද්ගලිකව ගෙවනවා කියන පොරොන්දුව",
+   "en": "Your promise to pay personally if the business can't"
+  },
+  {
+   "term": "Offer letter / facility letter",
+   "si": "බැංකුව දෙන loan එකේ කොන්දේසි ලියපු ලියුම",
+   "en": "The bank's letter with the loan terms"
+  },
+  {
+   "term": "“Could we have the offer in writing so we can review it with our accountant?”",
+   "si": "Offer එක ලිඛිතව ඉල්ලන හැටි",
+   "en": "Asking for the offer in writing"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "Bank statements සාමාන්‍යයෙන් මාස කීයක?",
+    "en": "How many months of bank statements?"
+   },
+   "o": [
+    {
+     "si": "6–12",
+     "en": "6–12"
+    },
+    {
+     "si": "1",
+     "en": "1"
+    },
+    {
+     "si": "කිසිම එකක් නෑ",
+     "en": "None"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "Business එකේ cash flow එක පෙන්නන්න.",
+    "en": "To show the business cash flow."
+   }
+  },
+  {
+   "q": {
+    "si": "හිඟ EPF වගේ ප්‍රශ්නයක් තියෙනවා නම්?",
+    "en": "If you have arrears like EPF?"
+   },
+   "o": [
+    {
+     "si": "කලින්ම ගෙවනවා, නැත්නම් ලිඛිත ගෙවීමේ plan එකක්",
+     "en": "Settle first or get a written payment plan"
+    },
+    {
+     "si": "හංගනවා",
+     "en": "Hide it"
+    },
+    {
+     "si": "කිසිම දෙයක් නෑ",
+     "en": "Do nothing"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "හැංගුවොත් විශ්වාසය නැති වෙනවා.",
+    "en": "Hiding it destroys trust."
+   }
+  },
+  {
+   "q": {
+    "si": "Offer එක ලැබුණාම?",
+    "en": "When you get the offer?"
+   },
+   "o": [
+    {
+     "si": "ලිඛිතව අරන් ගෙදර ගිහින් කියවනවා",
+     "en": "Take it in writing and read it at home"
+    },
+    {
+     "si": "ඒ වෙලාවෙම අත්සන් කරනවා",
+     "en": "Sign on the spot"
+    },
+    {
+     "si": "කියවන්නේ නෑ",
+     "en": "Don't read it"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "Accountant ටත් පෙන්නන්න.",
+    "en": "Show your accountant too."
+   }
+  },
+  {
+   "q": {
+    "si": "Personal guarantee එකක් කියන්නේ?",
+    "en": "What is a personal guarantee?"
+   },
+   "o": [
+    {
+     "si": "Business එක ගෙවන්නේ නැත්නම් ඔයා පෞද්ගලිකව ගෙවනවා",
+     "en": "You pay personally if the business can't"
+    },
+    {
+     "si": "බැංකුව ඔයාට ගෙවනවා",
+     "en": "The bank pays you"
+    },
+    {
+     "si": "Insurance එකක්",
+     "en": "An insurance policy"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "අත්සන් කරන්න කලින් හොඳට තේරුම් ගන්න.",
+    "en": "Understand it before signing."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "CRIB: How you can obtain your own credit report",
+   "url": "https://www.crib.lk/en/how-you-can-obtain-your-own-credit-report"
+  },
+  {
+   "name": "Ministry of Finance: MSME loan schemes (FAQ)",
+   "url": "https://treasury.gov.lk/web/frequently-asked-questions/section/msme%20loans"
+  }
+ ]
+}

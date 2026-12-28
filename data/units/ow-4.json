@@ -1,0 +1,326 @@
+{
+ "id": "ow-4",
+ "skill": "ow",
+ "title": {
+  "si": "Bank loans: ඇයි ගන්නේ, කොහොමද ගන්නේ",
+  "en": "Banks and loans: why and how"
+ },
+ "intro": {
+  "si": "Loan එකක් කියන්නේ නරක දෙයක් නෙවෙයි, ඒත් නිදහසේ ලැබෙන සල්ලිත් නෙවෙයි. හරි දේට, හරි වර්ගයේ loan එකක් ගත්තොත් ඒක business එක ඉක්මනට ලොකු කරගන්න හොඳ tool එකක්.",
+  "en": "A loan is not bad, but it is not free money either. The right type, for the right thing, is a tool to grow faster."
+ },
+ "why": {
+  "si": "වැරදි දේකට loan එකක් ගත්තොත් (උදා: පාඩු වහන්න, ලාභ නොදෙන දේකට), ලාභයෙන් කොටසක් හැම මාසෙම installment එකට යනවා, business එකේ හුස්ම හිර වෙනවා.",
+  "en": "A loan for the wrong thing (like covering losses, or something that earns nothing) eats profit every month and chokes the business."
+ },
+ "benefit": {
+  "si": "Loan එකක් ගන්න කලින් ඒක ලාභ ගේනවද කියලා ගණන් හදන්න, බැංකුවේ ප්‍රශ්න තේරුම් අරන් උත්තර දෙන්න, හරි loan වර්ගය තෝරගන්න පුළුවන් වෙනවා.",
+  "en": "You can check whether a loan pays for itself, understand the bank's questions, and pick the right type."
+ },
+ "story": [
+  {
+   "si": "එක අයිතිකරුවෙක් workshop එකේ cash හිඟ නිසා අවුරුදු 5ක term loan එකක් අරන් ඒකෙන් පඩි ගෙවනවා. මාස 6කින් ආයෙත් cash නෑ, දැන් installment එකකුත් තියෙනවා.",
+   "en": "An owner takes a 5-year term loan to pay wages during a cash gap. Six months later cash is short again, and now there is an installment too."
+  },
+  {
+   "si": "Accountant කියනවා: කෙටි කාලීන cash හිඟයකට overdraft එකක් හරි. Term loan එකක් ගන්න ඕනේ සල්ලි හම්බ කරලා දෙන දේකට, උදා: output එක වැඩි කරන machine එකක්.",
+   "en": "The accountant explains: an overdraft suits a short cash gap. A term loan is for something that earns, like a machine that raises output."
+  },
+  {
+   "si": "ඊළඟ සැරේ එයා spray machine එකකට leasing එකක් ගන්නවා. ඒකෙන් වැඩ වේගය වැඩි වෙලා, installment එක ඒ වැඩි ලාභයෙන්ම ගෙවෙනවා.",
+   "en": "Next time he leases a spray machine. Output rises and the extra profit pays the installment."
+  }
+ ],
+ "slides": [
+  {
+   "art": "bank",
+   "h": {
+    "si": "ප්‍රධාන loan වර්ග 3",
+    "en": "Three main types"
+   },
+   "pts": [
+    {
+     "si": "**Overdraft:** current account එකෙන් limit එකක් දක්වා ඕන වෙලාවට ගන්න පුළුවන්. පොලී ගෙවන්නේ පාවිච්චි කරපු ගාණට විතරයි. කෙටි කාලීන cash හිඟයට.",
+     "en": "**Overdraft:** draw up to a limit on your current account when needed; pay interest only on what you use. For short cash gaps."
+    },
+    {
+     "si": "**Term loan:** එකපාරටම ලොකු ගාණක් අරන්, අවුරුදු කීපයක් තිස්සේ මාසික installments වලින් ගෙවනවා. ගොඩනැගිලි, expansion වලට.",
+     "en": "**Term loan:** a lump sum repaid monthly over years. For buildings and expansion."
+    },
+    {
+     "si": "**Leasing:** machine එකක් හරි vehicle එකක් හරි ගන්න. ඒ බඩුවම තමයි security එක. Lease එක ඉවර වෙනකම් අයිතිය leasing company එකට.",
+     "en": "**Leasing:** for a machine or vehicle; the item itself is the security. The leasing company owns it until you finish paying."
+    }
+   ]
+  },
+  {
+   "art": "dscr",
+   "h": {
+    "si": "Installment එක ගෙවන්න පුළුවන්ද?",
+    "en": "Can you afford the installment?"
+   },
+   "t": {
+    "si": "මාසෙට ඉතුරු වෙන cash ලාභය (පඩි, වියදම් ඔක්කොම ගෙවලා) installment එකට වඩා අඩුම ගාණේ 1.25 ගුණයක් වෙන්න ඕනේ. උදා: installment එක 100,000 නම්, ඉතුරු ලාභය 125,000ට වඩා තියෙන්න ඕනේ. බැංකුත් බලන්නේ මේ වගේ ratio එකක් (DSCR).",
+    "en": "Monthly cash profit (after all wages and costs) should be at least 1.25 times the installment. E.g. a 100,000 installment needs over 125,000 left. Banks check a similar ratio (DSCR)."
+   }
+  },
+  {
+   "art": "compare",
+   "h": {
+    "si": "පොලිය සහ කොන්දේසි හරියට තේරුම් ගන්න",
+    "en": "Understand rates and terms"
+   },
+   "pts": [
+    {
+     "si": "**Fixed rate:** loan කාලෙම පොලිය එකම ගාණයි. ඒ නිසා installment එක plan කරන්න ලේසියි.",
+     "en": "**Fixed rate:** the same rate all the way. Easy to plan."
+    },
+    {
+     "si": "**Floating rate:** market එක අනුව වෙනස් වෙනවා (උදා: AWPR + margin). පොලී වැඩි වුණොත් installment එකත් වැඩි වෙනවා.",
+     "en": "**Floating rate:** moves with the market (e.g. AWPR + margin). If rates rise, so does the installment."
+    },
+    {
+     "si": "Processing fee, insurance, early settlement fee වගේ අමතර ගාස්තු ඔක්කොම ලිඛිතව අහගන්න.",
+     "en": "Ask in writing for every extra charge: processing fee, insurance, early settlement fee."
+    },
+    {
+     "si": "බැංකු 2–3කින් offer ගන්න. පොලිය විතරක් නෙවෙයි, මුළු ගෙවන ගාණ සසඳන්න.",
+     "en": "Get offers from 2–3 banks and compare the total you will pay, not just the rate."
+    }
+   ]
+  },
+  {
+   "art": "warning",
+   "h": {
+    "si": "බැංකුව බලන 5 දේ",
+    "en": "Five things the bank looks at"
+   },
+   "pts": [
+    {
+     "si": "**Character:** ඔයාගේ ණය ගෙවපු ඉතිහාසය (CRIB report එක), විශ්වාසය.",
+     "en": "**Character:** your repayment history (CRIB report) and trust."
+    },
+    {
+     "si": "**Capacity:** business එකේ cash flow එකෙන් installment එක ගෙවන්න පුළුවන්ද.",
+     "en": "**Capacity:** can the cash flow pay the installment."
+    },
+    {
+     "si": "**Capital:** අයිතිකරුවෝ තමන්ගේ සල්ලි කොච්චර දාලා තියෙනවද.",
+     "en": "**Capital:** how much of their own money the owners have put in."
+    },
+    {
+     "si": "**Collateral:** ගෙවන්න බැරි වුණොත් බැංකුවට ගන්න පුළුවන් security එක (ඉඩම, machine, fixed deposit).",
+     "en": "**Collateral:** security the bank can take if you can't pay (land, machine, deposit)."
+    },
+    {
+     "si": "**Conditions:** loan එක මොකටද, industry එකේ තත්ත්වය.",
+     "en": "**Conditions:** what the loan is for and the state of the industry."
+    }
+   ]
+  }
+ ],
+ "practical": {
+  "min": 20,
+  "title": {
+   "si": "Loan එකක් ලාභ ගේනවද?",
+   "en": "Does this loan pay for itself?"
+  },
+  "warn": {
+   "si": "ගණන් හදන එක විතරයි. කිසිම බැංකුවකට අයදුම් කරන්න ඕන නෑ.",
+   "en": "Numbers only. No need to apply anywhere."
+  },
+  "steps": [
+   {
+    "si": "ගන්න හිතන දේ (machine, ගොඩනැගිල්ල) සහ ඒකේ මිල ලියන්න.",
+    "en": "Write what you'd buy (machine, building) and its price."
+   },
+   {
+    "si": "ඒකෙන් මාසෙට වැඩි වෙන ලාභය කීයද කියලා ගණන් හදන්න.",
+    "en": "Estimate the extra profit it brings each month."
+   },
+   {
+    "si": "බැංකුවක online loan calculator එකකින් මාසික installment එක හොයන්න.",
+    "en": "Find the monthly installment with a bank's online loan calculator."
+   },
+   {
+    "si": "වැඩි වෙන ලාභය installment එකෙන් අඩුම ගාණේ 1.25 ගුණයක් තියෙනවද? ඔව් නම් විතරක් ඉස්සරහට යන්න.",
+    "en": "Is the extra profit at least 1.25× the installment? Go ahead only if yes."
+   }
+  ],
+  "log": [
+   "Item",
+   "Price",
+   "Extra profit/month",
+   "Installment"
+  ]
+ },
+ "tips": [
+  {
+   "si": "පාඩුවක් වහන්න, නැත්නම් පරණ ණයක් ගෙවන්න loan ගන්න එපා. ඒක ප්‍රශ්නේ පස්සට දානවා විතරයි.",
+   "en": "Don't borrow to cover losses or pay old debt. It only delays the problem."
+  },
+  {
+   "si": "කෙටි කාලීන අවශ්‍යතාවයකට කෙටි කාලීන ණයක්, දිගු කාලීන දේකට දිගු කාලීන ණයක්.",
+   "en": "Short-term need, short-term loan. Long-term asset, long-term loan."
+  },
+  {
+   "si": "Loan එක ගන්න කලින්ම ඔයාගේ CRIB report එක අරන් බලන්න. වැරදි තියෙනවා නම් කලින්ම හදාගන්න.",
+   "en": "Get your CRIB report before applying and fix any errors first."
+  },
+  {
+   "si": "Installment ගෙවන දවස cash එන දවසට ගැලපෙන්න හදාගන්න (උදා: customer payments එන සතියට පස්සේ).",
+   "en": "Set the installment date after cash usually comes in."
+  },
+  {
+   "si": "Installment එකක්වත් පරක්කු කරන්න එපා. ඒක CRIB එකේ සටහන් වෙනවා, ඊළඟ loan එකට බලපානවා.",
+   "en": "Never miss an installment. It goes on CRIB and affects your next loan."
+  },
+  {
+   "si": "ණය ගන්න ඕනේ රෑට හිත නිදහසේ නිදාගන්න පුළුවන් ගාණකට විතරයි.",
+   "en": "Borrow only what still lets you sleep at night."
+  },
+  {
+   "si": "SME වලට තියෙන අඩු පොලී යෝජනා ක්‍රම ගැන ඔයාගේ බැංකුවෙන් අහන්න. ඒවා වෙලාවෙන් වෙලාවට වෙනස් වෙනවා.",
+   "en": "Ask your bank about low-rate SME schemes; they change from time to time."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Principal",
+   "si": "ණයට ගත්ත මුල් ගාණ",
+   "en": "The amount borrowed"
+  },
+  {
+   "term": "Installment / EMI",
+   "si": "මාසෙට ගෙවන ගාණ (පොලියයි මුල් ගාණෙන් කොටසකුයි)",
+   "en": "The monthly payment (interest plus part of the principal)"
+  },
+  {
+   "term": "Collateral / security",
+   "si": "ගෙවන්න බැරි වුණොත් බැංකුවට ගන්න පුළුවන් දේ",
+   "en": "What the bank can take if you can't repay"
+  },
+  {
+   "term": "CRIB report",
+   "si": "ඔයාගේ ණය ගෙවපු ඉතිහාසය පෙන්නන report එක",
+   "en": "The report of your credit history"
+  },
+  {
+   "term": "“We need this loan to buy a machine that raises our monthly output.”",
+   "si": "බැංකුවට loan එකේ අරමුණ කියන හැටි",
+   "en": "Telling the bank what the loan is for"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "කෙටි කාලීන cash හිඟයකට හොඳම එක?",
+    "en": "Best for a short cash gap?"
+   },
+   "o": [
+    {
+     "si": "Overdraft",
+     "en": "Overdraft"
+    },
+    {
+     "si": "අවුරුදු 5ක term loan",
+     "en": "5-year term loan"
+    },
+    {
+     "si": "Leasing",
+     "en": "Leasing"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "පොලී ගෙවන්නේ පාවිච්චි කරපු ගාණට විතරයි.",
+    "en": "You pay interest only on what you use."
+   }
+  },
+  {
+   "q": {
+    "si": "Installment එක 100,000 නම් ඉතුරු ලාභය අඩුම ගාණේ කීයක් තියෙන්න ඕනේ?",
+    "en": "Installment 100,000: profit left should be at least?"
+   },
+   "o": [
+    {
+     "si": "125,000",
+     "en": "125,000"
+    },
+    {
+     "si": "100,000",
+     "en": "100,000"
+    },
+    {
+     "si": "50,000",
+     "en": "50,000"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "අඩුම ගාණේ 1.25 ගුණයක් ඕනේ.",
+    "en": "At least 1.25 times."
+   }
+  },
+  {
+   "q": {
+    "si": "Floating rate එකේ අවදානම මොකක්ද?",
+    "en": "The risk with a floating rate?"
+   },
+   "o": [
+    {
+     "si": "පොලී වැඩි වුණොත් installment එක වැඩි වෙනවා",
+     "en": "If rates rise, the installment rises"
+    },
+    {
+     "si": "කිසිම අවදානමක් නෑ",
+     "en": "No risk"
+    },
+    {
+     "si": "Loan එක අඩු වෙනවා",
+     "en": "The loan shrinks"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "Market එක අනුව වෙනස් වෙනවා.",
+    "en": "It moves with the market."
+   }
+  },
+  {
+   "q": {
+    "si": "CRIB report එක පෙන්නන්නේ?",
+    "en": "What does a CRIB report show?"
+   },
+   "o": [
+    {
+     "si": "ණය ගෙවපු ඉතිහාසය",
+     "en": "Your credit history"
+    },
+    {
+     "si": "Sales ගාණ",
+     "en": "Your sales"
+    },
+    {
+     "si": "Staff ගාණ",
+     "en": "Staff numbers"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "බැංකුව මුලින්ම බලන දෙයක්.",
+    "en": "One of the first things a bank checks."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "CRIB: How you can obtain your own credit report",
+   "url": "https://www.crib.lk/en/how-you-can-obtain-your-own-credit-report"
+  },
+  {
+   "name": "Ministry of Finance: MSME loan schemes (FAQ)",
+   "url": "https://treasury.gov.lk/web/frequently-asked-questions/section/msme%20loans"
+  }
+ ]
+}
