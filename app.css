@@ -70,3 +70,4 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px;bord
 .note{font-size:13px;color:var(--mut)}
 .msg{font-size:14px;margin-top:6px}
 @media(prefers-reduced-motion:no-preference){.bob{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-5px)}}}
+.slide.tip{background:var(--nv);color:#fff}.slide.tip .art{color:#fff}

@@ -218,6 +218,10 @@
    }
   }
  ],
+ "tip": {
+  "si": "පාටින් resin වෙන් කරන්න: GP එකට තැඹිලි bucket, ISO එකට නිල් bucket. Drum මූඩියේ සහ bucket එකේ paint marker එකෙන් GP / ISO ලියන්න. එතකොට කවදාවත් GP resin වතුර tank job එකකට යන්නේ නෑ.",
+  "en": "Colour-code your resins: orange buckets for GP, blue for ISO. Write GP or ISO on the drum lid and bucket with a paint marker. Then GP never ends up in a water tank job."
+ },
  "sources": [
   {
    "name": "Scott Bader: polyester resins guide",

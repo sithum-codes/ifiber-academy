@@ -3,7 +3,7 @@
 // Progress: localStorage, with optional sync to a private GitHub gist.
 {
 const T = {
- si: {tabToday:'අද', tabSkills:'Skills', tabSettings:'Settings', today:'අද පාඩම', start:'පාඩම පටන් ගන්න · පැය 1', lesson:'පාඩම', practical:'Practical', quiz:'Quiz', notes:'සටහන්', min:'min', optional:'විකල්ප', optNote:'Practical එක අනිවාර්ය නෑ. Unit එක ඉවර වෙන්නේ quiz එකෙන්. Workshop එකට යන්න පුළුවන් දවසක කරන්න.', skip:'දැන් skip කරලා quiz එකට →',
+ si: {tabToday:'අද', tabSkills:'Skills', tabSettings:'Settings', today:'අද පාඩම', start:'පාඩම පටන් ගන්න · පැය 1', lesson:'පාඩම', practical:'Practical', quiz:'Quiz', notes:'සටහන්', min:'min', optional:'විකල්ප', proTip:'Pro tip: අදම කරන්න', optNote:'Practical එක අනිවාර්ය නෑ. Unit එක ඉවර වෙන්නේ quiz එකෙන්. Workshop එකට යන්න පුළුවන් දවසක කරන්න.', skip:'දැන් skip කරලා quiz එකට →',
   thisWeek:'ඊළඟ පාඩම්', mySkills:'මගේ skills', whole:'මුළු පාඨමාලාව', units:'units', done:'ඉවරයි', next:'ඊළඟට', soon:'ළඟදීම', back:'← ආපසු', prev:'← පෙර', nxt:'ඊළඟ →',
   swipe:'පැත්තට swipe කරන්න', toPrac:'Practical එකට →', toQuiz:'Quiz එකට →', pass:'4 න් 3 ක් හරි නම් unit එක ඉවරයි.', right:'හරි! ', wrong:'නැහැ. ',
   passed:'Unit එක ඉවරයි. හොඳයි!', failed:'තව පොඩ්ඩයි. ආයෙ උත්සාහ කරන්න.', again:'නැවත කරන්න', toSkills:'Skills බලන්න', sources:'මූලාශ්‍ර',
@@ -14,7 +14,7 @@ const T = {
   token:'GitHub token', saveSync:'Save කරලා sync කරන්න', syncNow:'දැන් sync කරන්න', forget:'Token එක අයින් කරන්න', synced:'Sync වුණා', syncFail:'Sync වුණේ නෑ', noTok:'Token එකක් නෑ',
   backup:'Backup', copy:'Copy', download:'Download', copied:'Copy වුණා', imp:'Backup එකක් paste කරලා Import කරන්න', import:'Import', imported:'Import වුණා', badJson:'මේක backup එකක් නෙවෙයි',
   notCert:'මෙය iFiber ඇතුළත ඉගෙනුම් app එකක්. පිළිගත් (accredited) certificate එකක් නොවේ.'},
- en: {tabToday:'Today', tabSkills:'Skills', tabSettings:'Settings', today:"Today's lesson", start:'Start lesson · 1 hour', lesson:'Lesson', practical:'Practical', quiz:'Quiz', notes:'Notes', min:'min', optional:'optional', optNote:'The practical is optional. The quiz finishes the unit. Do it on a day you are at the workshop.', skip:'Skip for now, to the quiz →',
+ en: {tabToday:'Today', tabSkills:'Skills', tabSettings:'Settings', today:"Today's lesson", start:'Start lesson · 1 hour', lesson:'Lesson', practical:'Practical', quiz:'Quiz', notes:'Notes', min:'min', optional:'optional', proTip:'Pro tip: try it today', optNote:'The practical is optional. The quiz finishes the unit. Do it on a day you are at the workshop.', skip:'Skip for now, to the quiz →',
   thisWeek:'Coming up', mySkills:'My skills', whole:'Whole course', units:'units', done:'Done', next:'Next', soon:'Soon', back:'← Back', prev:'← Back', nxt:'Next →',
   swipe:'Swipe sideways', toPrac:'To the practical →', toQuiz:'To the quiz →', pass:'3 of 4 right finishes the unit.', right:'Right! ', wrong:'Not quite. ',
   passed:'Unit done. Well done!', failed:'Nearly. Try again.', again:'Try again', toSkills:'See skills', sources:'Sources',
@@ -72,7 +72,7 @@ function vToday(){
  let h = '';
  if(nx){
   h += '<div class="hero"><div><h2>' + esc(tx('today')) + '</h2><p>' + esc(L(nx.s.title)) + ' · Unit ' + (nx.s.units.indexOf(nx.u) + 1) + '<br><b style="color:#fff">' + esc(L(nx.u.title)) + '</b></p></div><div class="bob">' + ART.drop + '</div></div>';
-  h += '<div class="plan"><div><b>15</b>' + esc(tx('min') + ' ' + tx('lesson')) + '</div><div><b>25</b>' + esc(tx('min') + ' ' + tx('practical')) + '</div><div><b>10</b>' + esc(tx('min') + ' ' + tx('quiz')) + '</div><div><b>10</b>' + esc(tx('min') + ' ' + tx('notes')) + '</div></div>';
+  h += '<div class="plan"><div><b>15</b>' + esc(tx('min') + ' ' + tx('lesson')) + '</div><div><b>25</b>' + esc(tx('min') + ' ' + tx('practical') + ' (' + tx('optional') + ')') + '</div><div><b>10</b>' + esc(tx('min') + ' ' + tx('quiz')) + '</div><div><b>10</b>' + esc(tx('min') + ' ' + tx('notes')) + '</div></div>';
   h += '<button class="btn" type="button" data-go="unit-' + nx.u.id + '">' + esc(tx('start')) + '</button>';
  } else h += '<div class="hero"><div><h2>' + esc(tx('today')) + '</h2><p>' + esc(tx('allDone')) + '</p></div><div>' + ART.drop + '</div></div>';
  const all = []; SK.skills.forEach(s => s.units.forEach((u, i) => all.push([u, s, i])));
@@ -106,8 +106,9 @@ function drawUnit(){
  if(stage === 0) lessonView(); else if(stage === 1) pracView(); else quizView();
 }
 function lessonView(){
- const sl = U.slides.map(s => '<div class="slide"><h2>' + esc(L(s.h)) + '</h2><div class="art">' + (ART[s.art] || '') + '</div>' + (s.t ? '<p>' + fmt(L(s.t)) + '</p>' : '') + (s.pts ? '<ul>' + s.pts.map(p => '<li>' + fmt(L(p)) + '</li>').join('') + '</ul>' : '') + (s.widget === 'mekp' ? mekpHTML() : '') + '</div>').join('');
- main.innerHTML = head() + '<p style="color:var(--mut);margin:0 0 8px">' + fmt(L(U.intro)) + '<br><small>' + esc(tx('swipe')) + '</small></p><div class="deck" id="deck">' + sl + '</div><div class="dots" id="dots">' + U.slides.map(() => '<i></i>').join('') + '</div><div class="row2"><button class="btn ghost" type="button" id="pv">' + esc(tx('prev')) + '</button><button class="btn" type="button" id="nx">' + esc(tx('nxt')) + '</button></div>';
+ const all = U.tip ? U.slides.concat([{art:'tip', h:{si:tx('proTip'), en:tx('proTip')}, t:U.tip, tipS:true}]) : U.slides;
+ const sl = all.map(s => '<div class="slide' + (s.tipS ? ' tip' : '') + '"><h2>' + esc(L(s.h)) + '</h2><div class="art">' + (ART[s.art] || '') + '</div>' + (s.t ? '<p>' + fmt(L(s.t)) + '</p>' : '') + (s.pts ? '<ul>' + s.pts.map(p => '<li>' + fmt(L(p)) + '</li>').join('') + '</ul>' : '') + (s.widget === 'mekp' ? mekpHTML() : '') + '</div>').join('');
+ main.innerHTML = head() + '<p style="color:var(--mut);margin:0 0 8px">' + fmt(L(U.intro)) + '<br><small>' + esc(tx('swipe')) + '</small></p><div class="deck" id="deck">' + sl + '</div><div class="dots" id="dots">' + all.map(() => '<i></i>').join('') + '</div><div class="row2"><button class="btn ghost" type="button" id="pv">' + esc(tx('prev')) + '</button><button class="btn" type="button" id="nx">' + esc(tx('nxt')) + '</button></div>';
  const deck = $('#deck'), sls = [...deck.children], dots = [...$('#dots').children]; let cur = 0;
  const mark = () => dots.forEach((d, i) => d.classList.toggle('on', i === cur));
  const io = new IntersectionObserver(es => es.forEach(en => {if(en.isIntersecting){cur = sls.indexOf(en.target); mark(); $('#nx').textContent = cur === sls.length - 1 ? tx('toPrac') : tx('nxt')}}), {root:deck, threshold:.6});

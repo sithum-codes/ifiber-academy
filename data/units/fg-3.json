@@ -222,6 +222,10 @@
    }
   }
  ],
+ "tip": {
+  "si": "Mixing තැන බිත්තියේ dose chart එකක් අලවන්න: resin 0.5 / 1 / 2 / 5 kg ට 1%, 1.5%, 2% MEKP ග්‍රෑම් ගණන. රස්නෙ දවාලට MEKP අඩු කරනවට වඩා පොඩි batches වැඩි වාර ගණනක් කලවම් කරන්න.",
+  "en": "Stick a dose chart on the wall by the mixing spot: grams of MEKP at 1%, 1.5% and 2% for 0.5, 1, 2 and 5 kg of resin. On hot afternoons, mix smaller batches more often rather than cutting MEKP too far."
+ },
  "sources": [
   {
    "name": "Easy Composites: GP polyester resin data sheet",

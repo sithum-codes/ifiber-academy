@@ -243,6 +243,10 @@
    }
   }
  ],
+ "tip": {
+  "si": "MEKP දාන්න 'බෝතලේ මූඩියක්' කියලා ඇහෙන් මනින්න එපා. Workshop එකේ එක plastic syringe එකක් හෝ dispenser එකක් MEKP වලට විතරක් වෙන් කරලා, එයට label එකක් ගහන්න. හැමෝම එකම මිම්මෙන් මනිනකොට ගුණය හැමදාම එක වගේ.",
+  "en": "Never measure MEKP by eye as 'a cap full'. Keep one plastic syringe or dispenser for MEKP only, labelled. When everyone measures the same way, quality is the same every day."
+ },
  "sources": [
   {
    "name": "American Chemistry Council: MEKP safety summary",
