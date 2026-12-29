@@ -1,0 +1,296 @@
+{
+ "id": "ow-3",
+ "skill": "ow",
+ "title": {
+  "si": "Business plan එකක් ලියන හැටි",
+  "en": "Writing a business plan"
+ },
+ "intro": {
+  "si": "Business plan එක කියන්නේ ලස්සන පොතක් නෙවෙයි. අපි කොහෙද යන්නේ, කොහොමද යන්නේ, ඒකට සල්ලි කීයක් ඕනද කියලා පිටු කීපයකින් පැහැදිලිව කියන map එකක්.",
+  "en": "A business plan is not a fancy book. It is a short map that says where you are going, how, and how much money it needs."
+ },
+ "why": {
+  "si": "Plan එකක් නැතුව පේන පේන හැම අවස්ථාවක් පස්සෙම දුවනකොට, කාලයයි සල්ලියි විසිරිලා යනවා. බැංකුවක්, investor කෙනෙක්, partner කෙනෙක් මුලින්ම ඉල්ලන්නෙත් මේක.",
+  "en": "Without a plan you chase every chance and scatter time and money. A bank, investor or partner asks for it first."
+ },
+ "benefit": {
+  "si": "ඔයාටයි Uvindu ටයි එකම ඉලක්කයක් පේනවා, තීරණ ගන්න ලේසියි, බැංකුවට ගියාම විශ්වාසයෙන් කතා කරන්න පුළුවන්, අවුරුද්ද අන්තිමට කොච්චර දුර ආවද කියලා මනින්නත් පුළුවන්.",
+  "en": "You and Uvindu see the same goal, decisions get easier, you talk to the bank with confidence, and at year end you can measure how far you came."
+ },
+ "story": [
+  {
+   "si": "Partners දෙන්නෙක් බැංකුවට ගිහින් loan එකක් ඉල්ලනවා. Manager අහනවා: 'සල්ලි මොකටද? ආපහු ගෙවන්නේ කොහොමද?' උත්තර පැහැදිලි නෑ.",
+   "en": "Two partners ask a bank for a loan. The manager asks: 'What is the money for? How will you repay?' The answers are vague."
+  },
+  {
+   "si": "එයාලා ආපහු ගිහින් පිටු 8ක plan එකක් ලියාගෙන එනවා: market එක, මිල, මාසික cash flow, loan එකෙන් ගන්න machine එක, ඒකෙන් වැඩි වෙන output එක.",
+   "en": "They come back with an 8-page plan: the market, prices, monthly cash flow, the machine the loan buys and the extra output it gives."
+  },
+  {
+   "si": "දෙවෙනි meeting එක පැය බාගයකින් ඉවරයි. Manager කියනවා file එක credit committee එකට යවනවා කියලා.",
+   "en": "The second meeting takes half an hour. The manager sends the file to the credit committee."
+  }
+ ],
+ "slides": [
+  {
+   "art": "bplan",
+   "h": {
+    "si": "හොඳ plan එකක කොටස් 6",
+    "en": "Six parts of a good plan"
+   },
+   "pts": [
+    {
+     "si": "**Summary:** එක පිටුවක්. අපි කවුද, මොනවද කරන්නේ, ඉලක්කය, ඕන සල්ලි. මේක අන්තිමට ලියන්න.",
+     "en": "**Summary:** one page. Who we are, what we do, the goal, the money needed. Write it last."
+    },
+    {
+     "si": "**Market සහ customers:** කවුද ගන්නේ, ඇයි අපෙන් ගන්නේ, competitors කවුද.",
+     "en": "**Market and customers:** who buys, why from us, who competes."
+    },
+    {
+     "si": "**Products සහ මිල:** ප්‍රධාන products, මිල තීරණය කරන හැටි, margin.",
+     "en": "**Products and prices:** main products, how prices are set, margin."
+    },
+    {
+     "si": "**Operations සහ team:** workshop එක, machines, කවුද මොනවා කරන්නේ.",
+     "en": "**Operations and team:** the workshop, machines, who does what."
+    },
+    {
+     "si": "**සල්ලි:** අවුරුදු 3ක sales, වියදම්, ලාභය, මාසික cash flow, ඕන loan එක.",
+     "en": "**Money:** 3 years of sales, costs, profit, monthly cash flow, the loan needed."
+    },
+    {
+     "si": "**Risks:** මොනවා වැරදෙන්න පුළුවන්ද, එහෙම වුණොත් plan B එක මොකක්ද.",
+     "en": "**Risks:** what could go wrong and the plan B."
+    }
+   ]
+  },
+  {
+   "art": "target",
+   "h": {
+    "si": "ඉලක්ක SMART වෙන්න ඕනේ",
+    "en": "Goals must be SMART"
+   },
+   "t": {
+    "si": "'Business එක ලොකු කරනවා' කියන එක ඉලක්කයක් නෙවෙයි. 'ලබන අවුරුද්දේ දෙසැම්බර් වෙනකොට lining jobs වලින් මාසික sales දෙගුණ කරනවා' කියන එක ඉලක්කයක්. ඒක specific, මනින්න පුළුවන්, කරන්න පුළුවන්, අපිට අදාළයි, deadline එකකුත් තියෙනවා.",
+    "en": "'Grow the business' is not a goal. 'Double monthly lining sales by next December' is: specific, measurable, achievable, relevant and dated."
+   }
+  },
+  {
+   "art": "dscr",
+   "h": {
+    "si": "ඉලක්කම් අවංක වෙන්න ඕනේ",
+    "en": "Keep the numbers honest"
+   },
+   "t": {
+    "si": "Sales ගණන් හදන්න ඇත්තටම එන enquiries ගාණයි conversion rate එකයි පදනම් කරගන්න. වියදම් වලට අයිතිකරුවන්ගේ පඩි, EPF, tax, loan installment ඔක්කොම දාන්න. හොඳ, සාමාන්‍ය, නරක කියලා විකල්ප 3ක් හදන්න. නරක එකේදීත් loan එක ගෙවන්න පුළුවන්ද කියලා බලන්න.",
+    "en": "Base sales on real enquiries and conversion rate. Include owner salaries, EPF, tax and loan installments in costs. Make 3 cases: good, normal, bad. Check you can still repay in the bad case."
+   }
+  },
+  {
+   "art": "calendar",
+   "h": {
+    "si": "Plan එක දිගටම පාවිච්චි කරන්න",
+    "en": "Keep the plan alive"
+   },
+   "t": {
+    "si": "Plan එක ලියලා අල්මාරියට දාන්න එපා. අවුරුද්දේ ඉලක්කය quarters 4කට බෙදන්න, හැම quarter එකේ ඉලක්කයම මාස වලට බෙදන්න. මාසෙට සැරයක් ඇත්ත ඉලක්කම් plan එකත් එක්ක සසඳන්න. ලොකු වෙනසක් ආවොත් plan එක update කරන්න.",
+    "en": "Don't file the plan away. Split the year goal into 4 quarters and each quarter into months. Compare actual numbers to the plan monthly, and update it when something big changes."
+   }
+  }
+ ],
+ "practical": {
+  "min": 30,
+  "title": {
+   "si": "එක පිටුවේ plan එක",
+   "en": "The one-page plan"
+  },
+  "warn": {
+   "si": "මුලින්ම එක පිටුවක් ලියන්න. සම්පූර්ණ plan එක පස්සේ.",
+   "en": "Write one page first. The full plan comes later."
+  },
+  "steps": [
+   {
+    "si": "අවුරුදු 3කින් iFiber කොහෙද ඉන්න ඕනේ කියලා වාක්‍ය 2–3කින් ලියන්න.",
+    "en": "Write in 2–3 sentences where iFiber should be in 3 years."
+   },
+   {
+    "si": "ලබන අවුරුද්දට SMART ඉලක්ක 3ක් ලියන්න.",
+    "en": "Write 3 SMART goals for next year."
+   },
+   {
+    "si": "ඒ හැම ඉලක්කයකටම ප්‍රධාන actions 3ක් සහ ඒවා බාරගන්නේ කවුද කියලා ලියන්න.",
+    "en": "For each goal write 3 main actions and who owns them."
+   },
+   {
+    "si": "ඕන සල්ලි කීයද, ඒක එන්නේ කොහෙන්ද (ලාභය, loan, partner) කියලා ලියන්න.",
+    "en": "Write how much money it needs and where it comes from (profit, loan, partner)."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "Summary එක අන්තිමට ලියන්න. එතකොට තමයි ඔයාට මුළු plan එකම පැහැදිලි.",
+   "en": "Write the summary last, when the whole plan is clear."
+  },
+  {
+   "si": "ලස්සන වචන වලට වඩා diagrams, tables සහ ඉලක්කම් වැඩියෙන් දාන්න.",
+   "en": "Use more diagrams, tables and numbers than fancy words."
+  },
+  {
+   "si": "Customers ලාගෙන් ලැබුණු POs, letters, photos appendix එකට දාන්න. ඒවා විශ්වාසය වැඩි කරනවා.",
+   "en": "Put customer POs, letters and photos in the appendix. They build trust."
+  },
+  {
+   "si": "බැංකුවට දෙන plan එකේයි ඔයා වැඩට පාවිච්චි කරන plan එකේයි තියෙන්න ඕනේ එකම ඉලක්කම්. වෙනස් ඉලක්කම් දෙකක් තියාගන්න එපා.",
+   "en": "The bank plan and your working plan must use the same numbers."
+  },
+  {
+   "si": "ඔයා දන්නේ නැති දේවල් පැහැදිලිව 'assumption' කියලා ලියන්න.",
+   "en": "Mark what you don't know clearly as an 'assumption'."
+  },
+  {
+   "si": "Plan එක Uvindu එක්ක එකට ලියන්න. එතකොට ඒක දෙන්නගෙම plan එකක් වෙනවා.",
+   "en": "Write it with Uvindu so it is a plan you both own."
+  },
+  {
+   "si": "අවුරුදු 3කට එහා ගණන් විස්තරාත්මකව හදන්න යන්න එපා. ඒවා අනුමාන විතරයි.",
+   "en": "Don't detail numbers beyond 3 years; they are only guesses."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Executive summary",
+   "si": "මුළු plan එකම පිටුවකට සාරාංශ කරපු කොටස",
+   "en": "The one-page summary of the plan"
+  },
+  {
+   "term": "Projection / forecast",
+   "si": "ඉස්සරහට එන sales, වියදම් ගැන ගණන් බලපු අනුමානය",
+   "en": "An estimate of future sales and costs"
+  },
+  {
+   "term": "Assumption",
+   "si": "Plan එක හදන්න පදනම් කරගත්ත, තවම තහවුරු නැති දෙයක්",
+   "en": "Something the plan relies on that isn't proven yet"
+  },
+  {
+   "term": "Milestone",
+   "si": "යන ගමනේ නියමිත දවසකට ළඟා වෙන්න ඕනේ ප්‍රධාන තැනක්",
+   "en": "A dated checkpoint on the way"
+  },
+  {
+   "term": "“Our plan is to grow lining work while keeping moulds as a steady base.”",
+   "si": "Plan එක එක වාක්‍යෙකින් කියන හැටි",
+   "en": "Saying the plan in one line"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "Summary එක ලියන්නේ කවදද?",
+    "en": "When do you write the summary?"
+   },
+   "o": [
+    {
+     "si": "අන්තිමට",
+     "en": "Last"
+    },
+    {
+     "si": "මුලින්ම",
+     "en": "First"
+    },
+    {
+     "si": "කවදාවත් නෑ",
+     "en": "Never"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "මුළු plan එකම පැහැදිලි වුණාට පස්සේ.",
+    "en": "Once the whole plan is clear."
+   }
+  },
+  {
+   "q": {
+    "si": "මේවායින් SMART ඉලක්කයක් මොකක්ද?",
+    "en": "Which is a SMART goal?"
+   },
+   "o": [
+    {
+     "si": "ලබන දෙසැම්බර් වෙනකොට lining sales දෙගුණ කරනවා",
+     "en": "Double lining sales by next December"
+    },
+    {
+     "si": "Business එක ලොකු කරනවා",
+     "en": "Grow the business"
+    },
+    {
+     "si": "හොඳට වැඩ කරනවා",
+     "en": "Work hard"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "මනින්න පුළුවන්, deadline එකකුත් තියෙනවා.",
+    "en": "Measurable and dated."
+   }
+  },
+  {
+   "q": {
+    "si": "Plan එකේ විකල්ප කීයක් හදන්න ඕනේ?",
+    "en": "How many cases should the plan show?"
+   },
+   "o": [
+    {
+     "si": "හොඳ, සාමාන්‍ය, නරක කියලා 3ක්",
+     "en": "3: good, normal, bad"
+    },
+    {
+     "si": "හොඳම එක විතරයි",
+     "en": "Only the best"
+    },
+    {
+     "si": "එකක්වත් නෑ",
+     "en": "None"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "නරක එකේදීත් ගෙවන්න පුළුවන්ද බලන්න.",
+    "en": "Check you can repay in the bad case."
+   }
+  },
+  {
+   "q": {
+    "si": "Plan එක ලිව්වට පස්සේ?",
+    "en": "After writing the plan?"
+   },
+   "o": [
+    {
+     "si": "මාසෙට සැරයක් ඇත්ත ඉලක්කම් එක්ක සසඳනවා",
+     "en": "Compare it with actual numbers monthly"
+    },
+    {
+     "si": "අල්මාරියට දානවා",
+     "en": "File it away"
+    },
+    {
+     "si": "ආයෙ බලන්නේ නෑ",
+     "en": "Never look again"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "එහෙම කළොත් තමයි plan එක වැඩක් වෙන්නේ.",
+    "en": "That keeps it alive."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "Ministry of Finance: MSME loan schemes (FAQ)",
+   "url": "https://treasury.gov.lk/web/frequently-asked-questions/section/msme%20loans"
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "id": "pp-3",
+ "skill": "pp",
+ "title": {
+  "si": "පඩි තීරණය කරන හැටි",
+  "en": "Setting salaries"
+ },
+ "intro": {
+  "si": "සාධාරණ, පැහැදිලි පඩි ක්‍රමයක් තිබ්බොත් හොඳ අය අතෑරලා යන්නේ නෑ, වැඩත් හොඳ වෙනවා, 'ඇයි එයාට වැඩිපුර' කියන රණ්ඩුත් නෑ.",
+  "en": "A fair, clear pay system keeps good people, improves work, and ends 'why does he get more' arguments."
+ },
+ "why": {
+  "si": "පඩි අඩු වුණොත් හොඳ අය යනවා. වැඩි වුණොත් ලාභය නැති වෙනවා. ක්‍රමයක් නැතුව දුන්නොත් අසාධාරණයි කියලා හිතෙනවා.",
+  "en": "Pay too little and good people leave; too much and profit vanishes. Pay without rules and it feels unfair."
+ },
+ "benefit": {
+  "si": "හොඳට වැඩ කරන අය අතෑරලා යන්නේ නෑ, quality එක වැඩි කරන්න හැමෝටම උනන්දුවක් එනවා, පඩි costing එකට හරියට යනවා.",
+  "en": "Good workers stay, people are motivated to improve quality, and pay goes into costing correctly."
+ },
+ "story": [
+  {
+   "si": "අලුතෙන් ආපු කෙනෙක්ට පරණ කෙනාට වඩා වැඩි පඩියක් දෙනවා, එයා ඉල්ලපු නිසා.",
+   "en": "A new worker is paid more than an old one because he asked."
+  },
+  {
+   "si": "පරණ කෙනා ඒක දැනගෙන කලකිරෙනවා, වැඩත් අඩු වෙනවා.",
+   "en": "The old worker finds out, loses heart and slows down."
+  },
+  {
+   "si": "දැන් levels 3ක් තියෙනවා: trainee, technician, senior. හැම level එකකටම පඩි range එකක් තියෙනවා, ඊළඟ level එකට යන්න කරන්න ඕන දේවලුත් පැහැදිලියි.",
+   "en": "Now there are 3 levels: trainee, technician, senior. Each has a pay range and clear steps to the next."
+  }
+ ],
+ "slides": [
+  {
+   "art": "levels",
+   "h": {
+    "si": "Levels සහ පඩි range",
+    "en": "Levels and pay ranges"
+   },
+   "t": {
+    "si": "වැඩ කරන්න තියෙන හැකියාව අනුව levels 3–4ක් හදන්න. හැම level එකකටම අඩුම සහ වැඩිම පඩියක් දාන්න. ඊළඟ level එකට යන්න ඕන skills ලියලා තියන්න (උදා: තනියම mould එකක් ගන්න පුළුවන්).",
+    "en": "3–4 levels by skill. Each level has a minimum and maximum pay. Write down the skills needed to move up (e.g. can take a mould alone)."
+   }
+  },
+  {
+   "art": "market",
+   "h": {
+    "si": "Market එකේ පඩි කීයද බලන්න",
+    "en": "Check the market rate"
+   },
+   "t": {
+    "si": "Job ads බලලා, යාළුවන්ගෙන්, මේ field එකේම ඉන්න අයගෙන් ඒ වැඩේට කීයක් ගෙවනවද කියලා අහන්න. ඒ range එකේ මැද හරියෙන් පටන් ගන්න.",
+    "en": "Ask what that job pays through job ads, friends and others in the trade. Start around the middle of that range."
+   }
+  },
+  {
+   "art": "pay3",
+   "h": {
+    "si": "ස්ථිර කොටස + performance කොටස",
+    "en": "Fixed part + performance part"
+   },
+   "t": {
+    "si": "Basic එකටයි attendance එකටයි ස්ථිර කොටසක්, defect rate එක අඩු නම් performance කොටසක්. මේ නීති ලියලා හැමෝටම දෙන්න. EPF/ETF ගණන් හදන 'මුළු ආදායම' ගැනත් අමතක කරන්න එපා (EPF unit එක බලන්න).",
+    "en": "A fixed part for basic pay and attendance, plus a performance part for a low defect rate. Write the rules down and give them to everyone. Remember EPF/ETF 'total earnings' (see the EPF unit)."
+   }
+  }
+ ],
+ "practical": {
+  "min": 15,
+  "title": {
+   "si": "අපේ pay levels",
+   "en": "Our pay levels"
+  },
+  "warn": {
+   "si": "ගණන් හදන වැඩක් විතරයි.",
+   "en": "Numbers only."
+  },
+  "steps": [
+   {
+    "si": "Levels 3ක් ලියලා, හැම එකකටම skills 3ක් ලියන්න.",
+    "en": "Write 3 levels with 3 skills each."
+   },
+   {
+    "si": "හැම level එකකටම පඩි range එකක් දාන්න.",
+    "en": "Give each level a pay range."
+   },
+   {
+    "si": "දැන් ඉන්න අයව levels වලට දාලා, අසාධාරණ තැන් තියෙනවද බලන්න.",
+    "en": "Place current workers in levels and spot anything unfair."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "පඩි ගැන කතා කරන්න එක්කෙනා එක්කෙනා එක්ක වෙන වෙනම, කාරුණිකව.",
+   "en": "Talk about pay one to one, kindly."
+  },
+  {
+   "si": "අවුරුද්දට සැරයක් පඩි review කරන්න. ඒ දවස කලින්ම හැමෝටම කියන්න.",
+   "en": "Review pay once a year on a date announced ahead."
+  },
+  {
+   "si": "පඩි වැඩි කරන්න ඕනේ skills සහ quality එක බලලා, ඉල්ලන නිසා විතරක් නෙවෙයි.",
+   "en": "Tie raises to skills and quality, not just to who asks."
+  },
+  {
+   "si": "පඩි දෙන දවස කවදාවත් වෙනස් කරන්න එපා. විශ්වාසය පටන් ගන්නේ එතනින්.",
+   "en": "Never move payday. Trust starts there."
+  },
+  {
+   "si": "පඩි වෙනස් වුණාම costing එකේ labour rate එකත් update කරන්න.",
+   "en": "Update the labour rate in your costing when pay changes."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Pay scale / band",
+   "si": "එක level එකකට තියෙන පඩි range එක",
+   "en": "The pay range for a level"
+  },
+  {
+   "term": "Market rate",
+   "si": "Market එකේ සාමාන්‍යයෙන් ගෙවන පඩිය",
+   "en": "Typical pay in the market"
+  },
+  {
+   "term": "Performance pay",
+   "si": "Quality එක, results අනුව ගෙවන ගාණ",
+   "en": "Pay linked to quality or results"
+  },
+  {
+   "term": "“Here is what you need to reach the next level.”",
+   "si": "වැඩ කරන කෙනෙක්ට කියන හැටි",
+   "en": "How to say it to a worker"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "අසාධාරණ පඩි නවත්තන්න හොඳම විදිහ?",
+    "en": "Best fix for unfair pay?"
+   },
+   "o": [
+    {
+     "si": "Levels සහ range ලියලා තියන්න",
+     "en": "Written levels and ranges"
+    },
+    {
+     "si": "ඉල්ලන අයට වැඩියෙන් දෙන්න",
+     "en": "More to whoever asks"
+    },
+    {
+     "si": "රහසින් දෙන්න",
+     "en": "Pay in secret"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "පැහැදිලි නීති තියෙන්න ඕනේ.",
+    "en": "Clear rules."
+   }
+  },
+  {
+   "q": {
+    "si": "පටන් ගන්න පඩිය තීරණය කරන්නේ මොකෙන්ද?",
+    "en": "Find a starting salary from?"
+   },
+   "o": [
+    {
+     "si": "Market rate එක",
+     "en": "The market rate"
+    },
+    {
+     "si": "අනුමානෙන්",
+     "en": "A guess"
+    },
+    {
+     "si": "පුළුවන් අඩුම ගාණ",
+     "en": "The lowest possible"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "Market range එකේ මැද හරියෙන්.",
+    "en": "Middle of the market range."
+   }
+  },
+  {
+   "q": {
+    "si": "Performance කොටස මනින්න හොඳ දෙයක්?",
+    "en": "A good performance measure?"
+   },
+   "o": [
+    {
+     "si": "Defect rate එක",
+     "en": "Defect rate"
+    },
+    {
+     "si": "කොච්චර කතා කරනවද",
+     "en": "How much they talk"
+    },
+    {
+     "si": "මුකුත් නෑ",
+     "en": "None"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "ඒකෙන් quality එක මනින්න පුළුවන්.",
+    "en": "It measures quality."
+   }
+  },
+  {
+   "q": {
+    "si": "පඩි review කරන්න ඕනේ කොච්චර කාලෙකට සැරයක්ද?",
+    "en": "How often to review pay?"
+   },
+   "o": [
+    {
+     "si": "අවුරුද්දට සැරයක්",
+     "en": "Once a year"
+    },
+    {
+     "si": "කවදාවත් නෑ",
+     "en": "Never"
+    },
+    {
+     "si": "හැම සතියෙම",
+     "en": "Every week"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "කලින්ම කියපු දවසක.",
+    "en": "On a date set ahead."
+   }
+  }
+ ],
+ "sources": []
+}

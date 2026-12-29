@@ -208,7 +208,8 @@
      "title": {
       "si": "Layout සහ work flow",
       "en": "Layout and work flow"
-     }
+     },
+     "ready": true
     },
     {
      "id": "ws-2",
@@ -264,7 +265,8 @@
      "title": {
       "si": "අපේ customer කවුද?",
       "en": "Who our customer is"
-     }
+     },
+     "ready": true
     },
     {
      "id": "mk-2",
@@ -313,7 +315,8 @@
      "title": {
       "si": "Enquiry එකක් handle කරන හැටි",
       "en": "Handling an enquiry"
-     }
+     },
+     "ready": true
     },
     {
      "id": "sa-2",
@@ -376,7 +379,8 @@
      "title": {
       "si": "පඩි තීරණය කරන හැටි",
       "en": "Setting salaries"
-     }
+     },
+     "ready": true
     },
     {
      "id": "pp-3b",
@@ -451,9 +455,10 @@
     {
      "id": "fi-7",
      "title": {
-      "si": "මටම පඩියක් ගන්න හැටි",
-      "en": "Paying yourself a salary"
-     }
+      "si": "Business එක ලොකු කරන ගමන් අයිතිකරුවෝ දෙන්නටම පඩි",
+      "en": "Paying both owners while you grow"
+     },
+     "ready": true
     },
     {
      "id": "fi-8",
@@ -502,7 +507,8 @@
      "title": {
       "si": "EPF, ETF, gratuity",
       "en": "EPF, ETF and gratuity"
-     }
+     },
+     "ready": true
     },
     {
      "id": "tx-5",
@@ -516,6 +522,49 @@
      "title": {
       "si": "Contracts සහ warranty",
       "en": "Contracts and warranties"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wb",
+   "color": "#2f7d6d",
+   "title": {
+    "si": "වැඩ වේගය සහ සෞඛ්‍යය",
+    "en": "Pace and wellbeing"
+   },
+   "about": {
+    "si": "Burnout වෙන්නේ නැතුව දිගටම යන හැටි, හොඳ පුරුදු, work-life balance",
+    "en": "Steady pace, habits, work-life balance"
+   },
+   "units": [
+    {
+     "id": "wb-1",
+     "title": {
+      "si": "Burnout වෙන්නේ නැතුව දිගටම එක වේගෙට යන්න",
+      "en": "A steady pace without burning out"
+     },
+     "ready": true
+    },
+    {
+     "id": "wb-2",
+     "title": {
+      "si": "හොඳ පුරුදු හදාගන්න හැටි",
+      "en": "Building good habits"
+     }
+    },
+    {
+     "id": "wb-3",
+     "title": {
+      "si": "Work-life balance",
+      "en": "Work-life balance"
+     }
+    },
+    {
+     "id": "wb-4",
+     "title": {
+      "si": "ලොකු තීරණ ගන්නකොට කලබල නොවී ඉන්න",
+      "en": "Staying calm with big decisions"
      }
     }
    ]
@@ -545,28 +594,32 @@
      "title": {
       "si": "Business එක analyse කරන හැටි",
       "en": "Analysing the business"
-     }
+     },
+     "ready": true
     },
     {
      "id": "ow-3",
      "title": {
       "si": "Business plan එකක් ලියන හැටි",
       "en": "Writing a business plan"
-     }
+     },
+     "ready": true
     },
     {
      "id": "ow-4",
      "title": {
       "si": "Bank loans: ඇයි ගන්නේ, කොහොමද ගන්නේ",
       "en": "Banks and loans: why and how"
-     }
+     },
+     "ready": true
     },
     {
      "id": "ow-5",
      "title": {
       "si": "බැංකුවට යන්න කලින් ලෑස්ති වෙන හැටි",
       "en": "Getting ready for the bank"
-     }
+     },
+     "ready": true
     },
     {
      "id": "ow-6",

@@ -1,0 +1,275 @@
+{
+ "id": "tx-4",
+ "skill": "tx",
+ "title": {
+  "si": "EPF සහ ETF",
+  "en": "EPF and ETF"
+ },
+ "intro": {
+  "si": "වැඩ කරන අය ඉන්න හැම business එකක්ම EPF, ETF ගෙවන්න ඕනේ. හරියට ගෙව්වොත් වැඩ කරන අයටත් ආරක්ෂාවක්, ඔයාටත් කරදර නෑ. (මේ පොදු දැනුම විතරයි. තීරණයක් ගන්න කලින් accountant ගෙන් හරි labour office එකෙන් හරි අහන්න.)",
+  "en": "Every business with employees must pay EPF and ETF. Paid right, it protects your workers and keeps you out of trouble. (General knowledge only; ask your accountant or the labour office before deciding.)"
+ },
+ "why": {
+  "si": "පරක්කු වුණොත් surcharge එක 5% ඉඳන් 50% වෙනකම් යනවා. Labour office එකෙන් ලියුම් එනවා, පරණ හිඟ ගොඩ ගැහෙනවා.",
+  "en": "Pay late and the surcharge runs from 5% up to 50%. Letters come from the labour office and old arrears pile up."
+ },
+ "benefit": {
+  "si": "Surcharge ගෙවන්න වෙන්නේ නෑ, වැඩ කරන අයට ඔයා ගැන විශ්වාසයක් තියෙනවා, bank එකෙන් හරි ලොකු customer කෙනෙක් හරි compliance ගැන ඇහුවොත් බය නැතුව උත්තර දෙන්න පුළුවන්.",
+  "en": "No surcharges, workers trust you, and you are confident when banks or big customers ask about compliance."
+ },
+ "story": [
+  {
+   "si": "එක පරණ business එකක අවුරුදු ගාණක් EPF ගෙවලා නෑ. දවසක් labour office එකෙන් ලියුමක් එනවා.",
+   "en": "An old business has not paid EPF for years. A letter arrives from the labour office."
+  },
+  {
+   "si": "හිඟ ගාණයි surcharge එකයි එකතු වුණාම ලොකු ගාණක් වෙනවා. වාරික වලට ගෙවන්න දෙන්න කියලා ඉල්ලන්න වෙනවා.",
+   "en": "With arrears and surcharge it is a big sum, and they have to ask to pay in installments."
+  },
+  {
+   "si": "දැන් එයාලගේ නීතිය මේකයි: හැම මාසෙම පඩි දුන්න ගමන් EPF/ETF ගණන් හදනවා, ඊළඟ මාසේ අන්තිම වැඩ කරන දවසට කලින් ගෙවනවා.",
+   "en": "Now the rule: work out EPF/ETF every payday and pay before the last working day of the next month."
+  }
+ ],
+ "slides": [
+  {
+   "art": "epf",
+   "h": {
+    "si": "කවුද කීයද ගෙවන්නේ",
+    "en": "Who pays how much"
+   },
+   "pts": [
+    {
+     "si": "**EPF, employee කොටස:** මුළු ආදායමෙන් 8% (පඩියෙන් කපනවා).",
+     "en": "**EPF employee:** 8% of total earnings (deducted from pay)."
+    },
+    {
+     "si": "**EPF, employer කොටස:** 12% (මේක ගෙවන්නේ ඔයා).",
+     "en": "**EPF employer:** 12% (you pay it)."
+    },
+    {
+     "si": "**ETF:** employer 3% (මේකත් ඔයා).",
+     "en": "**ETF:** employer pays 3%."
+    }
+   ]
+  },
+  {
+   "art": "earnings",
+   "h": {
+    "si": "'මුළු ආදායම' (total earnings) කියන්නේ මොකක්ද?",
+    "en": "What 'total earnings' means"
+   },
+   "pts": [
+    {
+     "si": "**ඇතුළත් වෙන්නේ:** පඩිය, cost of living වගේ allowances, නිවාඩු දවස් වලට ගෙවන ගාණ, food allowance, employer දෙන කෑම වල වටිනාකම, piece rate / contract විදිහට ගෙවන ගාණ.",
+     "en": "**Included:** salary or wages, cost-of-living and similar allowances, holiday pay, food allowance, the value of food the employer gives, piece-rate and contract pay."
+    },
+    {
+     "si": "**ඇතුළත් නොවෙන්නේ:** overtime, travel reimbursement, incentive / bonus.",
+     "en": "**Not included:** overtime, reimbursed travel, incentives and bonuses."
+    },
+    {
+     "si": "ඒ නිසා 'basic එකට විතරයි EPF' කියන එක හැම වෙලාවෙම හරි යන්නේ නෑ. ඔයාලගේ pay structure එක accountant එක්ක check කරගන්න.",
+     "en": "So 'EPF on basic only' is not always right. Check your pay structure with your accountant."
+    }
+   ]
+  },
+  {
+   "art": "calendar",
+   "h": {
+    "si": "ගෙවන්න ඕන දවස සහ surcharge",
+    "en": "Due date and surcharge"
+   },
+   "t": {
+    "si": "එක මාසෙක EPF ගෙවන්න ඕනේ ඊළඟ මාසේ අන්තිම වැඩ කරන දවස වෙනකොට. පරක්කු වුණොත්: දවස් 1–10 → 5%, මාසයක් වෙනකම් → 15%, මාස 1–3 → 20%, අවුරුද්දකට වැඩි නම් → 50%.",
+    "en": "Each month's EPF is due on or before the last working day of the next month. Late: 1–10 days → 5%, up to a month → 15%, 1–3 months → 20%, over a year → 50%."
+   }
+  }
+ ],
+ "practical": {
+  "min": 15,
+  "title": {
+   "si": "මේ මාසේ EPF ගණන",
+   "en": "This month's EPF"
+  },
+  "warn": {
+   "si": "ගණන් හදන වැඩක් විතරයි.",
+   "en": "Numbers only."
+  },
+  "steps": [
+   {
+    "si": "එක worker කෙනෙක්ගේ මේ මාසේ 'මුළු ආදායම' ලියන්න (overtime, bonus නැතුව).",
+    "en": "Write one worker's total earnings for the month (no overtime or bonus)."
+   },
+   {
+    "si": "ඒකෙන් 8%, 12%, 3% කීයද කියලා හදන්න.",
+    "en": "Work out 8%, 12% and 3%."
+   },
+   {
+    "si": "ගෙවන්න ඕන අන්තිම දවසට calendar එකේ reminder එකක් දාන්න.",
+    "en": "Put a reminder for the due date in your calendar."
+   }
+  ]
+ },
+ "tips": [
+  {
+   "si": "පඩි දෙන දවසෙම EPF/ETF ගාණ හදලා, ඒ සල්ලි වෙනම account එකකට දාන්න. එතකොට ගෙවන්න ඕන දවසට සල්ලි ලෑස්තියි.",
+   "en": "On payday, work out EPF/ETF and move it to a separate account so the money is there when due."
+  },
+  {
+   "si": "Online ගෙවන්නේ කොහොමද කියලා bank එකෙන් අහගන්න. එතකොට පෝලිම් වල ඉන්න ඕන නෑ.",
+   "en": "Ask your bank about paying online. No queues."
+  },
+  {
+   "si": "හැම worker කෙනෙක්ගේම NIC එකයි member number එකයි ලිස්ට් එකක තියාගන්න.",
+   "en": "Keep a list of every worker's NIC and member number."
+  },
+  {
+   "si": "Form C (ගෙවීම් විස්තර) හරියට පුරවන්න. විස්තර අඩුපාඩු නම් 2% surcharge එකක් එනවා.",
+   "en": "Fill Form C (payment details) correctly; incomplete details carry a 2% surcharge."
+  },
+  {
+   "si": "පරණ හිඟයක් තියෙනවා නම් ලියුම එනකම් බලන් ඉන්නේ නැතුව, labour office එකට ගිහින් කතා කරන්න.",
+   "en": "If there are old arrears, go and talk to the labour office before a letter comes."
+  }
+ ],
+ "terms": [
+  {
+   "term": "EPF",
+   "si": "Employees' Provident Fund: සේවක අර්ථසාධක අරමුදල",
+   "en": "Employees' Provident Fund"
+  },
+  {
+   "term": "ETF",
+   "si": "Employees' Trust Fund: සේවක භාරකාර අරමුදල",
+   "en": "Employees' Trust Fund"
+  },
+  {
+   "term": "Total earnings",
+   "si": "EPF ගණන් හදන්න ගන්න මුළු ආදායම",
+   "en": "The earnings EPF is calculated on"
+  },
+  {
+   "term": "Surcharge",
+   "si": "පරක්කු වුණාම එකතු වෙන දඩ ගාණ",
+   "en": "Extra charge for paying late"
+  },
+  {
+   "term": "“We pay EPF and ETF monthly on total earnings.”",
+   "si": "Bank එකට හරි customer කෙනෙක්ට හරි කියන හැටි",
+   "en": "How to say it to a bank or customer"
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "si": "EPF වල employer කොටස කීයද?",
+    "en": "Employer's EPF share?"
+   },
+   "o": [
+    {
+     "si": "8%",
+     "en": "8%"
+    },
+    {
+     "si": "12%",
+     "en": "12%"
+    },
+    {
+     "si": "3%",
+     "en": "3%"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "Employee 8%, ඔයා 12%.",
+    "en": "Employee 8%, you 12%."
+   }
+  },
+  {
+   "q": {
+    "si": "ETF ගෙවන්නේ කවුද, කීයක්ද?",
+    "en": "Who pays ETF, how much?"
+   },
+   "o": [
+    {
+     "si": "Employer 3%",
+     "en": "Employer 3%"
+    },
+    {
+     "si": "Employee 3%",
+     "en": "Employee 3%"
+    },
+    {
+     "si": "දෙන්නම 8%",
+     "en": "Both 8%"
+    }
+   ],
+   "a": 0,
+   "x": {
+    "si": "ETF සම්පූර්ණයෙන්ම ගෙවන්නේ employer.",
+    "en": "ETF is all employer."
+   }
+  },
+  {
+   "q": {
+    "si": "EPF ගණන් හදද්දී ගන්නේ නැත්තේ මොකක්ද?",
+    "en": "Not counted for EPF?"
+   },
+   "o": [
+    {
+     "si": "Food allowance",
+     "en": "Food allowance"
+    },
+    {
+     "si": "Overtime",
+     "en": "Overtime"
+    },
+    {
+     "si": "පඩිය",
+     "en": "Salary"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "Overtime, travel, bonus ගණන් ගන්නේ නෑ.",
+    "en": "Overtime, travel and bonus are left out."
+   }
+  },
+  {
+   "q": {
+    "si": "ජනවාරි මාසේ EPF ගෙවන්න ඕනේ කවදා වෙනකොටද?",
+    "en": "January's EPF is due by?"
+   },
+   "o": [
+    {
+     "si": "ජනවාරි 15",
+     "en": "15 January"
+    },
+    {
+     "si": "පෙබරවාරි අන්තිම වැඩ කරන දවස",
+     "en": "Last working day of February"
+    },
+    {
+     "si": "දෙසැම්බර්",
+     "en": "December"
+    }
+   ],
+   "a": 1,
+   "x": {
+    "si": "ඊළඟ මාසේ අන්තිම වැඩ කරන දවස.",
+    "en": "Last working day of the next month."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "EPF Department: FAQs for employers",
+   "url": "https://epf.lk/?p=811"
+  },
+  {
+   "name": "Central Bank of Sri Lanka: Employees' Provident Fund",
+   "url": "https://www.cbsl.gov.lk/en/employees-provident-fund"
+  }
+ ]
+}

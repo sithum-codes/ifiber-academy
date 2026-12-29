@@ -3,7 +3,7 @@
 // Progress: localStorage, with optional sync to a private GitHub gist.
 {
 const T = {
- si: {tabToday:'අද', tabSkills:'Skills', tabSettings:'Settings', today:'අද පාඩම', start:'පාඩම පටන් ගන්න · විනාඩි 15', lesson:'පාඩම', practical:'Practical', quiz:'Quiz', notes:'සටහන්', min:'min', optional:'අනිවාර්ය නෑ', todaySkill:'අද skill එක', another:'වෙන පාඩමක් දෙන්න', area:'Area (m²)', layers:'Layers', withWaste:'Wastage 10% එක්ක', thick:'ඝනකම', proTip:'Pro tip', why:'ඇයි මට මේක ඕනේ?', benefit:'මට ලැබෙන වාසි', story:'කතාවක්', tipsH:'Tips සහ tricks', terms:'Pro කෙනෙක් වගේ කතා කරන්න', optNote:'Practical එක අනිවාර්ය නෑ. Quiz එක කළාම unit එක ඉවරයි. Practical එක workshop එකේ ඉන්න දවසක කරන්න.', skip:'දැන් skip කරලා quiz එකට →',
+ si: {tabToday:'අද', tabSkills:'Skills', tabSettings:'Settings', today:'අද පාඩම', start:'පාඩම පටන් ගන්න · විනාඩි 15', lesson:'පාඩම', practical:'Practical', quiz:'Quiz', notes:'සටහන්', min:'min', optional:'අනිවාර්ය නෑ', todaySkill:'අද skill එක', another:'වෙන පාඩමක් දෙන්න', area:'Area (m²)', layers:'Layers', withWaste:'Wastage 10% එක්ක', thick:'ඝනකම', proTip:'Pro tip', why:'ඇයි මට මේක ඕනේ?', benefit:'මට ලැබෙන වාසි', story:'කතාවක්', tipsH:'Tips සහ tricks', terms:'Pro කෙනෙක් වගේ කතා කරන්න', optNote:'Practical එක අනිවාර්ය නෑ. Quiz එක කළාම unit එක ඉවරයි. Practical එක workshop එකේ ඉන්න දවසක කරන්න.', skipQ:'දැන් skip කරලා quiz එකට →', skip:'Skip', undo:'ආපහු ගන්න', skipped:'අදට skip කළා, හෙට ආයෙ පේනවා', back2:'ආයෙත් ආවා', doneToday:'අද ඉවර කළා', each:'බැගින්', todayPlan:'අද plan එක: හැම skill එකකින්ම එක පාඩම ගානේ', planNote:'පුළුවන් තරමක් කරන්න. Skip කරපු ඒවා ඔයා ඉවර කරනකම් වෙන දවස් වල ආයෙ ආයෙ එනවා.', planDone:'අද plan එක ඉවරයි. නියමයි! හෙට ආයෙ හම්බවෙමු.',
   thisWeek:'අනිත් skills වල ඊළඟ පාඩම්', mySkills:'මගේ skills', whole:'මුළු course එක', units:'units', done:'ඉවරයි', next:'ඊළඟට', soon:'ළඟදීම', back:'← ආපහු', prev:'← කලින්', nxt:'ඊළඟ →',
   swipe:'පැත්තට swipe කරන්න', toPrac:'Practical එකට →', toQuiz:'Quiz එකට →', pass:'4න් 3ක් හරි නම් unit එක ඉවරයි.', right:'හරි! ', wrong:'පොඩ්ඩක් වැරදියි. ',
   passed:'Unit එක ඉවරයි. නියමයි!', failed:'තව පොඩ්ඩයි. ආයෙ උත්සාහ කරන්න.', again:'ආයෙ කරන්න', toSkills:'Skills බලන්න', sources:'මූලාශ්‍ර',
@@ -14,7 +14,7 @@ const T = {
   token:'GitHub token', saveSync:'Save කරලා sync කරන්න', syncNow:'දැන් sync කරන්න', forget:'Token එක අයින් කරන්න', synced:'Sync වුණා', syncFail:'Sync වුණේ නෑ', noTok:'Token එකක් නෑ',
   backup:'Backup', copy:'Copy', download:'Download', copied:'Copy වුණා', imp:'Backup එකක් paste කරලා Import ඔබන්න', import:'Import', imported:'Import වුණා', badJson:'මේක backup එකක් නෙවෙයි',
   notCert:'මේක iFiber එක ඇතුළේ ඉගෙන ගන්න හදපු app එකක්. පිළිගත් (accredited) certificate එකක් නෙවෙයි.'},
- en: {tabToday:'Today', tabSkills:'Skills', tabSettings:'Settings', today:"Today's lesson", start:'Start lesson · 15 min', lesson:'Lesson', practical:'Practical', quiz:'Quiz', notes:'Notes', min:'min', optional:'optional', todaySkill:"today's skill", another:'Give me another lesson', area:'Area (m²)', layers:'Layers', withWaste:'Including 10% wastage', thick:'thickness', proTip:'Pro tip', why:'Why do I need this?', benefit:'What I gain', story:'A story', tipsH:'Tips and tricks', terms:'Talk like a pro', optNote:'The practical is optional. The quiz finishes the unit. Do it on a day you are at the workshop.', skip:'Skip for now, to the quiz →',
+ en: {tabToday:'Today', tabSkills:'Skills', tabSettings:'Settings', today:"Today's lesson", start:'Start lesson · 15 min', lesson:'Lesson', practical:'Practical', quiz:'Quiz', notes:'Notes', min:'min', optional:'optional', todaySkill:"today's skill", another:'Give me another lesson', area:'Area (m²)', layers:'Layers', withWaste:'Including 10% wastage', thick:'thickness', proTip:'Pro tip', why:'Why do I need this?', benefit:'What I gain', story:'A story', tipsH:'Tips and tricks', terms:'Talk like a pro', optNote:'The practical is optional. The quiz finishes the unit. Do it on a day you are at the workshop.', skipQ:'Skip for now, to the quiz →', skip:'Skip', undo:'Undo', skipped:'skipped today, comes back tomorrow', back2:'back again', doneToday:'done today', each:'each', todayPlan:"Today's plan: one from every skill", planNote:'Do what you can. Anything you skip comes back on another day until you finish it.', planDone:'Today\'s plan is done. Great work. See you tomorrow.',
   thisWeek:'Next in other skills', mySkills:'My skills', whole:'Whole course', units:'units', done:'Done', next:'Next', soon:'Soon', back:'← Back', prev:'← Back', nxt:'Next →',
   swipe:'Swipe sideways', toPrac:'To the practical →', toQuiz:'To the quiz →', pass:'3 of 4 right finishes the unit.', right:'Right! ', wrong:'Not quite. ',
   passed:'Unit done. Well done!', failed:'Nearly. Try again.', again:'Try again', toSkills:'See skills', sources:'Sources',
@@ -74,29 +74,47 @@ function uRow(u, s, i){
  return '<button type="button" class="u ' + st + '"' + (u.ready ? ' data-go="unit-' + u.id + '"' : '') + '><span class="n">' + (i + 1) + '</span><span><b>' + esc(L(u.title)) + '</b><small>' + esc(L(s.title)) + (lab ? ' · ' + esc(lab) : '') + '</small></span></button>';
 }
 
+function dayPlan(){
+ const d = today(); let pl = ls.get('ifa-plan', null);
+ const ok = pl && pl.d === d && pl.ids.every(id => SK.skills.some(s => s.units.some(u => u.id === id)));
+ if(!ok){
+  const sk = P.skipped || {};
+  const c = picks().sort((x, y) => (sk[y.u.id] ? 1 : 0) - (sk[x.u.id] ? 1 : 0));
+  pl = {d, ids: c.map(x => x.u.id)}; ls.set('ifa-plan', pl);
+ }
+ return pl.ids.map(id => {for(const s of SK.skills){const u = s.units.find(u => u.id === id); if(u) return {s, u}}}).filter(Boolean);
+}
 function vToday(){
- const nx = todayPick();
+ const d = today(), sk = P.skipped || {}, items = dayPlan();
+ const st = x => isDone(x.u.id) ? 'done' : sk[x.u.id] === d ? 'skip' : 'todo';
+ const todo = items.filter(x => st(x) === 'todo'), done = items.filter(x => st(x) === 'done').length, nx = todo[0];
  let h = '';
  if(nx){
-  h += '<div class="hero"><div><h2>' + esc(tx('today')) + '</h2><p>' + esc(L(nx.s.title)) + ' · Unit ' + unitNo(nx.u.id) + '<br><b style="color:#fff">' + esc(L(nx.u.title)) + '</b></p></div><div class="bob">' + ART.drop + '</div></div>';
-  h += '<div class="plan"><div><b>10</b>' + esc(tx('min') + ' ' + tx('lesson')) + '</div><div><b>5</b>' + esc(tx('min') + ' ' + tx('quiz')) + '</div><div><b>+</b>' + esc(tx('practical') + ' (' + tx('optional') + ')') + '</div><div><b>' + esc(L(nx.s.title).split(' ')[0]) + '</b>' + esc(tx('todaySkill')) + '</div></div>';
-  h += '<button class="btn" type="button" data-go="unit-' + nx.u.id + '">' + esc(tx('start')) + '</button>' + (picks().length > 1 ? '<button class="btn ghost" type="button" id="another" style="margin-top:8px">' + esc(tx('another')) + '</button>' : '');
- } else h += '<div class="hero"><div><h2>' + esc(tx('today')) + '</h2><p>' + esc(tx('allDone')) + '</p></div><div>' + ART.drop + '</div></div>';
- const others = picks().filter(x => !nx || x.u.id !== nx.u.id);
- if(others.length) h += '<h3 style="margin-top:20px">' + esc(tx('thisWeek')) + '</h3><div class="list">' + others.map(x => uRow(x.u, x.s, unitNo(x.u.id) - 1)).join('') + '</div>';
+  h += '<div class="hero"><div class="tx"><p class="kick">' + esc(tx('today')) + ' · ' + esc(L(nx.s.title)) + ' · Unit ' + unitNo(nx.u.id) + (sk[nx.u.id] ? ' · ' + esc(tx('back2')) : '') + '</p><h2>' + esc(L(nx.u.title)) + '</h2></div><div class="pic bob">' + ART.drop + '</div></div>';
+  h += '<div class="plan"><div><b>' + done + ' / ' + items.length + '</b>' + esc(tx('doneToday')) + '</div><div><b>~15</b>' + esc(tx('min') + ' ' + tx('each')) + '</div><div><b>+</b>' + esc(tx('practical') + ' (' + tx('optional') + ')') + '</div></div>';
+  h += '<button class="btn" type="button" data-go="unit-' + nx.u.id + '">' + esc(tx('start')) + '</button>';
+ } else h += '<div class="hero"><div class="tx"><h2>' + esc(tx('today')) + '</h2><p>' + esc(items.length ? tx('planDone') : tx('allDone')) + '</p></div><div class="pic">' + ART.drop + '</div></div>';
+ if(items.length){
+  h += '<h3 style="margin-top:20px">' + esc(tx('todayPlan')) + '</h3><p class="note">' + esc(tx('planNote')) + '</p><div class="list">' + items.map(x => {
+   const t = st(x), n = unitNo(x.u.id);
+   return '<div class="prow st-' + t + '"><button type="button" class="u ' + (t === 'done' ? 'done' : t === 'skip' ? 'lock' : 'next') + '" data-go="unit-' + x.u.id + '"><span class="n">' + (t === 'done' ? '✓' : n) + '</span><span><b>' + esc(L(x.u.title)) + '</b><small>' + esc(L(x.s.title)) + (t === 'skip' ? ' · ' + esc(tx('skipped')) : sk[x.u.id] && t === 'todo' ? ' · ' + esc(tx('back2')) : '') + '</small></span></button>' +
+    (t === 'todo' ? '<button type="button" class="skip" data-skip="' + x.u.id + '">' + esc(tx('skip')) + '</button>' : t === 'skip' ? '<button type="button" class="skip" data-unskip="' + x.u.id + '">' + esc(tx('undo')) + '</button>' : '') + '</div>';
+  }).join('') + '</div>';
+ }
  main.innerHTML = h;
- if($('#another')) $('#another').onclick = () => {const sh = ls.get('ifa-shuffle', {d:'', n:0}); ls.set('ifa-shuffle', {d:today(), n:(sh.d === today() ? sh.n : 0) + 1}); vToday()};
+ main.querySelectorAll('[data-skip]').forEach(b => b.onclick = () => {P.skipped = P.skipped || {}; P.skipped[b.dataset.skip] = d; save(); vToday()});
+ main.querySelectorAll('[data-unskip]').forEach(b => b.onclick = () => {delete P.skipped[b.dataset.unskip]; save(); vToday()});
 }
 function vSkills(){
  const tot = SK.skills.reduce((a, s) => a + s.units.length, 0), dn = SK.skills.reduce((a, s) => a + s.units.filter(u => isDone(u.id)).length, 0), p = Math.round(dn / tot * 100);
- let h = '<h1>' + esc(tx('mySkills')) + '</h1><div class="ring"><svg viewBox="0 0 140 140" width="140"><circle cx="70" cy="70" r="58" fill="none" stroke="var(--soft)" stroke-width="16"/><circle cx="70" cy="70" r="58" fill="none" stroke="#ff7a1a" stroke-width="16" stroke-linecap="round" stroke-dasharray="364.4" stroke-dashoffset="' + (364.4 - 364.4 * dn / tot) + '" transform="rotate(-90 70 70)"/><text x="70" y="72" text-anchor="middle" font-family="Sora" font-weight="800" font-size="30" fill="currentColor">' + p + '%</text><text x="70" y="96" text-anchor="middle" font-size="12" fill="currentColor">' + esc(tx('whole')) + '</text></svg></div><div class="list">';
+ let h = '<h1>' + esc(tx('mySkills')) + '</h1><div class="ring"><svg viewBox="0 0 140 140" width="140"><circle cx="70" cy="70" r="58" fill="none" stroke="var(--soft)" stroke-width="16"/><circle cx="70" cy="70" r="58" fill="none" stroke="#e2702a" stroke-width="16" stroke-linecap="round" stroke-dasharray="364.4" stroke-dashoffset="' + (364.4 - 364.4 * dn / tot) + '" transform="rotate(-90 70 70)"/><text x="70" y="72" text-anchor="middle" font-family="Sora" font-weight="800" font-size="30" fill="currentColor">' + p + '%</text><text x="70" y="96" text-anchor="middle" font-size="12" fill="currentColor">' + esc(tx('whole')) + '</text></svg></div><div class="list two">';
  h += SK.skills.map(s => {const d = s.units.filter(u => isDone(u.id)).length, q = Math.round(d / s.units.length * 100);
-  return '<button type="button" class="sk" data-go="skill-' + s.id + '"><span class="ic" style="background:' + esc(s.color) + '">' + esc(L(s.title)[0]) + '</span><span class="mid"><b>' + esc(L(s.title)) + '</b><small style="display:block;color:var(--mut);font-size:13px">' + d + ' / ' + s.units.length + ' ' + esc(tx('units')) + '</small><span class="tr" style="display:block"><i style="width:' + q + '%;background:' + esc(s.color) + '"></i></span></span><span class="pct">' + q + '%</span></button>'}).join('');
+  return '<button type="button" class="sk" data-go="skill-' + s.id + '"><span class="ic">' + esc(L(s.title)[0]) + '</span><span class="mid"><b>' + esc(L(s.title)) + '</b><small>' + d + ' / ' + s.units.length + ' ' + esc(tx('units')) + '</small><span class="tr"><i style="width:' + q + '%"></i></span></span><span class="pct">' + q + '%</span></button>'}).join('');
  main.innerHTML = h + '</div><p class="note" style="margin-top:14px">' + esc(tx('notCert')) + '</p>';
 }
 function vSkill(id){
  const s = SK.skills.find(x => x.id === id); if(!s) return go('skills');
- main.innerHTML = '<button class="btn ghost small" type="button" data-go="skills">' + esc(tx('back')) + '</button><h1 style="margin-top:12px">' + esc(L(s.title)) + '</h1><p style="color:var(--mut)">' + esc(L(s.about)) + '</p><div class="list">' + s.units.map((u, i) => uRow(u, s, i)).join('') + '</div>';
+ main.innerHTML = '<button class="btn ghost small" type="button" data-go="skills">' + esc(tx('back')) + '</button><h1 style="margin-top:12px">' + esc(L(s.title)) + '</h1><p style="color:var(--mut)">' + esc(L(s.about)) + '</p><div class="list two">' + s.units.map((u, i) => uRow(u, s, i)).join('') + '</div>';
 }
 
 // ---- unit: lesson → practical → quiz
@@ -143,8 +161,8 @@ function pracView(){
  const pr = U.practical, st = P.prac[U.id] || [], lg = P.log[U.id] || [];
  let h = head() + '<div class="card"><h2>' + esc(tx('practical')) + ': ' + esc(L(pr.title)) + '</h2><p class="note">' + pr.min + ' ' + esc(tx('min')) + ' · ' + esc(tx('optional')) + '</p><p class="note">' + esc(tx('optNote')) + '</p>' + (pr.warn ? '<div class="warn">' + fmt(L(pr.warn)) + '</div>' : '') + (pr.art ? '<div class="art">' + ART[pr.art] + '</div>' : '');
  h += pr.steps.map((s, i) => '<label class="chk"><input type="checkbox" id="pc-' + i + '"' + (st[i] ? ' checked' : '') + '><span>' + fmt(L(s)) + '</span></label>').join('');
- if(pr.log) h += '<table><thead><tr><th>' + esc(tx('mekp')) + '</th><th>' + esc(tx('temp')) + '</th><th>' + esc(tx('gel')) + '</th></tr></thead><tbody>' + pr.log.map((r, i) => '<tr><td>' + esc(r) + '</td><td><input id="lg-' + i + '-0" type="number" inputmode="decimal" value="' + esc((lg[i] || [])[0] || '') + '"></td><td><input id="lg-' + i + '-1" type="number" inputmode="decimal" value="' + esc((lg[i] || [])[1] || '') + '"></td></tr>').join('') + '</tbody></table>';
- h += '</div><div class="row2"><button class="btn ghost" type="button" id="pv">' + esc(tx('prev')) + '</button><button class="btn" type="button" id="nx">' + esc(tx('toQuiz')) + '</button></div><button class="btn ghost" type="button" id="sk2" style="margin-top:8px">' + esc(tx('skip')) + '</button>';
+ if(pr.log) h += '<div class="tbl"><table><thead><tr><th>' + esc(tx('mekp')) + '</th><th>' + esc(tx('temp')) + '</th><th>' + esc(tx('gel')) + '</th></tr></thead><tbody>' + pr.log.map((r, i) => '<tr><td>' + esc(r) + '</td><td><input id="lg-' + i + '-0" type="number" inputmode="decimal" value="' + esc((lg[i] || [])[0] || '') + '"></td><td><input id="lg-' + i + '-1" type="number" inputmode="decimal" value="' + esc((lg[i] || [])[1] || '') + '"></td></tr>').join('') + '</tbody></table></div>';
+ h += '</div><div class="row2"><button class="btn ghost" type="button" id="pv">' + esc(tx('prev')) + '</button><button class="btn" type="button" id="nx">' + esc(tx('toQuiz')) + '</button></div><button class="btn ghost" type="button" id="sk2" style="margin-top:8px">' + esc(tx('skipQ')) + '</button>';
  main.innerHTML = h;
  pr.steps.forEach((s, i) => $('#pc-' + i).onchange = e => {const a = P.prac[U.id] || (P.prac[U.id] = []); a[i] = e.target.checked; touchDay(); save()});
  if(pr.log) pr.log.forEach((r, i) => [0, 1].forEach(j => $('#lg-' + i + '-' + j).oninput = e => {const a = P.log[U.id] || (P.log[U.id] = []); a[i] = a[i] || ['', '']; a[i][j] = e.target.value; save()}));
@@ -197,6 +215,7 @@ function merge(o){
  for(const [id, a] of Object.entries(o.prac || {})){const m = P.prac[id] || (P.prac[id] = []); a.forEach((v, i) => m[i] = !!(m[i] || v))}
  for(const [id, a] of Object.entries(o.log || {})) if(!P.log[id] || !P.log[id].some(r => r && (r[0] || r[1]))) P.log[id] = a;
  P.days = [...new Set([...(P.days || []), ...(o.days || [])])].sort();
+ for(const [id, dt] of Object.entries(o.skipped || {})){P.skipped = P.skipped || {}; if(!P.skipped[id] || dt > P.skipped[id]) P.skipped[id] = dt}
 }
 const GF = 'ifiber-academy-progress.json';
 let syncing = false;
