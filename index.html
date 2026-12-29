@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>iFiber Academy</title>
-<meta name="claude:search" content="A small installable learning app: a today screen with one lesson a day, a skills dashboard with progress for fiberglass, costing, marketing, sales, people and finance, swipeable picture lessons, workshop practicals with checklists, quizzes and a settings page for language, backup and sync. Sinhala or English, navy and orange. Like a mini Duolingo-style course app.">
+<meta name="claude:search" content="A small installable learning app: a today screen with one lesson a day, a skills dashboard with progress for fiberglass, costing, marketing, sales, people and finance, swipeable picture lessons, workshop practicals with checklists, quizzes, a sign-in screen, a team progress view for the owner and a settings page for language and backup. Sinhala or English, navy and orange. Like a mini Duolingo-style course app.">
 <meta name="theme-color" content="#0b1b33">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -23,9 +23,11 @@
   <button type="button" data-tab="today"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z" fill="currentColor"/></svg><span data-t="tabToday"></span></button>
   <button type="button" data-tab="skills"><svg viewBox="0 0 24 24"><rect x="3" y="12" width="4" height="8" rx="1" fill="currentColor"/><rect x="10" y="7" width="4" height="13" rx="1" fill="currentColor"/><rect x="17" y="3" width="4" height="17" rx="1" fill="currentColor"/></svg><span data-t="tabSkills"></span></button>
   <button type="button" data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" stroke="currentColor" stroke-width="2"/></svg><span data-t="tabSettings"></span></button>
+  <button type="button" data-tab="team" class="owner-only"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.5" fill="currentColor"/><circle cx="17" cy="9" r="3" fill="currentColor"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6zM13 20c0-3 2-5 4-5s5 2 5 5z" fill="currentColor"/></svg><span data-t="tabTeam"></span></button>
  </nav>
 </div>
 <script src="art.js"></script>
+<script type="module" src="cloud.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

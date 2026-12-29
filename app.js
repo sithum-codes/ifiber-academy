@@ -1,6 +1,7 @@
 // iFiber Academy: plain JavaScript, no build step.
 // Content: data/skills.json and data/units/<id>.json. Pictures: art.js.
-// Progress: localStorage, with optional sync to a private GitHub gist.
+// Sign-in: the iFiber login (same accounts as iFiber Workspace), see cloud.js.
+// Progress: one copy per person in Firestore (academy/<uid>), cached in localStorage per account.
 {
 const T = {
  si: {tabToday:'අද', tabSkills:'Skills', tabSettings:'Settings', today:'අද පාඩම', start:'පාඩම පටන් ගන්න · විනාඩි 15', lesson:'පාඩම', practical:'Practical', quiz:'Quiz', notes:'සටහන්', min:'min', optional:'අනිවාර්ය නෑ', todaySkill:'අද skill එක', another:'වෙන පාඩමක් දෙන්න', area:'Area (m²)', layers:'Layers', withWaste:'Wastage 10% එක්ක', thick:'ඝනකම', proTip:'Pro tip', why:'ඇයි මට මේක ඕනේ?', benefit:'මට ලැබෙන වාසි', story:'කතාවක්', tipsH:'Tips සහ tricks', terms:'Pro කෙනෙක් වගේ කතා කරන්න', optNote:'Practical එක අනිවාර්ය නෑ. Quiz එක කළාම unit එක ඉවරයි. Practical එක workshop එකේ ඉන්න දවසක කරන්න.', skipQ:'දැන් skip කරලා quiz එකට →', skip:'Skip', undo:'ආපහු ගන්න', skipped:'අදට skip කළා, හෙට ආයෙ පේනවා', back2:'ආයෙත් ආවා', doneToday:'අද ඉවර කළා', each:'බැගින්', todayPlan:'අද plan එක: හැම skill එකකින්ම එක පාඩම ගානේ', planNote:'පුළුවන් තරමක් කරන්න. Skip කරපු ඒවා ඔයා ඉවර කරනකම් වෙන දවස් වල ආයෙ ආයෙ එනවා.', planDone:'අද plan එක ඉවරයි. නියමයි! හෙට ආයෙ හම්බවෙමු.',
@@ -12,6 +13,9 @@ const T = {
   lang:'භාෂාව', sync:'Progress sync (GitHub gist)', syncHelp:'Progress එක phone එකෙන් එළියෙත් save කරගන්න ඕන නම්, gists වලට විතරක් permission තියෙන GitHub token එකක් එක පාරක් paste කරන්න. Token එක save වෙන්නේ මේ phone එකේ විතරයි.',
   tokHow:'Token හදන හැටි: GitHub → Settings → Developer settings → Fine-grained tokens → Generate. Account permissions → Gists → Read and write. වෙන කිසිම permission එකක් දෙන්න එපා.',
   token:'GitHub token', saveSync:'Save කරලා sync කරන්න', syncNow:'දැන් sync කරන්න', forget:'Token එක අයින් කරන්න', synced:'Sync වුණා', syncFail:'Sync වුණේ නෑ', noTok:'Token එකක් නෑ',
+  signIn:'Sign in', signInH:'iFiber login', signInSub:'Workspace එකේ username, password එකමයි', user:'Username', pass:'Password', signing:'Sign in වෙනවා…', badLogin:'Username හරි password හරි වැරදියි. ආයෙ බලන්න.', netErr:'Internet නෑ වගේ. Connection එක බලලා ආයෙ try කරන්න.', noCloud:'Login එක load වුණේ නෑ. Internet එක බලලා page එක refresh කරන්න.',
+  account:'Account', signOut:'Sign out', saved:'Cloud එකේ save වුණා', saveFail:'Cloud එකට save වුණේ නෑ, phone එකේ තියෙනවා. ආයෙ try කරනවා.', syncNow:'දැන් save කරන්න', noAccess:'මේ account එකට Academy progress save කරන්න අවසර නෑ. Sithum ට කියන්න.',
+  tabTeam:'Team', team:'Team progress', teamSub:'හැමෝගෙම progress, skill එකෙන් skill එක', quizAvg:'Quiz average', lastDay:'අන්තිමට ඉගෙන ගත්තේ', never:'තාම පටන් අරන් නෑ', hideH:'අනිත් අයට හංගන skills', hideSub:'Tick කරපු skills පේන්නේ owner ට විතරයි.', saveHide:'Save කරන්න', hidden:'හංගලා',
   backup:'Backup', copy:'Copy', download:'Download', copied:'Copy වුණා', imp:'Backup එකක් paste කරලා Import ඔබන්න', import:'Import', imported:'Import වුණා', badJson:'මේක backup එකක් නෙවෙයි',
   notCert:'මේක iFiber එක ඇතුළේ ඉගෙන ගන්න හදපු app එකක්. පිළිගත් (accredited) certificate එකක් නෙවෙයි.'},
  en: {tabToday:'Today', tabSkills:'Skills', tabSettings:'Settings', today:"Today's lesson", start:'Start lesson · 15 min', lesson:'Lesson', practical:'Practical', quiz:'Quiz', notes:'Notes', min:'min', optional:'optional', todaySkill:"today's skill", another:'Give me another lesson', area:'Area (m²)', layers:'Layers', withWaste:'Including 10% wastage', thick:'thickness', proTip:'Pro tip', why:'Why do I need this?', benefit:'What I gain', story:'A story', tipsH:'Tips and tricks', terms:'Talk like a pro', optNote:'The practical is optional. The quiz finishes the unit. Do it on a day you are at the workshop.', skipQ:'Skip for now, to the quiz →', skip:'Skip', undo:'Undo', skipped:'skipped today, comes back tomorrow', back2:'back again', doneToday:'done today', each:'each', todayPlan:"Today's plan: one from every skill", planNote:'Do what you can. Anything you skip comes back on another day until you finish it.', planDone:'Today\'s plan is done. Great work. See you tomorrow.',
@@ -23,6 +27,9 @@ const T = {
   lang:'Language', sync:'Progress sync (GitHub gist)', syncHelp:'To keep progress off the phone too, paste a GitHub token that can only use gists, once. The token is saved on this phone only.',
   tokHow:'How: GitHub → Settings → Developer settings → Fine-grained tokens → Generate. Account permissions → Gists → Read and write. Give it nothing else.',
   token:'GitHub token', saveSync:'Save and sync', syncNow:'Sync now', forget:'Remove token', synced:'Synced', syncFail:'Sync failed', noTok:'No token',
+  signIn:'Sign in', signInH:'iFiber login', signInSub:'Same username and password as Workspace', user:'Username', pass:'Password', signing:'Signing in…', badLogin:'Wrong username or password. Please check and try again.', netErr:'No internet, it seems. Check the connection and try again.', noCloud:'The login did not load. Check the internet and refresh the page.',
+  account:'Account', signOut:'Sign out', saved:'Saved to the cloud', saveFail:'Not saved to the cloud yet; it is safe on this phone. Trying again.', syncNow:'Save now', noAccess:'This account may not save Academy progress. Ask Sithum.',
+  tabTeam:'Team', team:'Team progress', teamSub:'Everyone\'s progress, skill by skill', quizAvg:'Quiz average', lastDay:'Last studied', never:'Not started yet', hideH:'Skills hidden from others', hideSub:'Ticked skills show only to the owner.', saveHide:'Save', hidden:'Hidden',
   backup:'Backup', copy:'Copy', download:'Download', copied:'Copied', imp:'Paste a backup and press Import', import:'Import', imported:'Imported', badJson:'That is not a backup',
   notCert:'This is an in-house iFiber learning app, not an accredited certificate.'}
 };
@@ -35,12 +42,15 @@ const pad = n => String(n).padStart(2, '0');
 const today = () => {const d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate())};
 
 let lang = ls.get('ifa-lang', 'si');
-let P = ls.get('ifa-progress', null) || {v:1, updatedAt:'', units:{}, prac:{}, log:{}, days:[]};
+const fresh = () => ({v:1, updatedAt:'', units:{}, prac:{}, log:{}, days:[]});
+let P = fresh(), ME = null, PK = '', ALL = null, HIDE = [];
+const CL = () => window.IFA_CLOUD;
+const uk = k => k + ':' + (ME ? ME.uid : '');
 const tx = k => T[lang][k] || k;
 const L = o => o ? (o[lang] ?? o.si ?? o.en ?? '') : '';
 let SK = null; const UC = {};
 
-function save(){P.updatedAt = new Date().toISOString(); ls.set('ifa-progress', P); clearTimeout(save.t); save.t = setTimeout(() => sync(true), 1500)}
+function save(){P.updatedAt = new Date().toISOString(); if(PK) ls.set(PK, P); clearTimeout(save.t); save.t = setTimeout(() => sync(true), 1500)}
 function touchDay(){const d = today(); if(!P.days.includes(d)){P.days.push(d); P.days.sort()}}
 function streak(){
  const set = new Set(P.days); let n = 0; const d = new Date();
@@ -64,7 +74,7 @@ const nextIn = s => s.units.find(u => u.ready && !isDone(u.id));
 function picks(){return SK.skills.map(s => ({s, u: nextIn(s)})).filter(x => x.u)}
 function todayPick(){
  const c = picks(); if(!c.length) return null;
- const day = Math.floor(new Date(today() + 'T00:00:00').getTime() / 864e5), sh = ls.get('ifa-shuffle', {d:'', n:0});
+ const day = Math.floor(new Date(today() + 'T00:00:00').getTime() / 864e5), sh = ls.get(uk('ifa-shuffle'), {d:'', n:0});
  return c[(day + (sh.d === today() ? sh.n : 0)) % c.length];
 }
 function uState(u, s){if(isDone(u.id)) return 'done'; if(!u.ready) return 'lock'; const nx = nextIn(s); return nx && nx.id === u.id ? 'next' : ''}
@@ -75,12 +85,12 @@ function uRow(u, s, i){
 }
 
 function dayPlan(){
- const d = today(); let pl = ls.get('ifa-plan', null);
+ const d = today(); let pl = ls.get(uk('ifa-plan'), null);
  const ok = pl && pl.d === d && pl.ids.every(id => SK.skills.some(s => s.units.some(u => u.id === id)));
  if(!ok){
   const sk = P.skipped || {};
   const c = picks().sort((x, y) => (sk[y.u.id] ? 1 : 0) - (sk[x.u.id] ? 1 : 0));
-  pl = {d, ids: c.map(x => x.u.id)}; ls.set('ifa-plan', pl);
+  pl = {d, ids: c.map(x => x.u.id)}; ls.set(uk('ifa-plan'), pl);
  }
  return pl.ids.map(id => {for(const s of SK.skills){const u = s.units.find(u => u.id === id); if(u) return {s, u}}}).filter(Boolean);
 }
@@ -180,7 +190,7 @@ function quizView(){
   if(Object.keys(got).length === Q.length){
    const s = Object.values(got).filter(Boolean).length, ok = s >= Math.ceil(Q.length * .75);
    const rec = P.units[U.id] || (P.units[U.id] = {best:0, done:''});
-   rec.best = Math.max(rec.best || 0, s); if(ok && !rec.done) rec.done = today();
+   rec.best = Math.max(rec.best || 0, s); rec.pct = Math.max(rec.pct || 0, Math.round(s / Q.length * 100)); if(ok && !rec.done) rec.done = today();
    touchDay(); save(); chrome('');
    const res = $('#res'); res.hidden = false;
    res.innerHTML = '<div class="big">' + s + ' / ' + Q.length + '</div><p>' + esc(ok ? tx('passed') : tx('failed')) + '</p><button class="btn" type="button" data-go="' + (ok ? 'today' : 'skills') + '">' + esc(ok ? tx('tabToday') + ' →' : tx('toSkills')) + '</button><button class="btn ghost" type="button" id="ag" style="margin-top:8px">' + esc(tx('again')) + '</button>';
@@ -189,65 +199,119 @@ function quizView(){
  };
 }
 
-// ---- settings: language, gist sync, backup
+// ---- settings: language, account, backup
 function vSettings(){
- const hasTok = !!ls.get('ifa-token', '');
  main.innerHTML = '<h1>' + esc(tx('tabSettings')) + '</h1>' +
+  '<div class="card"><h3>' + esc(tx('account')) + '</h3><p><b>' + esc(ME ? ME.name : '') + '</b> · ' + esc(ME ? ME.username : '') + '</p>' +
+  '<div class="row2"><button class="btn ghost" type="button" id="tsync">' + esc(tx('syncNow')) + '</button><button class="btn ghost" type="button" id="tout">' + esc(tx('signOut')) + '</button></div>' +
+  '<p class="msg" id="smsg">' + esc(ls.get(uk('ifa-lastsync'), '') ? tx('saved') + ': ' + new Date(ls.get(uk('ifa-lastsync'), '')).toLocaleString() : '') + '</p></div>' +
   '<div class="card"><h3>' + esc(tx('lang')) + '</h3><div class="row2"><button type="button" class="btn ' + (lang === 'si' ? '' : 'ghost') + '" data-lang="si">සිංහල</button><button type="button" class="btn ' + (lang === 'en' ? '' : 'ghost') + '" data-lang="en">English</button></div></div>' +
-  '<div class="card"><h3>' + esc(tx('sync')) + '</h3><p>' + esc(tx('syncHelp')) + '</p><p class="note">' + esc(tx('tokHow')) + '</p>' +
-  '<label for="tok">' + esc(tx('token')) + '</label><input id="tok" type="password" autocomplete="off" placeholder="' + (hasTok ? '••••••••' : 'github_pat_…') + '">' +
-  '<div class="row2" style="margin-top:10px"><button class="btn" type="button" id="tsave">' + esc(tx('saveSync')) + '</button><button class="btn ghost" type="button" id="tsync">' + esc(tx('syncNow')) + '</button></div>' +
-  (hasTok ? '<button class="btn ghost" type="button" id="tdel" style="margin-top:8px">' + esc(tx('forget')) + '</button>' : '') + '<p class="msg" id="smsg">' + esc(ls.get('ifa-lastsync', '') ? tx('synced') + ': ' + new Date(ls.get('ifa-lastsync', '')).toLocaleString() : '') + '</p></div>' +
   '<div class="card"><h3>' + esc(tx('backup')) + '</h3><textarea id="bk" readonly></textarea><div class="row2" style="margin-top:8px"><button class="btn ghost" type="button" id="bcopy">' + esc(tx('copy')) + '</button><button class="btn ghost" type="button" id="bdl">' + esc(tx('download')) + '</button></div>' +
   '<label for="bin">' + esc(tx('imp')) + '</label><textarea id="bin"></textarea><button class="btn ghost" type="button" id="bimp" style="margin-top:8px">' + esc(tx('import')) + '</button><p class="msg" id="bmsg"></p></div>' +
   '<p class="note">' + esc(tx('notCert')) + '</p>';
  $('#bk').value = JSON.stringify(P);
  const sm = t => $('#smsg').textContent = t;
- $('#tsave').onclick = async () => {const v = $('#tok').value.trim(); if(v){ls.set('ifa-token', v); $('#tok').value = ''} const r = await sync(false); sm(r)};
  $('#tsync').onclick = async () => sm(await sync(false));
- if($('#tdel')) $('#tdel').onclick = () => {ls.del('ifa-token'); vSettings()};
+ $('#tout').onclick = async () => {clearTimeout(save.t); await sync(true); try{await CL().signOut()}catch(e){}};
  $('#bcopy').onclick = async () => {try{await navigator.clipboard.writeText($('#bk').value); $('#bmsg').textContent = tx('copied')}catch(e){$('#bk').select()}};
  $('#bdl').onclick = () => {const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([$('#bk').value], {type:'application/json'})); a.download = 'ifiber-academy-backup-' + today() + '.json'; document.body.appendChild(a); a.click(); a.remove()};
  $('#bimp').onclick = () => {try{const o = JSON.parse($('#bin').value); if(!o || typeof o.units !== 'object') throw 0; merge(o); save(); $('#bmsg').textContent = tx('imported'); $('#bk').value = JSON.stringify(P)}catch(e){$('#bmsg').textContent = tx('badJson')}};
 }
+
+// ---- sign in
+const loginErr = e => {const c = String(e && e.code || ''); return /network/.test(c) ? tx('netErr') : /invalid|wrong-password|user-not-found|too-many/.test(c) ? tx('badLogin') : tx('badLogin') + ' (' + c + ')'};
+function vLogin(msg){
+ document.documentElement.lang = lang; document.body.classList.add('out');
+ $('#lang').textContent = lang === 'si' ? 'EN' : 'සිං'; $('#streak').textContent = '';
+ main.innerHTML = '<form class="login" id="lf" novalidate><svg viewBox="0 0 120 120" width="96" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="var(--acs)"/><rect x="32" y="44" width="56" height="46" rx="10" fill="#e2702a"/><rect x="44" y="24" width="32" height="30" rx="16" fill="none" stroke="currentColor" stroke-width="7"/><circle cx="60" cy="64" r="7" fill="#fff"/><rect x="57" y="66" width="6" height="13" rx="3" fill="#fff"/></svg>' +
+  '<h1>' + esc(tx('signInH')) + '</h1><p class="note">' + esc(tx('signInSub')) + '</p>' +
+  '<label for="lu">' + esc(tx('user')) + '</label><input id="lu" autocomplete="username" autocapitalize="none" spellcheck="false" required>' +
+  '<label for="lp">' + esc(tx('pass')) + '</label><input id="lp" type="password" autocomplete="current-password" required>' +
+  '<button class="btn" type="submit" id="lb" style="margin-top:14px">' + esc(tx('signIn')) + '</button><p class="msg" id="lm" role="alert">' + esc(msg || '') + '</p></form>';
+ $('#lf').onsubmit = async e => {
+  e.preventDefault(); const u = $('#lu').value.trim(), pw = $('#lp').value; if(!u || !pw) return;
+  if(!CL()) {$('#lm').textContent = tx('noCloud'); return}
+  $('#lb').disabled = true; $('#lm').textContent = tx('signing');
+  try{await CL().signIn(u, pw)}catch(err){$('#lm').textContent = loginErr(err); $('#lb').disabled = false}
+ };
+}
+async function onUser(u){
+ clearTimeout(save.t); ME = u;
+ if(!u){P = fresh(); PK = ''; vLogin(); return}
+ document.body.classList.remove('out');
+ PK = 'ifa-progress:' + u.uid;
+ P = Object.assign(fresh(), ls.get(PK, null) || {});
+ // progress saved on this phone before logins existed goes to the first account that signs in here
+ const old = ls.get('ifa-progress', null);
+ if(old && old.units){merge(old); ls.set('ifa-progress-premigrate', old); ls.del('ifa-progress'); ls.set(PK, P)}
+ ls.del('ifa-token'); ls.del('ifa-gist');
+ const isOwner = u.role === 'superuser';
+ document.body.classList.toggle('owner', isOwner);
+ HIDE = ((await CL().config()).hiddenSkills || []);
+ SK = isOwner ? ALL : Object.assign({}, ALL, {skills: ALL.skills.filter(s => !HIDE.includes(s.id))});
+ route(); sync(true);
+}
 function merge(o){
- for(const [id, r] of Object.entries(o.units || {})){const m = P.units[id] || (P.units[id] = {best:0, done:''}); m.best = Math.max(m.best || 0, r.best || 0); if(r.done && (!m.done || r.done < m.done)) m.done = r.done}
+ for(const [id, r] of Object.entries(o.units || {})){const m = P.units[id] || (P.units[id] = {best:0, done:''}); m.best = Math.max(m.best || 0, r.best || 0); if(r.pct) m.pct = Math.max(m.pct || 0, r.pct); if(r.done && (!m.done || r.done < m.done)) m.done = r.done}
  for(const [id, a] of Object.entries(o.prac || {})){const m = P.prac[id] || (P.prac[id] = []); a.forEach((v, i) => m[i] = !!(m[i] || v))}
  for(const [id, a] of Object.entries(o.log || {})) if(!P.log[id] || !P.log[id].some(r => r && (r[0] || r[1]))) P.log[id] = a;
  P.days = [...new Set([...(P.days || []), ...(o.days || [])])].sort();
  for(const [id, dt] of Object.entries(o.skipped || {})){P.skipped = P.skipped || {}; if(!P.skipped[id] || dt > P.skipped[id]) P.skipped[id] = dt}
 }
-const GF = 'ifiber-academy-progress.json';
 let syncing = false;
 async function sync(quiet){
- const tok = ls.get('ifa-token', ''); if(!tok) return tx('noTok');
- if(syncing) return ''; syncing = true;
- const gh = async (path, opt) => {const r = await fetch('https://api.github.com' + path, Object.assign({}, opt, {headers:{Authorization:'Bearer ' + tok, Accept:'application/vnd.github+json', 'Content-Type':'application/json'}})); if(!r.ok) throw new Error('GitHub ' + r.status); return r.json()};
+ if(!ME || !CL()) return '';
+ if(syncing){clearTimeout(save.t); save.t = setTimeout(() => sync(true), 3000); return ''}
+ syncing = true;
  try{
-  let id = ls.get('ifa-gist', '');
-  if(!id){const list = await gh('/gists?per_page=100'); const f = list.find(g => g.files && g.files[GF]); id = f ? f.id : ''}
-  if(id){const g = await gh('/gists/' + id); const f = g.files && g.files[GF]; if(f && f.content){try{merge(JSON.parse(f.content))}catch(e){}}}
-  P.updatedAt = new Date().toISOString(); ls.set('ifa-progress', P);
-  const body = {files:{[GF]:{content:JSON.stringify(P)}}};
-  if(id) await gh('/gists/' + id, {method:'PATCH', body:JSON.stringify(body)});
-  else {const g = await gh('/gists', {method:'POST', body:JSON.stringify(Object.assign({description:'iFiber Academy progress', public:false}, body))}); id = g.id}
-  ls.set('ifa-gist', id); ls.set('ifa-lastsync', new Date().toISOString());
+  const c = await CL().load(); if(c && c.units) merge(c);
+  P.updatedAt = new Date().toISOString(); ls.set(PK, P);
+  await CL().save(P); ls.set(uk('ifa-lastsync'), new Date().toISOString());
   if(!quiet) route();
-  return tx('synced');
- }catch(e){return tx('syncFail') + ' (' + e.message + ')'}
+  return tx('saved');
+ }catch(e){
+  if(String(e && e.code).includes('permission')) return tx('noAccess');
+  clearTimeout(save.t); save.t = setTimeout(() => sync(true), 60000);
+  return tx('saveFail');
+ }
  finally{syncing = false}
+}
+
+// ---- team (owner only)
+async function vTeam(){
+ if(!ME || ME.role !== 'superuser') return go('today');
+ main.innerHTML = '<h1>' + esc(tx('team')) + '</h1><p class="note">' + esc(tx('teamSub')) + '</p><p class="load">Loading…</p>';
+ let rows = [];
+ try{rows = await CL().team()}catch(e){main.innerHTML = '<h1>' + esc(tx('team')) + '</h1><p class="msg">' + esc(tx('saveFail')) + '</p>'; return}
+ if(location.hash !== '#team') return;
+ const mine = rows.find(r => r.uid === ME.uid); if(mine) mine.p = P; else rows.unshift({uid: ME.uid, name: ME.name, username: ME.username, p: P});
+ const cols = ['#e2702a', '#2457c5', '#1d7a4c', '#8a3ffc', '#b3343a'];
+ const done = (p, s) => s.units.filter(u => p && p.units && p.units[u.id] && p.units[u.id].done).length;
+ const stat = p => {const all = ALL.skills.flatMap(s => s.units), d = all.filter(u => p && p.units && p.units[u.id] && p.units[u.id].done);
+  const sc = d.map(u => p.units[u.id].pct || Math.round((p.units[u.id].best || 0) / 4 * 100));
+  return {pct: Math.round(d.length / all.length * 100), quiz: sc.length ? Math.round(sc.reduce((a, b) => a + b, 0) / sc.length) : null, last: p && p.days && p.days.length ? p.days[p.days.length - 1] : ''}};
+ let h = '<h1>' + esc(tx('team')) + '</h1><p class="note">' + esc(tx('teamSub')) + '</p><div class="tm">';
+ h += rows.map((r, i) => {const t = stat(r.p); return '<div class="card tmc"><span class="av" style="background:' + cols[i % cols.length] + '">' + esc((r.name || '?')[0]) + '</span><div><b>' + esc(r.name) + '</b><div class="big2">' + t.pct + '%</div><small>' + esc(tx('quizAvg')) + ': ' + (t.quiz == null ? '–' : t.quiz + '%') + '<br>' + esc(tx('lastDay')) + ': ' + esc(t.last || tx('never')) + '</small></div></div>'}).join('') + '</div>';
+ h += '<div class="card"><div class="leg">' + rows.map((r, i) => '<span style="--c:' + cols[i % cols.length] + '">' + esc(r.name) + '</span>').join('') + '</div>' +
+  ALL.skills.map(s => '<div class="cmp"><span>' + esc(L(s.title)) + (HIDE.includes(s.id) ? ' · <small>' + esc(tx('hidden')) + '</small>' : '') + '</span><span>' + rows.map((r, i) => {const q = Math.round(done(r.p, s) / s.units.length * 100); return '<span class="tr"><i style="width:' + q + '%;background:' + cols[i % cols.length] + '"></i></span>'}).join('') + '</span><span class="n2">' + rows.map(r => done(r.p, s) + '/' + s.units.length).join('<br>') + '</span></div>').join('') + '</div>';
+ h += '<div class="card"><h3>' + esc(tx('hideH')) + '</h3><p class="note">' + esc(tx('hideSub')) + '</p>' + ALL.skills.map(s => '<label class="chk"><input type="checkbox" value="' + esc(s.id) + '"' + (HIDE.includes(s.id) ? ' checked' : '') + '> ' + esc(L(s.title)) + '</label>').join('') +
+  '<button class="btn" type="button" id="hs" style="margin-top:10px">' + esc(tx('saveHide')) + '</button><p class="msg" id="hm"></p></div>';
+ main.innerHTML = h;
+ $('#hs').onclick = async () => {const v = [...main.querySelectorAll('.chk input:checked')].map(x => x.value);
+  try{await CL().setConfig({hiddenSkills: v}); HIDE = v; $('#hm').textContent = tx('saved'); setTimeout(vTeam, 600)}catch(e){$('#hm').textContent = tx('saveFail')}};
 }
 
 // ---- routing
 function go(h){if(location.hash === '#' + h) route(); else location.hash = h}
 function route(){
- if(!SK) return;
+ if(!SK || !ME) return;
  const h = (location.hash || '#today').slice(1);
  document.onkeydown = null;
  if(h.startsWith('unit-')){chrome(''); vUnit(h.slice(5))}
  else if(h.startsWith('skill-')){chrome('skills'); vSkill(h.slice(6))}
  else if(h === 'skills'){chrome('skills'); vSkills()}
  else if(h === 'settings'){chrome('settings'); vSettings()}
+ else if(h === 'team'){chrome('team'); vTeam()}
  else {chrome('today'); vToday()}
  window.scrollTo(0, 0);
 }
@@ -256,8 +320,11 @@ document.addEventListener('click', e => {
  const t = e.target.closest('[data-tab]'); if(t){go(t.dataset.tab); return}
  const l = e.target.closest('[data-lang]'); if(l){lang = l.dataset.lang; ls.set('ifa-lang', lang); route()}
 });
-$('#lang').addEventListener('click', () => {lang = lang === 'si' ? 'en' : 'si'; ls.set('ifa-lang', lang); if(U && location.hash.startsWith('#unit-')){chrome(''); drawUnit()} else route()});
+$('#lang').addEventListener('click', () => {lang = lang === 'si' ? 'en' : 'si'; ls.set('ifa-lang', lang); if(!ME){const u = $('#lu') && $('#lu').value; vLogin(); if(u) $('#lu').value = u} else if(U && location.hash.startsWith('#unit-')){chrome(''); drawUnit()} else route()});
 addEventListener('hashchange', route);
-getJSON('data/skills.json').then(d => {SK = d; route(); sync(true)}).catch(e => {main.innerHTML = '<p>' + esc(e.message) + '</p>'});
+function boot(){if(boot.on) return; boot.on = true; CL().onUser(u => onUser(u).catch(e => {main.innerHTML = '<p class="msg">' + esc(tx('noCloud')) + '</p>'}))}
+getJSON('data/skills.json').then(d => {ALL = d;
+ if(CL()) boot(); else {addEventListener('ifa-cloud', boot); setTimeout(() => {if(!CL()) vLogin(tx('noCloud'))}, 15000)}
+}).catch(e => {main.innerHTML = '<p>' + esc(e.message) + '</p>'});
 if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 }
