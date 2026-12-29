@@ -97,21 +97,3 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:6px;bord
 @media(prefers-reduced-motion:no-preference){.bob{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}}
 .bar{order:-2}
 .prow{display:flex;gap:8px;align-items:stretch}.prow .u{flex:1}.skip{flex:none;background:var(--app);color:var(--mut);border:1px solid var(--line);border-radius:14px;font:inherit;font-size:14px;padding:0 14px;min-height:60px;cursor:pointer}.skip:hover{color:var(--ink);border-color:var(--ac)}.prow.st-skip .u{opacity:.6}
-/* sign in, owner-only Team tab and Team view */
-.owner-only{display:none!important}body.owner .owner-only{display:grid!important}
-body.owner .tabs{grid-template-columns:repeat(4,1fr)}
-@media(min-width:900px){body.owner .tabs{grid-template-columns:repeat(4,minmax(0,170px))}body.owner .tabs .owner-only{display:grid!important}}
-body.out .tabs{display:none}
-.login{max-width:380px;margin:24px auto;display:grid;gap:6px;justify-items:stretch;text-align:left}
-.login svg{justify-self:center;color:var(--ink)}.login h1{text-align:center;margin:6px 0 0}.login>.note{text-align:center;margin:0 0 10px}
-.login label{font-size:13px;font-weight:700;color:var(--mut);margin-top:6px}
-.login input{font:inherit;font-size:16px;padding:12px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:var(--ink)}
-.tm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-top:10px}
-.tmc{display:flex;gap:12px;align-items:center;margin:0}
-.av{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700}
-.big2{font-family:Sora;font-weight:800;font-size:28px;line-height:1.1}
-.tmc small{color:var(--mut);font-size:13px}
-.leg{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mut);margin-bottom:8px}.leg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--c)}
-.cmp{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
-.cmp .tr{margin:3px 0}.cmp .n2{font-size:12px;color:var(--mut);text-align:right;line-height:1.35}
-.chk{display:flex;gap:10px;align-items:center;min-height:44px;font-size:15px}.chk input{width:20px;height:20px;accent-color:var(--ac)}
